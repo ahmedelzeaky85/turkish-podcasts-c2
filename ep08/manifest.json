@@ -1,0 +1,41 @@
+{
+ "id": "tr-c2-ep08",
+ "order": 8,
+ "level": "C2",
+ "language": "tr",
+ "titleEn": "Üçüncü Şehir",
+ "titleAr": "المدينة الثالثة",
+ "durationSeconds": 1273.28,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 31671957,
+   "sha256": "e8087dacae806f43204bcf6e61eea651e3f24992d9ea6f476b995938d2163f8f"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 21593740,
+   "sha256": "9218995fe0e0b5b378de0e2c8113290d76a963c2b141cf74bd457c3429777328"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 17025941,
+   "sha256": "28fc5f4ddc5ff0556ac3b54c1f2e5a71dcfff0b8757bf9eeadccfe3b8eb6addc"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 311,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep08/lines/",
+  "ext": "mp3",
+  "count": 311,
+  "ver": "369a158e",
+  "prefix": "tr-c2-ep08"
+ },
+ "arVtt": "ep08.ar.vtt",
+ "arVttBytes": 29456,
+ "arVttSha256": "3ff55c6608bd4a8177d3a7bf852fbf339b5fb4af42901fe3e51701eee9521ecd",
+ "arabicLatinLines": []
+}
