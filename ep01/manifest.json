@@ -1,0 +1,41 @@
+{
+ "id": "tr-c2-ep01",
+ "order": 1,
+ "level": "C2",
+ "language": "tr",
+ "titleEn": "Teslim",
+ "titleAr": "التسليم",
+ "durationSeconds": 1352.58,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 33458685,
+   "sha256": "b776b59d52ac2b8c24c6fc656630c52bb37ea3c9641c6b6a8d8a50c344719b4f"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 22948851,
+   "sha256": "acec6713a12786328a1c133e33cd38ed60e307065b3a2e1bd605d3a8c59b83a7"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 18199365,
+   "sha256": "d6f6320dbffbdc20387c31f73a51e96431dc127a6ea86f438be1f17b3b6a6cc6"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 337,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep01/lines/",
+  "ext": "mp3",
+  "count": 337,
+  "ver": "0747aa8a",
+  "prefix": "tr-c2-ep01"
+ },
+ "arVtt": "ep01.ar.vtt",
+ "arVttBytes": 31194,
+ "arVttSha256": "21827a7c06d5173269e40c7f1cec1fdefa802c5ecc1dac15a470139c978cfcb6",
+ "arabicLatinLines": []
+}
