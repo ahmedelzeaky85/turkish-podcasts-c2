@@ -1,0 +1,41 @@
+{
+ "id": "tr-c2-ep13",
+ "order": 13,
+ "level": "C2",
+ "language": "tr",
+ "titleEn": "Bensiz",
+ "titleAr": "من دوني",
+ "durationSeconds": 1271.32,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 31238162,
+   "sha256": "2701a550c7fc65e880100743edb9fd4bf59a44e5edef97162ea8807d1bd67544"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 21371868,
+   "sha256": "6a23474ea4ae76ed03c5539f19a2cb3901ce70df6b0911064b576609e6e93c20"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 16929988,
+   "sha256": "b9634f323e57d1b971aded73d46fbd9150e7a690cb99a9dee61919a6b7d9ccbb"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 311,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep13/lines/",
+  "ext": "mp3",
+  "count": 311,
+  "ver": "ce20acc0",
+  "prefix": "tr-c2-ep13"
+ },
+ "arVtt": "ep13.ar.vtt",
+ "arVttBytes": 29276,
+ "arVttSha256": "48389cf5a42bc95b23f512cf63c205ac6a453e0e5d0ac797c2fd56ff2fbecab6",
+ "arabicLatinLines": []
+}
