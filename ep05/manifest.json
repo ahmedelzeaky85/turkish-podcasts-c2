@@ -1,0 +1,41 @@
+{
+ "id": "tr-c2-ep05",
+ "order": 5,
+ "level": "C2",
+ "language": "tr",
+ "titleEn": "İlk Şehir",
+ "titleAr": "المدينة الأولى",
+ "durationSeconds": 1411.72,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 34903280,
+   "sha256": "dd43a0ed3294a5ab4052c41abf7aed48fae4794869d521f01019b1d324ae1289"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 24023225,
+   "sha256": "ea1174c6b01a1334d76d9e2b8e2b792c06dcaf45dca8a74bc8c44e2efe997d22"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 19103501,
+   "sha256": "390a7e6846ce15217bc9c10b649752a26528ac72ef76428932a3d7f75346c0d8"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 327,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep05/lines/",
+  "ext": "mp3",
+  "count": 327,
+  "ver": "f3b006ad",
+  "prefix": "tr-c2-ep05"
+ },
+ "arVtt": "ep05.ar.vtt",
+ "arVttBytes": 32998,
+ "arVttSha256": "d2ac8be1eb7ffc62895cf44d747f5d086ac038381ed58651481d6704ed61d458",
+ "arabicLatinLines": []
+}

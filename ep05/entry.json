@@ -1,0 +1,2650 @@
+{
+ "id": "tr-c2-ep05",
+ "kind": "podcast",
+ "level": "C2",
+ "order": 5,
+ "titleEn": "İlk Şehir",
+ "titleAr": "المدينة الأولى",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1411.72,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Herkese merhaba ve «Türkçe Kolay»a tekrar hoş geldiniz. Türkçeyi adım adım öğreten podcast.",
+   "ar": "مرحباً بعودتكم إلى «توركجه كولاي»، البودكاست الذي يعلّمكم التركية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.96
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bu, altıncı seviye, beşinci bölüm.",
+   "ar": "هذا هو المستوى المتقدم الثاني، الحلقة الخامسة.",
+   "start": 7.31,
+   "end": 10.83
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Bu bölümde Kerem ilk şehre gidiyor; ve orada imzalanmış bir protokol buluyor.",
+   "ar": "في هذه الحلقة يذهب كريم إلى المدينة الأولى؛ ويجد هناك بروتوكولاً موقّعاً.",
+   "start": 11.18,
+   "end": 17.58
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "C2'de bugünün işi tanım cümleleri: hangi liste, hangi takvim, ve kimin onayı.",
+   "ar": "عمل اليوم في هذا المستوى هو جمل التعريف: أي قائمة، وأي تقويم، وموافقة من.",
+   "start": 17.93,
+   "end": 25.45
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlıyoruz.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 25.8,
+   "end": 28.04
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Önce konuşmayı dinleyin, sonra bir daha dinleyin ve yüksek sesle tekrar edin.",
+   "ar": "استمعوا إلى المحادثة أولاً، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 28.39,
+   "end": 34.43
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Hikâye üç bölümden oluşuyor. Her bölümden sonra önemli cümleleri tekrar ediyorum.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 34.78,
+   "end": 41.3
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Sonunda on cümle tekrar ediyoruz ve siz yüksek sesle cevap veriyorsunuz.",
+   "ar": "وفي النهاية نراجع عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 41.65,
+   "end": 47.97
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 48.97,
+   "end": 51.09
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Birinci bölüm: sürpriz.",
+   "ar": "الجزء الأولى: المفاجأة.",
+   "start": 52.09,
+   "end": 54.77
+  },
+  {
+   "n": 11,
+   "speaker": "Kerem",
+   "en": "İlk şehre gittim; ve beklemediğim bir şey buldum.",
+   "ar": "ذهبت إلى المدينة الأولى؛ ووجدت ما لم أتوقعه.",
+   "start": 55.12,
+   "end": 58.96
+  },
+  {
+   "n": 12,
+   "speaker": "Elif",
+   "en": "Ne buldun?",
+   "ar": "وماذا وجدت؟",
+   "start": 59.31,
+   "end": 60.59
+  },
+  {
+   "n": 13,
+   "speaker": "Kerem",
+   "en": "Hazır bir ekip; ve imzalanmış bir protokol.",
+   "ar": "فريقاً جاهزاً؛ وبروتوكولاً موقّعاً.",
+   "start": 60.94,
+   "end": 65.06
+  },
+  {
+   "n": 14,
+   "speaker": "Elif",
+   "en": "Ekip nasıl hazır?",
+   "ar": "وكيف صار الفريق جاهزاً؟",
+   "start": 65.41,
+   "end": 67.17
+  },
+  {
+   "n": 15,
+   "speaker": "Kerem",
+   "en": "Bir sivil toplum kuruluşu iki aydır eğitim veriyormuş.",
+   "ar": "منظمة مدنية كانت تدرّب منذ شهرين.",
+   "start": 67.52,
+   "end": 71.36
+  },
+  {
+   "n": 16,
+   "speaker": "Elif",
+   "en": "Bunu kimse sana söylemedi mi?",
+   "ar": "ألم يخبرك أحد بذلك؟",
+   "start": 71.71,
+   "end": 73.83
+  },
+  {
+   "n": 17,
+   "speaker": "Kerem",
+   "en": "Söylemedi; çünkü kimse bilmiyordu.",
+   "ar": "لم يخبرني أحد؛ لأن أحداً لم يكن يعرف.",
+   "start": 74.18,
+   "end": 77.58
+  },
+  {
+   "n": 18,
+   "speaker": "Elif",
+   "en": "Nasıl bilinmez?",
+   "ar": "وكيف لا يُعرف؟",
+   "start": 77.93,
+   "end": 79.69
+  },
+  {
+   "n": 19,
+   "speaker": "Kerem",
+   "en": "Çünkü eğitim programa bağlı değildi; yerel bir girişimdi.",
+   "ar": "لأن التدريب لم يكن مرتبطاً بالبرنامج؛ كان مبادرة محلية.",
+   "start": 80.04,
+   "end": 84.56
+  },
+  {
+   "n": 20,
+   "speaker": "Elif",
+   "en": "İyi bir girişim mi?",
+   "ar": "أهي مبادرة جيدة؟",
+   "start": 84.91,
+   "end": 86.95
+  },
+  {
+   "n": 21,
+   "speaker": "Kerem",
+   "en": "İyi; ama ölçütleri farklı.",
+   "ar": "جيدة؛ لكن معاييرها مختلفة.",
+   "start": 87.3,
+   "end": 89.98
+  },
+  {
+   "n": 22,
+   "speaker": "Elif",
+   "en": "Nasıl farklı?",
+   "ar": "وكيف مختلفة؟",
+   "start": 90.33,
+   "end": 91.93
+  },
+  {
+   "n": 23,
+   "speaker": "Kerem",
+   "en": "Onlar katılımı sayıyor; biz çıktıyı sayıyoruz.",
+   "ar": "هم يعدّون الحضور؛ ونحن نعدّ المخرجات.",
+   "start": 92.28,
+   "end": 96.32
+  },
+  {
+   "n": 24,
+   "speaker": "Elif",
+   "en": "Yani iki farklı başarı tanımı.",
+   "ar": "أي تعريفان مختلفان للنجاح.",
+   "start": 96.67,
+   "end": 99.27
+  },
+  {
+   "n": 25,
+   "speaker": "Kerem",
+   "en": "İki tanım; ve ikisi aynı sofrada oturunca tartışma çıkıyor.",
+   "ar": "تعريفان؛ وحين يجلسان إلى الطاولة نفسها ينشأ الجدل.",
+   "start": 99.62,
+   "end": 104.38
+  },
+  {
+   "n": 26,
+   "speaker": "Elif",
+   "en": "Protokol ne diyor?",
+   "ar": "وماذا يقول البروتوكول؟",
+   "start": 104.73,
+   "end": 106.45
+  },
+  {
+   "n": 27,
+   "speaker": "Kerem",
+   "en": "Protokol, yerel ortağın eğitim vermesini öngörüyor.",
+   "ar": "ينص البروتوكول على أن الشريك المحلي يقدّم التدريب.",
+   "start": 106.8,
+   "end": 111.08
+  },
+  {
+   "n": 28,
+   "speaker": "Elif",
+   "en": "Bu sizin planınızla çelişiyor mu?",
+   "ar": "أيتعارض هذا مع خطتكم؟",
+   "start": 111.43,
+   "end": 114.11
+  },
+  {
+   "n": 29,
+   "speaker": "Kerem",
+   "en": "Çelişmiyor; ama sırayı değiştiriyor.",
+   "ar": "لا يتعارض؛ لكنه يغيّر الترتيب.",
+   "start": 114.46,
+   "end": 117.58
+  },
+  {
+   "n": 30,
+   "speaker": "Elif",
+   "en": "Nasıl?",
+   "ar": "وكيف؟",
+   "start": 117.93,
+   "end": 119.05
+  },
+  {
+   "n": 31,
+   "speaker": "Kerem",
+   "en": "Biz eğitimi program ekibi verir diyorduk; protokol yerel ortağa veriyor.",
+   "ar": "كنا نقول إن فريق البرنامج يدرّب؛ والبروتوكول يعطي التدريب للشريك المحلي.",
+   "start": 119.4,
+   "end": 124.92
+  },
+  {
+   "n": 32,
+   "speaker": "Elif",
+   "en": "Protokol kimin imzasıyla?",
+   "ar": "وبتوقيع من البروتوكول؟",
+   "start": 125.27,
+   "end": 127.63
+  },
+  {
+   "n": 33,
+   "speaker": "Kerem",
+   "en": "Valilik ve belediye; ve iki yıl önce imzalanmış.",
+   "ar": "المحافظة والبلدية؛ ووُقّع قبل عامين.",
+   "start": 127.98,
+   "end": 132.34
+  },
+  {
+   "n": 34,
+   "speaker": "Elif",
+   "en": "İki yıl mı?",
+   "ar": "عامين؟",
+   "start": 132.69,
+   "end": 134.17
+  },
+  {
+   "n": 35,
+   "speaker": "Kerem",
+   "en": "İki yıl; ve o günden beri kimse uygulamamış.",
+   "ar": "عامين؛ ومنذ ذلك اليوم لم يطبقه أحد.",
+   "start": 134.52,
+   "end": 138.44
+  },
+  {
+   "n": 36,
+   "speaker": "Elif",
+   "en": "Neden uygulanmamış?",
+   "ar": "ولماذا لم يُطبَّق؟",
+   "start": 138.79,
+   "end": 140.87
+  },
+  {
+   "n": 37,
+   "speaker": "Kerem",
+   "en": "Çünkü protokol bir niyet beyanı; ve niyet, bütçe olmadan yürümüyor.",
+   "ar": "لأن البروتوكول إعلان نية؛ والنية لا تسير بلا ميزانية.",
+   "start": 141.22,
+   "end": 145.98
+  },
+  {
+   "n": 38,
+   "speaker": "Elif",
+   "en": "Şimdi ne olacak?",
+   "ar": "فماذا سيحدث الآن؟",
+   "start": 146.33,
+   "end": 147.81
+  },
+  {
+   "n": 39,
+   "speaker": "Kerem",
+   "en": "Şimdi bütçe var; ve protokol birden bağlayıcı oldu.",
+   "ar": "الآن هناك ميزانية؛ وصار البروتوكول ملزماً فجأة.",
+   "start": 148.16,
+   "end": 152.36
+  },
+  {
+   "n": 40,
+   "speaker": "Elif",
+   "en": "Bu iyi mi, kötü mü?",
+   "ar": "أهذا جيد أم سيئ؟",
+   "start": 152.71,
+   "end": 154.87
+  },
+  {
+   "n": 41,
+   "speaker": "Kerem",
+   "en": "İkisi de; iyi çünkü yerel ortak hazır; kötü çünkü süreç bizim değil.",
+   "ar": "كلاهما؛ جيد لأن الشريك المحلي جاهز؛ وسيئ لأن المسار ليس مسارنا.",
+   "start": 155.22,
+   "end": 161.5
+  },
+  {
+   "n": 42,
+   "speaker": "Elif",
+   "en": "Ne yapacaksın?",
+   "ar": "فماذا ستفعل؟",
+   "start": 161.85,
+   "end": 163.37
+  },
+  {
+   "n": 43,
+   "speaker": "Kerem",
+   "en": "Önce protokolü okuyacağım; ve kimin neyi imzaladığını çıkaracağım.",
+   "ar": "سأقرأ البروتوكول أولاً؛ وأستخرج من وقّع على ماذا.",
+   "start": 163.72,
+   "end": 168.64
+  },
+  {
+   "n": 44,
+   "speaker": "Elif",
+   "en": "Sonra?",
+   "ar": "ثم؟",
+   "start": 168.99,
+   "end": 170.15
+  },
+  {
+   "n": 45,
+   "speaker": "Kerem",
+   "en": "Sonra bir ek protokol önereceğim.",
+   "ar": "ثم سأقترح بروتوكولاً ملحقاً.",
+   "start": 170.5,
+   "end": 173.3
+  },
+  {
+   "n": 46,
+   "speaker": "Elif",
+   "en": "Ek protokol neyi değiştirir?",
+   "ar": "وماذا يغيّر البروتوكول الملحق؟",
+   "start": 173.65,
+   "end": 176.21
+  },
+  {
+   "n": 47,
+   "speaker": "Kerem",
+   "en": "Eğitimin içeriğini ve ölçütlerini; ama imza sahibini değiştirmez.",
+   "ar": "محتوى التدريب ومعاييره؛ لكنه لا يغيّر صاحب التوقيع.",
+   "start": 176.56,
+   "end": 181.76
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "en": "Neden değiştirmiyorsun?",
+   "ar": "ولماذا لا تغيّره؟",
+   "start": 182.11,
+   "end": 183.99
+  },
+  {
+   "n": 49,
+   "speaker": "Kerem",
+   "en": "Çünkü imza sahibini değiştirmek, protokolü yeniden açmak demek.",
+   "ar": "لأن تغيير صاحب التوقيع يعني إعادة فتح البروتوكول.",
+   "start": 184.34,
+   "end": 189.18
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "Bu kötü mü?",
+   "ar": "أهذا سيئ؟",
+   "start": 189.53,
+   "end": 190.93
+  },
+  {
+   "n": 51,
+   "speaker": "Kerem",
+   "en": "Yavaş; ve iki yıl bekleyen bir işi bir yıl daha bekletir.",
+   "ar": "إنه بطيء؛ ويؤجل عملاً انتظر عامين عاماً آخر.",
+   "start": 191.28,
+   "end": 196.28
+  },
+  {
+   "n": 52,
+   "speaker": "Elif",
+   "en": "O zaman ek protokol daha akıllı.",
+   "ar": "إذن البروتوكول الملحق أعقل.",
+   "start": 196.63,
+   "end": 199.67
+  },
+  {
+   "n": 53,
+   "speaker": "Kerem",
+   "en": "Daha akıllı; ama hukuk onayı gerekiyor.",
+   "ar": "أعقل؛ لكنه يحتاج موافقة قانونية.",
+   "start": 200.02,
+   "end": 203.42
+  },
+  {
+   "n": 54,
+   "speaker": "Elif",
+   "en": "Hukuk ne diyecek?",
+   "ar": "وماذا ستقول الشؤون القانونية؟",
+   "start": 203.77,
+   "end": 205.73
+  },
+  {
+   "n": 55,
+   "speaker": "Kerem",
+   "en": "«Ek protokol, ana protokolün eki olur; ve çelişen maddeyi askıya alır» diyecek.",
+   "ar": "ستقول: «الملحق يصير تابعاً للبروتوكول الأصلي؛ ويوقف البند المتعارض».",
+   "start": 206.08,
+   "end": 212.08
+  },
+  {
+   "n": 56,
+   "speaker": "Elif",
+   "en": "Bu mümkün mü?",
+   "ar": "أهذا ممكن؟",
+   "start": 212.43,
+   "end": 213.99
+  },
+  {
+   "n": 57,
+   "speaker": "Kerem",
+   "en": "Mümkün; ve iki imza yeterli: valilik ve bizim kurum.",
+   "ar": "ممكن؛ ويكفي توقيعان: المحافظة ومؤسستنا.",
+   "start": 214.34,
+   "end": 219.14
+  },
+  {
+   "n": 58,
+   "speaker": "Elif",
+   "en": "Belediye?",
+   "ar": "والبلدية؟",
+   "start": 219.49,
+   "end": 220.89
+  },
+  {
+   "n": 59,
+   "speaker": "Kerem",
+   "en": "Belediye bilgilendirilir; ve belediyenin itiraz hakkı saklı.",
+   "ar": "تُبلَّغ البلدية؛ ويبقى حقها في الاعتراض محفوظاً.",
+   "start": 221.24,
+   "end": 225.92
+  },
+  {
+   "n": 60,
+   "speaker": "Elif",
+   "en": "Bu adil.",
+   "ar": "هذا عدل.",
+   "start": 226.27,
+   "end": 227.63
+  },
+  {
+   "n": 61,
+   "speaker": "Kerem",
+   "en": "Adil; ve adil olmayan bir süreç, iyi bir eğitimi bile bozar.",
+   "ar": "عدل؛ ومسار غير عادل يفسد حتى التدريب الجيد.",
+   "start": 227.98,
+   "end": 232.82
+  },
+  {
+   "n": 62,
+   "speaker": "Elif",
+   "en": "Ekip ne düşünüyor?",
+   "ar": "وماذا يفكر الفريق؟",
+   "start": 233.17,
+   "end": 234.73
+  },
+  {
+   "n": 63,
+   "speaker": "Kerem",
+   "en": "Ekip şaşkın; çünkü iki aydır eğitim aldılar ve şimdi ölçüt değişiyor.",
+   "ar": "الفريق مرتبك؛ لأنه تدرّب شهرين والآن تتغير المعايير.",
+   "start": 235.08,
+   "end": 240.72
+  },
+  {
+   "n": 64,
+   "speaker": "Elif",
+   "en": "Nasıl anlattın?",
+   "ar": "وكيف شرحت لهم؟",
+   "start": 241.07,
+   "end": 242.67
+  },
+  {
+   "n": 65,
+   "speaker": "Kerem",
+   "en": "Bir toplantı yaptım; ve üç şey söyledim.",
+   "ar": "عقدت اجتماعاً؛ وقلت ثلاثة أشياء.",
+   "start": 243.02,
+   "end": 246.34
+  },
+  {
+   "n": 66,
+   "speaker": "Elif",
+   "en": "Birincisi?",
+   "ar": "فالأول؟",
+   "start": 246.69,
+   "end": 247.97
+  },
+  {
+   "n": 67,
+   "speaker": "Kerem",
+   "en": "«Aldığınız eğitim boşa gitmedi; ama kaydı yok.»",
+   "ar": "«التدريب الذي تلقيتموه لم يذهب هباءً؛ لكن لا سجل له».",
+   "start": 248.32,
+   "end": 252.04
+  },
+  {
+   "n": 68,
+   "speaker": "Elif",
+   "en": "İkincisi?",
+   "ar": "والثاني؟",
+   "start": 252.39,
+   "end": 253.55
+  },
+  {
+   "n": 69,
+   "speaker": "Kerem",
+   "en": "«Kaydı olmayan eğitim, denetimde yok sayılır.»",
+   "ar": "«التدريب بلا سجل يُعدّ غير موجود في التدقيق».",
+   "start": 253.9,
+   "end": 257.46
+  },
+  {
+   "n": 70,
+   "speaker": "Elif",
+   "en": "Üçüncüsü?",
+   "ar": "والثالث؟",
+   "start": 257.81,
+   "end": 259.01
+  },
+  {
+   "n": 71,
+   "speaker": "Kerem",
+   "en": "«Bu yüzden iki haftalık bir tamamlama programı yapacağız.»",
+   "ar": "«ولهذا سنعقد برنامج استكمال لمدة أسبوعين».",
+   "start": 259.36,
+   "end": 263.4
+  },
+  {
+   "n": 72,
+   "speaker": "Elif",
+   "en": "Tepki ne oldu?",
+   "ar": "وما كان رد الفعل؟",
+   "start": 263.75,
+   "end": 265.75
+  },
+  {
+   "n": 73,
+   "speaker": "Kerem",
+   "en": "İlk tepki kızgınlık; sonra kabul.",
+   "ar": "أول رد فعل كان الغضب؛ ثم القبول.",
+   "start": 266.1,
+   "end": 269.46
+  },
+  {
+   "n": 74,
+   "speaker": "Elif",
+   "en": "Neden kabul?",
+   "ar": "ولماذا القبول؟",
+   "start": 269.81,
+   "end": 271.33
+  },
+  {
+   "n": 75,
+   "speaker": "Kerem",
+   "en": "Çünkü sertifika istiyorlar; ve sertifika kayıtla geliyor.",
+   "ar": "لأنهم يريدون الشهادة؛ والشهادة تأتي مع السجل.",
+   "start": 271.68,
+   "end": 276.04
+  },
+  {
+   "n": 76,
+   "speaker": "Elif",
+   "en": "İyi bir kaldıraç.",
+   "ar": "رافعة جيدة.",
+   "start": 276.39,
+   "end": 278.19
+  },
+  {
+   "n": 77,
+   "speaker": "Kerem",
+   "en": "Kaldıraç; ama kaldıraç değil, ihtiyaç: herkes belge istiyor.",
+   "ar": "رافعة؛ لكنها ليست رافعة بل حاجة: الجميع يريد وثيقة.",
+   "start": 278.54,
+   "end": 284.02
+  },
+  {
+   "n": 78,
+   "speaker": "Elif",
+   "en": "Yerel ortak ne dedi?",
+   "ar": "وماذا قال الشريك المحلي؟",
+   "start": 284.37,
+   "end": 286.29
+  },
+  {
+   "n": 79,
+   "speaker": "Kerem",
+   "en": "«Biz iki aydır buradayız» dedi.",
+   "ar": "قال: «نحن هنا منذ شهرين».",
+   "start": 286.64,
+   "end": 289.88
+  },
+  {
+   "n": 80,
+   "speaker": "Elif",
+   "en": "Sen ne dedin?",
+   "ar": "وماذا قلت؟",
+   "start": 290.23,
+   "end": 291.63
+  },
+  {
+   "n": 81,
+   "speaker": "Kerem",
+   "en": "«Biliyorum; ve bu yüzden sizi dışarıda bırakmıyoruz.»",
+   "ar": "«أعرف؛ ولهذا لا نستثنيكم».",
+   "start": 291.98,
+   "end": 296.54
+  },
+  {
+   "n": 82,
+   "speaker": "Elif",
+   "en": "Bu doğru mu?",
+   "ar": "أهذا صحيح؟",
+   "start": 296.89,
+   "end": 298.49
+  },
+  {
+   "n": 83,
+   "speaker": "Kerem",
+   "en": "Doğru; ve yazıya geçecek: ek protokolde yerel ortak eğitmen olarak kalıyor.",
+   "ar": "صحيح؛ وسيُكتب: يبقى الشريك المحلي مدرباً في البروتوكول الملحق.",
+   "start": 298.84,
+   "end": 305.0
+  },
+  {
+   "n": 84,
+   "speaker": "Elif",
+   "en": "Yani kazanan kim?",
+   "ar": "فمن الفائز؟",
+   "start": 305.35,
+   "end": 307.31
+  },
+  {
+   "n": 85,
+   "speaker": "Kerem",
+   "en": "Kimse kaybetmiyor; ve bu bir müzakere değil, bir düzeltme.",
+   "ar": "لا أحد يخسر؛ وهذا ليس تفاوضاً بل تصحيح.",
+   "start": 307.66,
+   "end": 312.02
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "en": "Bugün ne öğrendin?",
+   "ar": "وماذا تعلمت اليوم؟",
+   "start": 312.37,
+   "end": 314.25
+  },
+  {
+   "n": 87,
+   "speaker": "Kerem",
+   "en": "İmzalanmış bir belgeyi okumadan plan yapılmaz.",
+   "ar": "لا تُوضع خطة قبل قراءة وثيقة موقّعة.",
+   "start": 314.6,
+   "end": 318.64
+  },
+  {
+   "n": 88,
+   "speaker": "Elif",
+   "en": "Bu cümle acı bir cümle.",
+   "ar": "هذه جملة مؤلمة.",
+   "start": 318.99,
+   "end": 321.39
+  },
+  {
+   "n": 89,
+   "speaker": "Kerem",
+   "en": "Acı; ama iki yıl önce imzalanmış bir belge, bugünkü planı bozuyor.",
+   "ar": "مؤلمة؛ لكن وثيقة وُقّعت قبل عامين تُفسد خطة اليوم.",
+   "start": 321.74,
+   "end": 327.14
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "en": "Yarın ne var?",
+   "ar": "وماذا غداً؟",
+   "start": 327.49,
+   "end": 329.17
+  },
+  {
+   "n": 91,
+   "speaker": "Kerem",
+   "en": "Yarın ek protokolü yazacağım; ve bu kez önce okuyacağım.",
+   "ar": "غداً سأكتب البروتوكول الملحق؛ وهذه المرة سأقرأ أولاً.",
+   "start": 329.52,
+   "end": 334.32
+  },
+  {
+   "n": 92,
+   "speaker": "Elif",
+   "en": "Neyi?",
+   "ar": "وماذا تقرأ؟",
+   "start": 334.67,
+   "end": 335.71
+  },
+  {
+   "n": 93,
+   "speaker": "Kerem",
+   "en": "Her şeyi: imzaları, ekleri, ve tarihleri.",
+   "ar": "كل شيء: التوقيعات، والملاحق، والتواريخ.",
+   "start": 336.06,
+   "end": 340.58
+  },
+  {
+   "n": 94,
+   "speaker": "Elif",
+   "en": "Birinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الأولى.",
+   "start": 341.58,
+   "end": 344.46
+  },
+  {
+   "n": 95,
+   "speaker": "Elif",
+   "en": "İmzalanmış bir belgeyi okumadan plan yapılmaz.",
+   "ar": "لا تُوضع خطة قبل قراءة وثيقة موقّعة.",
+   "start": 344.81,
+   "end": 349.29
+  },
+  {
+   "n": 96,
+   "speaker": "Elif",
+   "en": "Bir daha: İmzalanmış bir belgeyi okumadan plan yapılmaz.",
+   "ar": "مرة أخرى: لا تُوضع خطة قبل قراءة وثيقة موقّعة.",
+   "start": 349.64,
+   "end": 355.36
+  },
+  {
+   "n": 97,
+   "speaker": "Elif",
+   "en": "Boşluk açık bir yerdir; engel kapanmış bir kapı.",
+   "ar": "الفجوة مكان مفتوح؛ والعقبة باب مغلق.",
+   "start": 355.71,
+   "end": 360.35
+  },
+  {
+   "n": 98,
+   "speaker": "Elif",
+   "en": "Bir daha: Boşluk açık bir yerdir; engel kapanmış bir kapı.",
+   "ar": "مرة أخرى: الفجوة مكان مفتوح؛ والعقبة باب مغلق.",
+   "start": 360.7,
+   "end": 367.06
+  },
+  {
+   "n": 99,
+   "speaker": "Elif",
+   "en": "Ikinci bölüm: protokol.",
+   "ar": "الجزء الثانية: البروتوكول.",
+   "start": 368.06,
+   "end": 370.42
+  },
+  {
+   "n": 100,
+   "speaker": "Elif",
+   "en": "Protokolü okudun mu?",
+   "ar": "أو قرأت البروتوكول؟",
+   "start": 370.77,
+   "end": 372.37
+  },
+  {
+   "n": 101,
+   "speaker": "Kerem",
+   "en": "Okudum; ve üç madde bizim planımızı etkiliyor.",
+   "ar": "قرأته؛ وثلاثة بنود تؤثر في خطتنا.",
+   "start": 372.72,
+   "end": 376.76
+  },
+  {
+   "n": 102,
+   "speaker": "Elif",
+   "en": "Birincisi?",
+   "ar": "فالأول؟",
+   "start": 377.11,
+   "end": 378.47
+  },
+  {
+   "n": 103,
+   "speaker": "Kerem",
+   "en": "«Eğitimler, yerel ortağın belirlediği takvime göre yapılır.»",
+   "ar": "«تُنفَّذ التدريبات وفق التقويم الذي يحدده الشريك المحلي».",
+   "start": 378.82,
+   "end": 383.3
+  },
+  {
+   "n": 104,
+   "speaker": "Elif",
+   "en": "Bu ne demek?",
+   "ar": "وماذا يعني هذا؟",
+   "start": 383.65,
+   "end": 385.09
+  },
+  {
+   "n": 105,
+   "speaker": "Kerem",
+   "en": "Takvimi yerel ortak belirliyor; ve bizim takvimimiz ikinci sırada.",
+   "ar": "الشريك المحلي يحدد التقويم؛ وتقويمنا في المرتبة الثانية.",
+   "start": 385.44,
+   "end": 390.92
+  },
+  {
+   "n": 106,
+   "speaker": "Elif",
+   "en": "İkinci madde?",
+   "ar": "والبند الثاني؟",
+   "start": 391.27,
+   "end": 392.83
+  },
+  {
+   "n": 107,
+   "speaker": "Kerem",
+   "en": "«Katılımcıların seçimi, valiliğin onayladığı liste ile yapılır.»",
+   "ar": "«يُجرى اختيار المشاركين بالقائمة التي تعتمدها المحافظة».",
+   "start": 393.18,
+   "end": 398.02
+  },
+  {
+   "n": 108,
+   "speaker": "Elif",
+   "en": "Yani seçimi biz yapmıyoruz.",
+   "ar": "أي أننا لا نختار.",
+   "start": 398.37,
+   "end": 400.97
+  },
+  {
+   "n": 109,
+   "speaker": "Kerem",
+   "en": "Yapmıyoruz; ama listeyi biz öneriyoruz.",
+   "ar": "لا نختار؛ لكننا نقترح القائمة.",
+   "start": 401.32,
+   "end": 405.0
+  },
+  {
+   "n": 110,
+   "speaker": "Elif",
+   "en": "Üçüncü?",
+   "ar": "والثالث؟",
+   "start": 405.35,
+   "end": 406.55
+  },
+  {
+   "n": 111,
+   "speaker": "Kerem",
+   "en": "«Eğitmenler, protokole ekli listede belirtilen kişilerdir.»",
+   "ar": "«المدربون هم الأشخاص المذكورون في القائمة المرفقة بالبروتوكول».",
+   "start": 406.9,
+   "end": 411.58
+  },
+  {
+   "n": 112,
+   "speaker": "Elif",
+   "en": "Ekli liste var mı?",
+   "ar": "أهناك قائمة مرفقة؟",
+   "start": 411.93,
+   "end": 413.73
+  },
+  {
+   "n": 113,
+   "speaker": "Kerem",
+   "en": "Var; ve iki yıl önceki liste: altı isim, üçü ayrılmış.",
+   "ar": "نعم؛ وهي قائمة قبل عامين: ستة أسماء، وثلاثة غادروا.",
+   "start": 414.08,
+   "end": 418.6
+  },
+  {
+   "n": 114,
+   "speaker": "Elif",
+   "en": "Yani eğitmen yok.",
+   "ar": "أي لا مدربين.",
+   "start": 418.95,
+   "end": 420.87
+  },
+  {
+   "n": 115,
+   "speaker": "Kerem",
+   "en": "Yarısı yok; ve bu bir boşluk, bir engel değil.",
+   "ar": "نصفهم غير موجود؛ وهذه فجوة، لا عقبة.",
+   "start": 421.22,
+   "end": 425.38
+  },
+  {
+   "n": 116,
+   "speaker": "Elif",
+   "en": "Farkı ne?",
+   "ar": "وما الفرق؟",
+   "start": 425.73,
+   "end": 427.09
+  },
+  {
+   "n": 117,
+   "speaker": "Kerem",
+   "en": "Engel kapanmış kapı; boşluk açık bir yer.",
+   "ar": "العقبة باب مغلق؛ والفجوة مكان مفتوح.",
+   "start": 427.44,
+   "end": 431.92
+  },
+  {
+   "n": 118,
+   "speaker": "Elif",
+   "en": "Şimdi dil dersine geçelim.",
+   "ar": "لننتقل الآن إلى درس اللغة.",
+   "start": 432.27,
+   "end": 434.43
+  },
+  {
+   "n": 119,
+   "speaker": "Kerem",
+   "en": "Geçelim; ve bugünkü konu tanım cümleleri: «-dığı» ve «-acağı».",
+   "ar": "لننتقل؛ وموضوع اليوم جمل التعريف: «-dığı» و«-acağı».",
+   "start": 434.78,
+   "end": 441.54
+  },
+  {
+   "n": 120,
+   "speaker": "Elif",
+   "en": "Neden önemli?",
+   "ar": "ولماذا مهم؟",
+   "start": 441.89,
+   "end": 443.45
+  },
+  {
+   "n": 121,
+   "speaker": "Kerem",
+   "en": "Çünkü resmî belge tanımlarla konuşur: hangi liste, hangi takvim, hangi kişi.",
+   "ar": "لأن الوثيقة الرسمية تتحدث بالتعريفات: أي قائمة، وأي تقويم، وأي شخص.",
+   "start": 443.8,
+   "end": 450.28
+  },
+  {
+   "n": 122,
+   "speaker": "Elif",
+   "en": "Örnek.",
+   "ar": "مثال.",
+   "start": 450.63,
+   "end": 451.79
+  },
+  {
+   "n": 123,
+   "speaker": "Kerem",
+   "en": "«Valiliğin onayladığı liste»: onaylayan valilik, onaylanan liste.",
+   "ar": "«القائمة التي تعتمدها المحافظة»: المعتمِد المحافظة، والمعتمَدة القائمة.",
+   "start": 452.14,
+   "end": 458.46
+  },
+  {
+   "n": 124,
+   "speaker": "Elif",
+   "en": "İkinci örnek.",
+   "ar": "ومثال ثانٍ.",
+   "start": 458.81,
+   "end": 460.37
+  },
+  {
+   "n": 125,
+   "speaker": "Kerem",
+   "en": "«Yerel ortağın belirlediği takvim».",
+   "ar": "«التقويم الذي يحدده الشريك المحلي».",
+   "start": 460.72,
+   "end": 463.48
+  },
+  {
+   "n": 126,
+   "speaker": "Elif",
+   "en": "Üçüncü.",
+   "ar": "والثالث.",
+   "start": 463.83,
+   "end": 464.95
+  },
+  {
+   "n": 127,
+   "speaker": "Kerem",
+   "en": "«Protokole ekli listede belirtilen kişiler».",
+   "ar": "«الأشخاص المذكورون في القائمة المرفقة بالبروتوكول».",
+   "start": 465.3,
+   "end": 468.46
+  },
+  {
+   "n": 128,
+   "speaker": "Elif",
+   "en": "Bu üçü aynı yapı mı?",
+   "ar": "أهذه الثلاثة التركيب نفسه؟",
+   "start": 468.81,
+   "end": 470.69
+  },
+  {
+   "n": 129,
+   "speaker": "Kerem",
+   "en": "Aynı: bir eylem, iki isim, ve kim kimi yaptığı belli.",
+   "ar": "نعم: فعل، واسمان، ومن فعل بمن واضح.",
+   "start": 471.04,
+   "end": 476.4
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "en": "Ya belirsizse?",
+   "ar": "وإن كان غامضاً؟",
+   "start": 476.75,
+   "end": 478.51
+  },
+  {
+   "n": 131,
+   "speaker": "Kerem",
+   "en": "O zaman «tarafından» eklenir: «valilik tarafından onaylanan liste».",
+   "ar": "حينها تُضاف «من قِبل»: «القائمة المعتمدة من المحافظة».",
+   "start": 478.86,
+   "end": 484.18
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "en": "Hangisi daha resmî?",
+   "ar": "فأيهما أكثر رسمية؟",
+   "start": 484.53,
+   "end": 486.45
+  },
+  {
+   "n": 133,
+   "speaker": "Kerem",
+   "en": "«Tarafından» daha resmî; ve edilgen yapıyla birlikte kullanılır.",
+   "ar": "«من قِبل» أكثر رسمية؛ وتُستخدم مع المبني للمجهول.",
+   "start": 486.8,
+   "end": 491.72
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "en": "Peki «-acağı» nerede?",
+   "ar": "وأين «-acağı»؟",
+   "start": 492.07,
+   "end": 494.39
+  },
+  {
+   "n": 135,
+   "speaker": "Kerem",
+   "en": "Gelecek zamanlı tanım: «gelecek yıl yapılacağı bildirilen eğitimler».",
+   "ar": "تعريف بزمن المستقبل: «التدريبات التي أُبلغ بأنها ستُعقد العام القادم».",
+   "start": 494.74,
+   "end": 499.78
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "en": "Bu cümle ağır.",
+   "ar": "هذه الجملة ثقيلة.",
+   "start": 500.13,
+   "end": 502.05
+  },
+  {
+   "n": 137,
+   "speaker": "Kerem",
+   "en": "Ağır; ama belgede tarih taşıyor, ve tarih ağırlık demek.",
+   "ar": "ثقيلة؛ لكنها تحمل تاريخاً في الوثيقة، والتاريخ ثقل.",
+   "start": 502.4,
+   "end": 507.36
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "en": "Sadeleştir.",
+   "ar": "بسّطها.",
+   "start": 507.71,
+   "end": 509.31
+  },
+  {
+   "n": 139,
+   "speaker": "Kerem",
+   "en": "«Gelecek yıl yapılacak eğitimler».",
+   "ar": "«التدريبات التي ستُعقد العام القادم».",
+   "start": 509.66,
+   "end": 512.54
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "en": "Şimdi oldu.",
+   "ar": "الآن صارت واضحة.",
+   "start": 512.89,
+   "end": 514.33
+  },
+  {
+   "n": 141,
+   "speaker": "Kerem",
+   "en": "Oldu; ve aynı şeyi söylüyor.",
+   "ar": "صارت؛ وهي تقول الشيء نفسه.",
+   "start": 514.68,
+   "end": 517.44
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "en": "Fark ne?",
+   "ar": "وما الفرق؟",
+   "start": 517.79,
+   "end": 519.31
+  },
+  {
+   "n": 143,
+   "speaker": "Kerem",
+   "en": "Birincisi bir başkasının sözünü aktarıyor; ikincisi kendi planımızı söylüyor.",
+   "ar": "الأولى تنقل كلام غيرنا؛ والثانية تقول خطتنا.",
+   "start": 519.66,
+   "end": 525.82
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "en": "Bu ayrım önemli.",
+   "ar": "هذا الفرق مهم.",
+   "start": 526.17,
+   "end": 528.05
+  },
+  {
+   "n": 145,
+   "speaker": "Kerem",
+   "en": "Önemli; çünkü belgede kimin sözü olduğu yazmalı.",
+   "ar": "مهم؛ لأن الوثيقة يجب أن تكتب كلام من.",
+   "start": 528.4,
+   "end": 532.8
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "en": "Bir örnek daha.",
+   "ar": "ومثال آخر.",
+   "start": 533.15,
+   "end": 534.67
+  },
+  {
+   "n": 147,
+   "speaker": "Kerem",
+   "en": "«Bakanlığın onaylayacağı bütçe, mart ayında açıklanacak.»",
+   "ar": "«الميزانية التي ستعتمدها الوزارة ستُعلن في آذار».",
+   "start": 535.02,
+   "end": 539.5
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "en": "Bu cümlede iki gelecek var.",
+   "ar": "في هذه الجملة مستقبلان.",
+   "start": 539.85,
+   "end": 542.69
+  },
+  {
+   "n": 149,
+   "speaker": "Kerem",
+   "en": "İki gelecek; ve biri diğerine bağlı.",
+   "ar": "مستقبلان؛ وأحدهما مرتبط بالآخر.",
+   "start": 543.04,
+   "end": 546.56
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "en": "Nasıl bağlı?",
+   "ar": "وكيف مرتبط؟",
+   "start": 546.91,
+   "end": 548.31
+  },
+  {
+   "n": 151,
+   "speaker": "Kerem",
+   "en": "Bütçe onaylanmadan eğitim takvimi kesinleşmiyor.",
+   "ar": "لا يتحدد تقويم التدريب قبل اعتماد الميزانية.",
+   "start": 548.66,
+   "end": 552.62
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "Yani cümle bir bağımlılık taşıyor.",
+   "ar": "أي أن الجملة تحمل تبعية.",
+   "start": 552.97,
+   "end": 556.01
+  },
+  {
+   "n": 153,
+   "speaker": "Kerem",
+   "en": "Taşıyor; ve resmî yazının işi bu: bağımlılıkları görünür kılmak.",
+   "ar": "نعم؛ وعمل الكتابة الرسمية هذا: إظهار التبعيات.",
+   "start": 556.36,
+   "end": 561.88
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "Bugün kaç yapı öğrendik?",
+   "ar": "وكم صيغة تعلمنا اليوم؟",
+   "start": 562.23,
+   "end": 564.63
+  },
+  {
+   "n": 155,
+   "speaker": "Kerem",
+   "en": "Dört: «-dığı», «-acağı», «tarafından» ile edilgen tanım, ve «-dığı bildirilen» aktarmalı tanım.",
+   "ar": "أربعاً: «-dığı»، و«-acağı»، والتعريف المبني للمجهول بـ«من قِبل»، والتعريف المنقول «أُبلغ بأنه».",
+   "start": 564.98,
+   "end": 573.54
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "Hangisi en zor?",
+   "ar": "وأيها أصعب؟",
+   "start": 573.89,
+   "end": 575.49
+  },
+  {
+   "n": 157,
+   "speaker": "Kerem",
+   "en": "Aktarmalı olan; çünkü iki fiil var ve ikisi de çekimli görünüyor.",
+   "ar": "المنقول؛ لأن فيه فعلين ويبدو كل منهما مصرّفاً.",
+   "start": 575.84,
+   "end": 581.6
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "en": "Nasıl çözülür?",
+   "ar": "وكيف يُحل؟",
+   "start": 581.95,
+   "end": 583.63
+  },
+  {
+   "n": 159,
+   "speaker": "Kerem",
+   "en": "Cümleyi ikiye bölerek; ve sonra birleştirerek.",
+   "ar": "بتقسيم الجملة إلى اثنتين؛ ثم جمعهما.",
+   "start": 583.98,
+   "end": 588.06
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "en": "Örnek.",
+   "ar": "مثال.",
+   "start": 588.41,
+   "end": 589.49
+  },
+  {
+   "n": 161,
+   "speaker": "Kerem",
+   "en": "«Bakanlık bir bütçe onaylayacak. Bu bütçe mart ayında açıklanacak.»",
+   "ar": "«ستعتمد الوزارة ميزانية. وستُعلن هذه الميزانية في آذار».",
+   "start": 589.84,
+   "end": 595.48
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "en": "Birleşmiş hâli?",
+   "ar": "وشكلها المجموع؟",
+   "start": 595.83,
+   "end": 597.47
+  },
+  {
+   "n": 163,
+   "speaker": "Kerem",
+   "en": "«Bakanlığın onaylayacağı bütçe mart ayında açıklanacak.»",
+   "ar": "«الميزانية التي ستعتمدها الوزارة ستُعلن في آذار».",
+   "start": 597.82,
+   "end": 602.7
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "en": "Bu iyi bir yöntem.",
+   "ar": "هذه طريقة جيدة.",
+   "start": 603.05,
+   "end": 605.05
+  },
+  {
+   "n": 165,
+   "speaker": "Kerem",
+   "en": "Yöntem; ve uzun cümleler böyle kurulur: iki kısa cümle, sonra bir.",
+   "ar": "طريقة؛ وهكذا تُبنى الجمل الطويلة: جملتان قصيرتان، ثم واحدة.",
+   "start": 605.4,
+   "end": 611.76
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "en": "Şimdi ek protokole dönelim.",
+   "ar": "لنعد الآن إلى البروتوكول الملحق.",
+   "start": 612.11,
+   "end": 614.87
+  },
+  {
+   "n": 167,
+   "speaker": "Kerem",
+   "en": "Dönelim; ve üç maddeyi yeniden yazacağım.",
+   "ar": "لنعد؛ وسأعيد كتابة ثلاثة بنود.",
+   "start": 615.22,
+   "end": 618.62
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "en": "Nasıl?",
+   "ar": "وكيف؟",
+   "start": 618.97,
+   "end": 620.05
+  },
+  {
+   "n": 169,
+   "speaker": "Kerem",
+   "en": "Takvim maddesini «birlikte belirlenir» yapacağım.",
+   "ar": "سأجعل بند التقويم «يُحدد معاً».",
+   "start": 620.4,
+   "end": 624.2
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "en": "İkincisi?",
+   "ar": "والثاني؟",
+   "start": 624.55,
+   "end": 625.87
+  },
+  {
+   "n": 171,
+   "speaker": "Kerem",
+   "en": "Seçim maddesini «program ekibinin önerisi ve valiliğin onayı ile» yapacağım.",
+   "ar": "سأجعل بند الاختيار «باقتراح فريق البرنامج وموافقة المحافظة».",
+   "start": 626.22,
+   "end": 631.9
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "en": "Üçüncüsü?",
+   "ar": "والثالث؟",
+   "start": 632.25,
+   "end": 633.45
+  },
+  {
+   "n": 173,
+   "speaker": "Kerem",
+   "en": "Eğitmen maddesini «ek listede belirtilen kişiler ve programın yetiştirdiği eğitmenler» yapacağım.",
+   "ar": "سأجعل بند المدربين «الأشخاص المذكورون في القائمة المرفقة والمدربون الذين أعدّهم البرنامج».",
+   "start": 633.8,
+   "end": 640.4
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "en": "Bu üç değişiklik yeterli mi?",
+   "ar": "أتكفي هذه التغييرات الثلاثة؟",
+   "start": 640.75,
+   "end": 643.31
+  },
+  {
+   "n": 175,
+   "speaker": "Kerem",
+   "en": "Yeterli; çünkü hiçbiri ana protokolü iptal etmiyor.",
+   "ar": "تكفي؛ لأن أياً منها لا يلغي البروتوكول الأصلي.",
+   "start": 643.66,
+   "end": 647.94
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "en": "Hukuk ne dedi?",
+   "ar": "وماذا قالت الشؤون القانونية؟",
+   "start": 648.29,
+   "end": 650.45
+  },
+  {
+   "n": 177,
+   "speaker": "Kerem",
+   "en": "«Ek protokol doğru yol» dedi; ve iki maddeyi düzelttirdi.",
+   "ar": "قالت: «الملحق هو الطريق الصحيح»؛ وصححت بندين.",
+   "start": 650.8,
+   "end": 655.56
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "en": "Hangi iki madde?",
+   "ar": "وأي بندين؟",
+   "start": 655.91,
+   "end": 657.51
+  },
+  {
+   "n": 179,
+   "speaker": "Kerem",
+   "en": "«Birlikte belirlenir» ifadesini netleştirdi: kim, ne zaman, ve nasıl.",
+   "ar": "وضّحت عبارة «يُحدد معاً»: من، ومتى، وكيف.",
+   "start": 657.86,
+   "end": 664.54
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "en": "Bu iyi bir düzeltme.",
+   "ar": "هذا تصحيح جيد.",
+   "start": 664.89,
+   "end": 667.13
+  },
+  {
+   "n": 181,
+   "speaker": "Kerem",
+   "en": "Düzeltme; ve şimdi cümle mahkemede de ayakta durur.",
+   "ar": "تصحيح؛ والآن تصمد الجملة في المحكمة أيضاً.",
+   "start": 667.48,
+   "end": 672.08
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "en": "Yarın ne var?",
+   "ar": "وماذا غداً؟",
+   "start": 672.43,
+   "end": 674.11
+  },
+  {
+   "n": 183,
+   "speaker": "Kerem",
+   "en": "Yarın imza günü; ve iki taraf da aynı masada olacak.",
+   "ar": "غداً يوم التوقيع؛ وسيجلس الطرفان إلى الطاولة نفسها.",
+   "start": 674.46,
+   "end": 679.02
+  },
+  {
+   "n": 184,
+   "speaker": "Elif",
+   "en": "Ikinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثانية.",
+   "start": 680.02,
+   "end": 682.66
+  },
+  {
+   "n": 185,
+   "speaker": "Elif",
+   "en": "Resmî belge tanımlarla konuşur: hangi liste, hangi takvim, hangi kişi.",
+   "ar": "الوثيقة الرسمية تتحدث بالتعريفات: أي قائمة، وأي تقويم، وأي شخص.",
+   "start": 683.01,
+   "end": 689.81
+  },
+  {
+   "n": 186,
+   "speaker": "Elif",
+   "en": "Bir daha: Resmî belge tanımlarla konuşur: hangi liste, hangi takvim, hangi kişi.",
+   "ar": "مرة أخرى: الوثيقة الرسمية تتحدث بالتعريفات: أي قائمة، وأي تقويم، وأي شخص.",
+   "start": 690.16,
+   "end": 697.36
+  },
+  {
+   "n": 187,
+   "speaker": "Elif",
+   "en": "Uzun cümle böyle kurulur: iki kısa cümle, sonra bir.",
+   "ar": "هكذا تُبنى الجملة الطويلة: جملتان قصيرتان، ثم واحدة.",
+   "start": 697.71,
+   "end": 702.95
+  },
+  {
+   "n": 188,
+   "speaker": "Elif",
+   "en": "Bir daha: Uzun cümle böyle kurulur: iki kısa cümle, sonra bir.",
+   "ar": "مرة أخرى: هكذا تُبنى الجملة الطويلة: جملتان قصيرتان، ثم واحدة.",
+   "start": 703.3,
+   "end": 709.34
+  },
+  {
+   "n": 189,
+   "speaker": "Elif",
+   "en": "Üçüncü bölüm: çözüm.",
+   "ar": "الجزء الثالثة: الحل.",
+   "start": 710.34,
+   "end": 712.46
+  },
+  {
+   "n": 190,
+   "speaker": "Elif",
+   "en": "İmza günü nasıl geçti?",
+   "ar": "وكيف مضى يوم التوقيع؟",
+   "start": 712.81,
+   "end": 714.85
+  },
+  {
+   "n": 191,
+   "speaker": "Kerem",
+   "en": "İki saat sürdü; ve bir cümle yüzünden.",
+   "ar": "استغرق ساعتين؛ وبسبب جملة واحدة.",
+   "start": 715.2,
+   "end": 718.84
+  },
+  {
+   "n": 192,
+   "speaker": "Elif",
+   "en": "Hangi cümle?",
+   "ar": "وأي جملة؟",
+   "start": 719.19,
+   "end": 720.55
+  },
+  {
+   "n": 193,
+   "speaker": "Kerem",
+   "en": "«Eğitmenler, protokole ekli listede belirtilen kişilerdir.»",
+   "ar": "«المدربون هم الأشخاص المذكورون في القائمة المرفقة بالبروتوكول».",
+   "start": 720.9,
+   "end": 725.26
+  },
+  {
+   "n": 194,
+   "speaker": "Elif",
+   "en": "Neden bu cümle?",
+   "ar": "ولماذا هذه الجملة؟",
+   "start": 725.61,
+   "end": 727.21
+  },
+  {
+   "n": 195,
+   "speaker": "Kerem",
+   "en": "Çünkü valilik, listenin kapanmış olduğunu düşünüyordu.",
+   "ar": "لأن المحافظة كانت تحسب القائمة مغلقة.",
+   "start": 727.56,
+   "end": 731.36
+  },
+  {
+   "n": 196,
+   "speaker": "Elif",
+   "en": "Sen ne dedin?",
+   "ar": "وماذا قلت؟",
+   "start": 731.71,
+   "end": 733.59
+  },
+  {
+   "n": 197,
+   "speaker": "Kerem",
+   "en": "«Liste kapanmışsa, eğitim de kapanır» dedim.",
+   "ar": "قلت: «إن أُغلقت القائمة أُغلق التدريب أيضاً».",
+   "start": 733.94,
+   "end": 737.58
+  },
+  {
+   "n": 198,
+   "speaker": "Elif",
+   "en": "Bu sert.",
+   "ar": "هذا قاسٍ.",
+   "start": 737.93,
+   "end": 739.77
+  },
+  {
+   "n": 199,
+   "speaker": "Kerem",
+   "en": "Sert; ama gerçek: üç eğitmen ayrılmış, ve liste güncellenmemiş.",
+   "ar": "قاسٍ؛ لكنه واقع: ثلاثة مدربين غادروا، والقائمة لم تُحدَّث.",
+   "start": 740.12,
+   "end": 745.68
+  },
+  {
+   "n": 200,
+   "speaker": "Elif",
+   "en": "Valilik ne dedi?",
+   "ar": "وماذا قالت المحافظة؟",
+   "start": 746.03,
+   "end": 747.75
+  },
+  {
+   "n": 201,
+   "speaker": "Kerem",
+   "en": "«Listeyi güncelleyelim» dedi; ve bunu bir tutanağa yazdırdım.",
+   "ar": "قالت: «لنحدّث القائمة»؛ وأدرجت ذلك في محضر.",
+   "start": 748.1,
+   "end": 753.18
+  },
+  {
+   "n": 202,
+   "speaker": "Elif",
+   "en": "Böylece sorun çözüldü mü?",
+   "ar": "أهكذا حُلّت المشكلة؟",
+   "start": 753.53,
+   "end": 755.73
+  },
+  {
+   "n": 203,
+   "speaker": "Kerem",
+   "en": "Çözüldü; ve ek protokole bir cümle eklendi: «liste, her yıl ocak ayında güncellenir.»",
+   "ar": "حُلّت؛ وأُضيفت جملة إلى البروتوكول الملحق: «تُحدَّث القائمة كل عام في كانون الثاني».",
+   "start": 756.08,
+   "end": 763.56
+  },
+  {
+   "n": 204,
+   "speaker": "Elif",
+   "en": "Bu bir tarih.",
+   "ar": "هذا تاريخ.",
+   "start": 763.91,
+   "end": 765.95
+  },
+  {
+   "n": 205,
+   "speaker": "Kerem",
+   "en": "Tarih; ve tarihsiz taahhüt, taahhüt değil.",
+   "ar": "تاريخ؛ والتعهد بلا تاريخ ليس تعهداً.",
+   "start": 766.3,
+   "end": 770.1
+  },
+  {
+   "n": 206,
+   "speaker": "Elif",
+   "en": "İmza atıldı mı?",
+   "ar": "أوُقّع؟",
+   "start": 770.45,
+   "end": 772.17
+  },
+  {
+   "n": 207,
+   "speaker": "Kerem",
+   "en": "Atıldı; ve üç nüsha.",
+   "ar": "وُقّع؛ بثلاث نسخ.",
+   "start": 772.52,
+   "end": 774.84
+  },
+  {
+   "n": 208,
+   "speaker": "Elif",
+   "en": "Üç mü?",
+   "ar": "ثلاث؟",
+   "start": 775.19,
+   "end": 776.27
+  },
+  {
+   "n": 209,
+   "speaker": "Kerem",
+   "en": "Biri valilikte, biri belediyede, biri bizde.",
+   "ar": "نسخة عند المحافظة، ونسخة عند البلدية، ونسخة عندنا.",
+   "start": 776.62,
+   "end": 781.3
+  },
+  {
+   "n": 210,
+   "speaker": "Elif",
+   "en": "Yerel ortak?",
+   "ar": "والشريك المحلي؟",
+   "start": 781.65,
+   "end": 783.49
+  },
+  {
+   "n": 211,
+   "speaker": "Kerem",
+   "en": "Yerel ortak ek protokolü imzalamadı; ama eğitmen olarak eklendi.",
+   "ar": "لم يوقّع الشريك المحلي الملحق؛ لكنه أُضيف مدرباً.",
+   "start": 783.84,
+   "end": 789.52
+  },
+  {
+   "n": 212,
+   "speaker": "Elif",
+   "en": "Bu adil mi?",
+   "ar": "أهذا عدل؟",
+   "start": 789.87,
+   "end": 791.43
+  },
+  {
+   "n": 213,
+   "speaker": "Kerem",
+   "en": "Adil; çünkü imza sorumluluk demek; ve onlar sorumluluğu paylaşmak istemedi.",
+   "ar": "عدل؛ لأن التوقيع مسؤولية؛ وهم لم يريدوا تقاسم المسؤولية.",
+   "start": 791.78,
+   "end": 798.22
+  },
+  {
+   "n": 214,
+   "speaker": "Elif",
+   "en": "Bunu nasıl karşıladın?",
+   "ar": "وكيف استقبلت ذلك؟",
+   "start": 798.57,
+   "end": 800.41
+  },
+  {
+   "n": 215,
+   "speaker": "Kerem",
+   "en": "Anlayışla; ve yazılı olarak: «yerel ortak eğitmen olarak görev alır.»",
+   "ar": "بتفهم؛ وكتابةً: «يشارك الشريك المحلي مدرباً».",
+   "start": 800.76,
+   "end": 806.08
+  },
+  {
+   "n": 216,
+   "speaker": "Elif",
+   "en": "Şimdi ekip ne yapıyor?",
+   "ar": "والفريق الآن ماذا يفعل؟",
+   "start": 806.43,
+   "end": 808.43
+  },
+  {
+   "n": 217,
+   "speaker": "Kerem",
+   "en": "İki haftalık tamamlama programı başladı; ve ilk gün on iki kişi geldi.",
+   "ar": "بدأ برنامج الاستكمال لأسبوعين؛ وجاء في اليوم الأول اثنا عشر شخصاً.",
+   "start": 808.78,
+   "end": 814.62
+  },
+  {
+   "n": 218,
+   "speaker": "Elif",
+   "en": "On dört değil mi?",
+   "ar": "أليسوا أربعة عشر؟",
+   "start": 814.97,
+   "end": 816.57
+  },
+  {
+   "n": 219,
+   "speaker": "Kerem",
+   "en": "On dört; ikisi izinli, ve kayıt altına alındı.",
+   "ar": "أربعة عشر؛ اثنان في إجازة، وقد سُجّل ذلك.",
+   "start": 816.92,
+   "end": 821.32
+  },
+  {
+   "n": 220,
+   "speaker": "Elif",
+   "en": "Bu sefer kayıt var.",
+   "ar": "هذه المرة هناك سجل.",
+   "start": 821.67,
+   "end": 823.47
+  },
+  {
+   "n": 221,
+   "speaker": "Kerem",
+   "en": "Var; çünkü ilk günün listesi imzalı.",
+   "ar": "نعم؛ لأن قائمة اليوم الأول موقّعة.",
+   "start": 823.82,
+   "end": 827.46
+  },
+  {
+   "n": 222,
+   "speaker": "Elif",
+   "en": "Ne öğrendin bu haftadan?",
+   "ar": "وماذا تعلمت من هذا الأسبوع؟",
+   "start": 827.81,
+   "end": 829.81
+  },
+  {
+   "n": 223,
+   "speaker": "Kerem",
+   "en": "Üç şey: imzalanmış belgeyi okumak, boşluğu engelden ayırmak, ve tarihi yazmak.",
+   "ar": "ثلاثة: قراءة الوثيقة الموقّعة، والتمييز بين الفجوة والعقبة، وكتابة التاريخ.",
+   "start": 830.16,
+   "end": 838.12
+  },
+  {
+   "n": 224,
+   "speaker": "Elif",
+   "en": "Hangisi en zor?",
+   "ar": "وأيها أصعب؟",
+   "start": 838.47,
+   "end": 840.39
+  },
+  {
+   "n": 225,
+   "speaker": "Kerem",
+   "en": "İmzalanmış belgeyi okumak; çünkü kimse okumak istemiyor.",
+   "ar": "قراءة الوثيقة الموقّعة؛ لأن لا أحد يريد أن يقرأ.",
+   "start": 840.74,
+   "end": 845.54
+  },
+  {
+   "n": 226,
+   "speaker": "Elif",
+   "en": "Neden?",
+   "ar": "ولماذا؟",
+   "start": 845.89,
+   "end": 846.93
+  },
+  {
+   "n": 227,
+   "speaker": "Kerem",
+   "en": "Çünkü okumak, planı değiştirmek demek; ve plan değişince herkes tedirgin oluyor.",
+   "ar": "لأن القراءة تعني تغيير الخطة؛ وحين تتغير الخطة يقلق الجميع.",
+   "start": 847.28,
+   "end": 853.44
+  },
+  {
+   "n": 228,
+   "speaker": "Elif",
+   "en": "Ama değişmeyen plan, yanlış plan.",
+   "ar": "لكن الخطة التي لا تتغير خطة خاطئة.",
+   "start": 853.79,
+   "end": 856.75
+  },
+  {
+   "n": 229,
+   "speaker": "Kerem",
+   "en": "Yanlış plan; ve yanlış plan, eninde sonunda kendini gösteriyor.",
+   "ar": "خطة خاطئة؛ والخطة الخاطئة تُظهر نفسها في النهاية.",
+   "start": 857.1,
+   "end": 862.02
+  },
+  {
+   "n": 230,
+   "speaker": "Elif",
+   "en": "Bugünün dersi?",
+   "ar": "وما درس اليوم؟",
+   "start": 862.37,
+   "end": 863.97
+  },
+  {
+   "n": 231,
+   "speaker": "Kerem",
+   "en": "Bir belge imzalandığında, o belge artık geçmiş değil, bugündür.",
+   "ar": "حين تُوقّع وثيقة، فهي ليست ماضياً بعد الآن، بل حاضر.",
+   "start": 864.32,
+   "end": 869.92
+  },
+  {
+   "n": 232,
+   "speaker": "Elif",
+   "en": "Güzel bir cümle.",
+   "ar": "جملة جميلة.",
+   "start": 870.27,
+   "end": 871.91
+  },
+  {
+   "n": 233,
+   "speaker": "Kerem",
+   "en": "Güzel; ve bu cümleyi devir listesinin başına yazacağım.",
+   "ar": "جميلة؛ وسأكتبها في رأس قائمة التسليم.",
+   "start": 872.26,
+   "end": 876.5
+  },
+  {
+   "n": 234,
+   "speaker": "Elif",
+   "en": "Neden başına?",
+   "ar": "ولماذا في رأسها؟",
+   "start": 876.85,
+   "end": 878.53
+  },
+  {
+   "n": 235,
+   "speaker": "Kerem",
+   "en": "Çünkü ilk okunacak cümle olmalı.",
+   "ar": "لأنها يجب أن تكون أول جملة تُقرأ.",
+   "start": 878.88,
+   "end": 881.72
+  },
+  {
+   "n": 236,
+   "speaker": "Elif",
+   "en": "Yarın ne var?",
+   "ar": "وماذا غداً؟",
+   "start": 882.07,
+   "end": 883.67
+  },
+  {
+   "n": 237,
+   "speaker": "Kerem",
+   "en": "Yarın tamamlama programının ikinci günü; ve bir denetim haberi var.",
+   "ar": "غداً اليوم الثاني من برنامج الاستكمال؛ وهناك خبر تدقيق.",
+   "start": 884.02,
+   "end": 888.54
+  },
+  {
+   "n": 238,
+   "speaker": "Elif",
+   "en": "Denetim mi?",
+   "ar": "تدقيق؟",
+   "start": 888.89,
+   "end": 890.13
+  },
+  {
+   "n": 239,
+   "speaker": "Kerem",
+   "en": "Bakanlık, ilk şehirde bir ön denetim yapacak.",
+   "ar": "الوزارة ستجري تدقيقاً أولياً في المدينة الأولى.",
+   "start": 890.48,
+   "end": 894.48
+  },
+  {
+   "n": 240,
+   "speaker": "Elif",
+   "en": "Ne zaman?",
+   "ar": "ومتى؟",
+   "start": 894.83,
+   "end": 895.87
+  },
+  {
+   "n": 241,
+   "speaker": "Kerem",
+   "en": "On gün sonra; ve iki dosya isteyecekler.",
+   "ar": "بعد عشرة أيام؛ وستطلب ملفين.",
+   "start": 896.22,
+   "end": 899.94
+  },
+  {
+   "n": 242,
+   "speaker": "Elif",
+   "en": "Hangi dosyalar?",
+   "ar": "وأي ملفين؟",
+   "start": 900.29,
+   "end": 901.89
+  },
+  {
+   "n": 243,
+   "speaker": "Kerem",
+   "en": "Protokol dosyası, ve eğitim kayıtları.",
+   "ar": "ملف البروتوكول، وسجلات التدريب.",
+   "start": 902.24,
+   "end": 905.68
+  },
+  {
+   "n": 244,
+   "speaker": "Elif",
+   "en": "Hazır mısın?",
+   "ar": "أأنت مستعد؟",
+   "start": 906.03,
+   "end": 907.31
+  },
+  {
+   "n": 245,
+   "speaker": "Kerem",
+   "en": "Protokol hazır; kayıtlar yarım.",
+   "ar": "البروتوكول جاهز؛ والسجلات ناقصة.",
+   "start": 907.66,
+   "end": 910.38
+  },
+  {
+   "n": 246,
+   "speaker": "Elif",
+   "en": "Neden yarım?",
+   "ar": "ولماذا ناقصة؟",
+   "start": 910.73,
+   "end": 912.21
+  },
+  {
+   "n": 247,
+   "speaker": "Kerem",
+   "en": "Çünkü iki aylık sivil toplum eğitiminin kaydı yok.",
+   "ar": "لأن تدريب المنظمة المدنية لشهرين بلا سجل.",
+   "start": 912.56,
+   "end": 916.52
+  },
+  {
+   "n": 248,
+   "speaker": "Elif",
+   "en": "Ne yapacaksın?",
+   "ar": "فماذا ستفعل؟",
+   "start": 916.87,
+   "end": 918.27
+  },
+  {
+   "n": 249,
+   "speaker": "Kerem",
+   "en": "O eğitimi de kayda geçireceğim; ve kim verdi, kim aldı, kaç saat sürdü yazacağım.",
+   "ar": "سأدرج ذلك التدريب في السجل أيضاً؛ وأكتب من درّب، ومن تدرّب، وكم ساعة استغرق.",
+   "start": 918.62,
+   "end": 925.7
+  },
+  {
+   "n": 250,
+   "speaker": "Elif",
+   "en": "Bu mümkün mü?",
+   "ar": "أهذا ممكن؟",
+   "start": 926.05,
+   "end": 927.61
+  },
+  {
+   "n": 251,
+   "speaker": "Kerem",
+   "en": "Mümkün; çünkü eğitmenler ve katılımcılar hâlâ burada.",
+   "ar": "ممكن؛ لأن المدربين والمشاركين لا يزالون هنا.",
+   "start": 927.96,
+   "end": 932.68
+  },
+  {
+   "n": 252,
+   "speaker": "Elif",
+   "en": "Bu iyi bir haber.",
+   "ar": "هذا خبر جيد.",
+   "start": 933.03,
+   "end": 934.71
+  },
+  {
+   "n": 253,
+   "speaker": "Kerem",
+   "en": "İyi; ama kayıt sonradan tutulunca, bir not düşmek gerekiyor: «beyana dayalı».",
+   "ar": "جيد؛ لكن السجل المتأخر يحتاج ملاحظة: «استناداً إلى الإفادة».",
+   "start": 935.06,
+   "end": 940.62
+  },
+  {
+   "n": 254,
+   "speaker": "Elif",
+   "en": "Bu dürüst.",
+   "ar": "هذا صادق.",
+   "start": 940.97,
+   "end": 942.69
+  },
+  {
+   "n": 255,
+   "speaker": "Kerem",
+   "en": "Dürüst; ve denetimde dürüstlük, eksiklikten daha az zarar veriyor.",
+   "ar": "صادق؛ وفي التدقيق يضرّ الصدق أقل من النقص.",
+   "start": 943.04,
+   "end": 948.64
+  },
+  {
+   "n": 256,
+   "speaker": "Elif",
+   "en": "Bunu kimse yazmaz.",
+   "ar": "لا أحد يكتب هذا.",
+   "start": 948.99,
+   "end": 951.23
+  },
+  {
+   "n": 257,
+   "speaker": "Kerem",
+   "en": "Yazmaz; ama ben yazacağım.",
+   "ar": "لا أحد؛ لكنني سأكتبه.",
+   "start": 951.58,
+   "end": 954.5
+  },
+  {
+   "n": 258,
+   "speaker": "Elif",
+   "en": "Neden?",
+   "ar": "ولماذا؟",
+   "start": 954.85,
+   "end": 955.85
+  },
+  {
+   "n": 259,
+   "speaker": "Kerem",
+   "en": "Çünkü sonradan tutulan kaydı «tam» göstermek, ilk yalandır.",
+   "ar": "لأن إظهار السجل المتأخر «كاملاً» هو الكذبة الأولى.",
+   "start": 956.2,
+   "end": 961.04
+  },
+  {
+   "n": 260,
+   "speaker": "Elif",
+   "en": "Haklısın.",
+   "ar": "معك حق.",
+   "start": 961.39,
+   "end": 962.55
+  },
+  {
+   "n": 261,
+   "speaker": "Kerem",
+   "en": "Haklıyım; ve ilk yalan, ikincisini çağırır.",
+   "ar": "معي حق؛ والكذبة الأولى تستدعي الثانية.",
+   "start": 962.9,
+   "end": 966.58
+  },
+  {
+   "n": 262,
+   "speaker": "Elif",
+   "en": "Yarın ne yapıyorsun?",
+   "ar": "وماذا ستفعل غداً؟",
+   "start": 966.93,
+   "end": 968.73
+  },
+  {
+   "n": 263,
+   "speaker": "Kerem",
+   "en": "Kayıt formunu hazırlıyorum; ve eğitmenlerle tek tek görüşeceğim.",
+   "ar": "أعدّ استمارة السجل؛ وسأقابل المدربين واحداً واحداً.",
+   "start": 969.08,
+   "end": 973.6
+  },
+  {
+   "n": 264,
+   "speaker": "Elif",
+   "en": "Kaç eğitmen?",
+   "ar": "وكم مدرباً؟",
+   "start": 973.95,
+   "end": 975.51
+  },
+  {
+   "n": 265,
+   "speaker": "Kerem",
+   "en": "Dört; ve her biriyle yarım saat.",
+   "ar": "أربعة؛ ونصف ساعة مع كل واحد.",
+   "start": 975.86,
+   "end": 979.18
+  },
+  {
+   "n": 266,
+   "speaker": "Elif",
+   "en": "İki saat.",
+   "ar": "ساعتان.",
+   "start": 979.53,
+   "end": 980.81
+  },
+  {
+   "n": 267,
+   "speaker": "Kerem",
+   "en": "İki saat; ve bu iki saat, on gün sonraki denetimi kurtarabilir.",
+   "ar": "ساعتان؛ وهاتان الساعتان قد تنقذان تدقيق بعد عشرة أيام.",
+   "start": 981.16,
+   "end": 986.44
+  },
+  {
+   "n": 268,
+   "speaker": "Elif",
+   "en": "O zaman iyi şanslar.",
+   "ar": "إذن حظاً سعيداً.",
+   "start": 986.79,
+   "end": 988.79
+  },
+  {
+   "n": 269,
+   "speaker": "Kerem",
+   "en": "Teşekkürler; ve yarın ilk şehirde ikinci hafta başlıyor.",
+   "ar": "شكراً؛ وغداً يبدأ الأسبوع الثاني في المدينة الأولى.",
+   "start": 989.14,
+   "end": 993.82
+  },
+  {
+   "n": 270,
+   "speaker": "Elif",
+   "en": "Üçüncü bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثالثة.",
+   "start": 994.82,
+   "end": 997.42
+  },
+  {
+   "n": 271,
+   "speaker": "Elif",
+   "en": "Bir belge imzalandığında artık geçmiş değil, bugündür.",
+   "ar": "حين تُوقّع وثيقة فهي ليست ماضياً بل حاضر.",
+   "start": 997.77,
+   "end": 1002.17
+  },
+  {
+   "n": 272,
+   "speaker": "Elif",
+   "en": "Bir daha: Bir belge imzalandığında artık geçmiş değil, bugündür.",
+   "ar": "مرة أخرى: حين تُوقّع وثيقة فهي ليست ماضياً بل حاضر.",
+   "start": 1002.52,
+   "end": 1009.0
+  },
+  {
+   "n": 273,
+   "speaker": "Elif",
+   "en": "İlk yalan, ikincisini çağırır.",
+   "ar": "الكذبة الأولى تستدعي الثانية.",
+   "start": 1009.35,
+   "end": 1012.07
+  },
+  {
+   "n": 274,
+   "speaker": "Elif",
+   "en": "Bir daha: İlk yalan, ikincisini çağırır.",
+   "ar": "مرة أخرى: الكذبة الأولى تستدعي الثانية.",
+   "start": 1012.42,
+   "end": 1016.34
+  },
+  {
+   "n": 275,
+   "speaker": "Elif",
+   "en": "Yeni kelimeler.",
+   "ar": "كلمات جديدة.",
+   "start": 1017.34,
+   "end": 1019.1
+  },
+  {
+   "n": 276,
+   "speaker": "Elif",
+   "en": "protokol: iki kurumun imzaladığı çerçeve belge.",
+   "ar": "البروتوكول: وثيقة إطارية توقّعها مؤسستان.",
+   "start": 1019.45,
+   "end": 1024.01
+  },
+  {
+   "n": 277,
+   "speaker": "Elif",
+   "en": "ek protokol: ana protokolü değiştiren ek belge.",
+   "ar": "البروتوكول الملحق: وثيقة ملحقة تعدّل الأصل.",
+   "start": 1024.36,
+   "end": 1028.72
+  },
+  {
+   "n": 278,
+   "speaker": "Elif",
+   "en": "nüsha: bir belgenin kopyası.",
+   "ar": "النسخة: صورة من وثيقة.",
+   "start": 1029.07,
+   "end": 1032.23
+  },
+  {
+   "n": 279,
+   "speaker": "Elif",
+   "en": "beyan: kişinin kendi sözüyle bildirdiği bilgi.",
+   "ar": "الإفادة: معلومة يبلّغها الشخص بقوله.",
+   "start": 1032.58,
+   "end": 1036.34
+  },
+  {
+   "n": 280,
+   "speaker": "Elif",
+   "en": "askıya almak: bir maddeyi geçici olarak durdurmak.",
+   "ar": "الإيقاف: تعليق بند مؤقتاً.",
+   "start": 1036.69,
+   "end": 1041.33
+  },
+  {
+   "n": 281,
+   "speaker": "Elif",
+   "en": "girişim: yerel olarak başlatılan iş.",
+   "ar": "المبادرة: عمل يبدأ محلياً.",
+   "start": 1041.68,
+   "end": 1045.12
+  },
+  {
+   "n": 282,
+   "speaker": "Elif",
+   "en": "kaldıraç: işi kolaylaştıran güç.",
+   "ar": "الرافعة: قوة تسهّل العمل.",
+   "start": 1045.47,
+   "end": 1048.79
+  },
+  {
+   "n": 283,
+   "speaker": "Elif",
+   "en": "tamamlama: eksik kalan eğitimi bitirme.",
+   "ar": "الاستكمال: إتمام تدريب ناقص.",
+   "start": 1049.14,
+   "end": 1052.62
+  },
+  {
+   "n": 284,
+   "speaker": "Elif",
+   "en": "ön denetim: asıl denetimden önceki inceleme.",
+   "ar": "التدقيق الأولي: فحص قبل التدقيق الأساسي.",
+   "start": 1052.97,
+   "end": 1057.05
+  },
+  {
+   "n": 285,
+   "speaker": "Elif",
+   "en": "tanım cümlesi: bir ismi belirleyen yapı.",
+   "ar": "جملة التعريف: تركيب يحدد اسماً.",
+   "start": 1057.4,
+   "end": 1061.0
+  },
+  {
+   "n": 286,
+   "speaker": "Elif",
+   "en": "Şimdi on cümle. Ben söylüyorum, siz tekrar edin.",
+   "ar": "الآن عشر جمل. أنا أقول، وأنتم تكرّرون.",
+   "start": 1062.0,
+   "end": 1066.4
+  },
+  {
+   "n": 287,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Protokol, yerel ortağın eğitim vermesini öngörüyor.",
+   "ar": "كرّروا: ينص البروتوكول على أن الشريك المحلي يقدّم التدريب.",
+   "start": 1070.4,
+   "end": 1075.92
+  },
+  {
+   "n": 288,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Eğitimler, yerel ortağın belirlediği takvime göre yapılır.",
+   "ar": "كرّروا: تُنفَّذ التدريبات وفق التقويم الذي يحدده الشريك المحلي.",
+   "start": 1079.92,
+   "end": 1085.76
+  },
+  {
+   "n": 289,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Katılımcıların seçimi, valiliğin onayladığı liste ile yapılır.",
+   "ar": "كرّروا: يُجرى اختيار المشاركين بالقائمة التي تعتمدها المحافظة.",
+   "start": 1089.76,
+   "end": 1096.76
+  },
+  {
+   "n": 290,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Eğitmenler, protokole ekli listede belirtilen kişilerdir.",
+   "ar": "كرّروا: المدربون هم الأشخاص المذكورون في القائمة المرفقة بالبروتوكول.",
+   "start": 1100.76,
+   "end": 1106.92
+  },
+  {
+   "n": 291,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Valilik tarafından onaylanan liste esas alınır.",
+   "ar": "كرّروا: تُعتمد القائمة المعتمدة من المحافظة.",
+   "start": 1110.92,
+   "end": 1116.52
+  },
+  {
+   "n": 292,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Bakanlığın onaylayacağı bütçe mart ayında açıklanacak.",
+   "ar": "كرّروا: الميزانية التي ستعتمدها الوزارة ستُعلن في آذار.",
+   "start": 1120.52,
+   "end": 1126.08
+  },
+  {
+   "n": 293,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Liste kapanmışsa, eğitim de kapanır.",
+   "ar": "كرّروا: إن أُغلقت القائمة أُغلق التدريب أيضاً.",
+   "start": 1130.08,
+   "end": 1134.68
+  },
+  {
+   "n": 294,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Tarihsiz taahhüt, taahhüt değil.",
+   "ar": "كرّروا: التعهد بلا تاريخ ليس تعهداً.",
+   "start": 1138.68,
+   "end": 1143.64
+  },
+  {
+   "n": 295,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Sonradan tutulan kaydı tam göstermek, ilk yalandır.",
+   "ar": "كرّروا: إظهار السجل المتأخر كاملاً هو الكذبة الأولى.",
+   "start": 1147.64,
+   "end": 1153.88
+  },
+  {
+   "n": 296,
+   "speaker": "Elif",
+   "en": "Tekrar edin: İmzalanmış belge, geçmiş değil bugündür.",
+   "ar": "كرّروا: الوثيقة الموقّعة ليست ماضياً بل حاضر.",
+   "start": 1157.88,
+   "end": 1163.48
+  },
+  {
+   "n": 297,
+   "speaker": "Elif",
+   "en": "Şimdi kısa sorular. Cevabı duyacaksınız.",
+   "ar": "الآن أسئلة قصيرة. وستسمعون الجواب.",
+   "start": 1164.48,
+   "end": 1167.84
+  },
+  {
+   "n": 298,
+   "speaker": "Elif",
+   "en": "İlk şehirde Kerem'i ne şaşırttı?",
+   "ar": "وما الذي فاجأ كريم في المدينة الأولى؟",
+   "start": 1168.19,
+   "end": 1171.19
+  },
+  {
+   "n": 299,
+   "speaker": "Elif",
+   "en": "Cevap: hazır bir ekip ve iki yıl önce imzalanmış bir protokol; kimse uygulamamış, ve bütçe gelince birden bağlayıcı oldu.",
+   "ar": "الجواب: فريق جاهز وبروتوكول موقّع قبل عامين؛ لم يطبقه أحد، وحين جاءت الميزانية صار ملزماً فجأة.",
+   "start": 1171.54,
+   "end": 1181.22
+  },
+  {
+   "n": 300,
+   "speaker": "Elif",
+   "en": "Kerem neden imza sahibini değiştirmedi?",
+   "ar": "ولماذا لم يغيّر كريم صاحب التوقيع؟",
+   "start": 1181.57,
+   "end": 1184.93
+  },
+  {
+   "n": 301,
+   "speaker": "Elif",
+   "en": "Cevap: çünkü imza sahibini değiştirmek protokolü yeniden açmak demek; ve iki yıl bekleyen iş bir yıl daha bekler.",
+   "ar": "الجواب: لأن تغيير صاحب التوقيع يعني إعادة فتح البروتوكول؛ وعمل انتظر عامين ينتظر عاماً آخر.",
+   "start": 1185.28,
+   "end": 1195.48
+  },
+  {
+   "n": 302,
+   "speaker": "Elif",
+   "en": "«Boşluk» ile «engel» arasındaki fark ne?",
+   "ar": "وما الفرق بين «الفجوة» و«العقبة»؟",
+   "start": 1195.83,
+   "end": 1199.55
+  },
+  {
+   "n": 303,
+   "speaker": "Elif",
+   "en": "Cevap: engel kapanmış bir kapıdır, boşluk açık bir yerdir; eksik eğitmen bir boşluktu, çünkü liste güncellenebilirdi.",
+   "ar": "الجواب: العقبة باب مغلق، والفجوة مكان مفتوح؛ نقص المدربين كان فجوة لأن القائمة يمكن تحديثها.",
+   "start": 1199.9,
+   "end": 1211.1
+  },
+  {
+   "n": 304,
+   "speaker": "Elif",
+   "en": "İmza gününde sorun neydi?",
+   "ar": "وما كانت المشكلة يوم التوقيع؟",
+   "start": 1211.45,
+   "end": 1213.61
+  },
+  {
+   "n": 305,
+   "speaker": "Elif",
+   "en": "Cevap: valilik listeyi kapanmış sanıyordu; Kerem «liste kapanmışsa eğitim de kapanır» dedi, ve liste yıllık güncelleme maddesiyle açıldı.",
+   "ar": "الجواب: كانت المحافظة تحسب القائمة مغلقة؛ فقال كريم «إن أُغلقت القائمة أُغلق التدريب»، ففُتحت ببند تحديث سنوي.",
+   "start": 1213.96,
+   "end": 1225.2
+  },
+  {
+   "n": 306,
+   "speaker": "Elif",
+   "en": "Sivil toplum eğitiminin kaydı nasıl tamamlandı?",
+   "ar": "وكيف استُكمل سجل تدريب المنظمة المدنية؟",
+   "start": 1225.55,
+   "end": 1229.23
+  },
+  {
+   "n": 307,
+   "speaker": "Elif",
+   "en": "Cevap: eğitmenler ve katılımcılarla tek tek görüşülerek, ve kayda «beyana dayalı» notu düşülerek.",
+   "ar": "الجواب: بمقابلة المدربين والمشاركين واحداً واحداً، وكتابة ملاحظة «استناداً إلى الإفادة».",
+   "start": 1229.58,
+   "end": 1238.5
+  },
+  {
+   "n": 308,
+   "speaker": "Elif",
+   "en": "Bugünün dersi ne?",
+   "ar": "وما درس اليوم؟",
+   "start": 1238.85,
+   "end": 1240.53
+  },
+  {
+   "n": 309,
+   "speaker": "Elif",
+   "en": "Cevap: imzalanmış belge okunmadan plan yapılmaz; ve sonradan tutulan kaydı tam göstermek ilk yalandır.",
+   "ar": "الجواب: لا تُوضع خطة قبل قراءة وثيقة موقّعة؛ وإظهار السجل المتأخر كاملاً هو الكذبة الأولى.",
+   "start": 1240.88,
+   "end": 1250.08
+  },
+  {
+   "n": 310,
+   "speaker": "Elif",
+   "en": "Şimdi alıştırma zamanı.",
+   "ar": "الآن وقت التمرين.",
+   "start": 1251.08,
+   "end": 1253.44
+  },
+  {
+   "n": 311,
+   "speaker": "Elif",
+   "en": "Birinci alıştırma: «-dığı» ile iki tanım cümlesi yazın: biri liste, biri takvim hakkında. Şimdi sıra sizde.",
+   "ar": "التمرين الأول: اكتبوا جملتي تعريف بـ«-dığı»: واحدة عن قائمة، وواحدة عن تقويم. الآن دوركم.",
+   "start": 1259.44,
+   "end": 1269.24
+  },
+  {
+   "n": 312,
+   "speaker": "Elif",
+   "en": "İkinci alıştırma: aynı tanımı «tarafından» ile edilgen hâle getirin. Şimdi sıra sizde.",
+   "ar": "التمرين الثاني: حوّلوا التعريف نفسه إلى مبني للمجهول بـ«من قِبل». الآن دوركم.",
+   "start": 1275.24,
+   "end": 1283.12
+  },
+  {
+   "n": 313,
+   "speaker": "Elif",
+   "en": "Üçüncü alıştırma: «-acağı bildirilen» yapısıyla bir cümle kurun, sonra aynı cümleyi sade biçimde yazın. Şimdi sıra sizde.",
+   "ar": "التمرين الثالث: اكتبوا جملة بصيغة «أُبلغ بأنه سـ»، ثم اكتبوا الجملة نفسها بأسلوب بسيط. الآن دوركم.",
+   "start": 1289.12,
+   "end": 1299.52
+  },
+  {
+   "n": 314,
+   "speaker": "Elif",
+   "en": "Dördüncü alıştırma: imzalanmış bir belgede gördüğünüz bir maddeyi, kimin ne yaptığı belli olacak şekilde yeniden yazın. Şimdi sıra sizde.",
+   "ar": "التمرين الرابع: أعيدوا كتابة بند رأيتموه في وثيقة موقّعة بحيث يظهر من فعل ماذا. الآن دوركم.",
+   "start": 1305.52,
+   "end": 1316.64
+  },
+  {
+   "n": 315,
+   "speaker": "Elif",
+   "en": "Beşinci alıştırma: sonradan tutulan bir kaydı dürüstçe yazın: ne var, ne yok, ve neden yok. Şimdi sıra sizde.",
+   "ar": "التمرين الخامس: اكتبوا سجلاً متأخراً بصدق: ما الموجود، وما الغائب، ولماذا غاب. الآن دوركم.",
+   "start": 1322.64,
+   "end": 1331.88
+  },
+  {
+   "n": 316,
+   "speaker": "Elif",
+   "en": "Bugün «İlk Şehir» hikâyesini dinlediniz: hazır bir ekip, imzalanmış bir protokol, ve bir ek protokol.",
+   "ar": "استمعتم اليوم إلى قصة «المدينة الأولى»: فريق جاهز، وبروتوكول موقّع، وبروتوكول ملحق.",
+   "start": 1332.23,
+   "end": 1342.35
+  },
+  {
+   "n": 317,
+   "speaker": "Elif",
+   "en": "Tanım cümlelerini öğrendik: -dığı, -acağı, tarafından ile edilgen tanım, ve -dığı bildirilen aktarmalı tanım; ve imzalanmış belgeyi okumadan plan yapılmayacağını.",
+   "ar": "تعلمنا جمل التعريف: «-dığı»، و«-acağı»، والتعريف المبني للمجهول بـ«من قِبل»، والتعريف المنقول «أُبلغ بأنه»؛ وأنه لا تُوضع خطة قبل قراءة وثيقة موقّعة.",
+   "start": 1342.7,
+   "end": 1357.94
+  },
+  {
+   "n": 318,
+   "speaker": "Elif",
+   "en": "Bir sonraki bölümde ilk şehirde ön denetim var; ve iki dosya masaya konuyor.",
+   "ar": "في الحلقة القادمة تدقيق أولي في المدينة الأولى؛ وملفان على الطاولة.",
+   "start": 1358.29,
+   "end": 1364.65
+  },
+  {
+   "n": 319,
+   "speaker": "Elif",
+   "en": "Bir sonraki bölümde ön denetim başlıyor: dört eğitmen, on dört katılımcı, ve beyana dayalı bir kayıt.",
+   "ar": "في الحلقة القادمة يبدأ التدقيق الأولي: أربعة مدربين، وأربعة عشر مشاركاً، وسجل قائم على الإفادة.",
+   "start": 1365.0,
+   "end": 1372.96
+  },
+  {
+   "n": 320,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkür ederim, altıncı seviye.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المتقدم الثاني.",
+   "start": 1373.31,
+   "end": 1377.83
+  },
+  {
+   "n": 321,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla birlikte ilerliyor.",
+   "ar": "هذا البودكاست يسير مع فيديوهاتكم اليومية.",
+   "start": 1378.18,
+   "end": 1382.26
+  },
+  {
+   "n": 322,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve yüksek sesle konuşun.",
+   "ar": "شاهدوا فيديوكل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 1382.61,
+   "end": 1388.65
+  },
+  {
+   "n": 323,
+   "speaker": "Elif",
+   "en": "Adım adım, gün gün Türkçe konuşacaksınız.",
+   "ar": "خطوة بخطوة، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 1389.0,
+   "end": 1393.24
+  },
+  {
+   "n": 324,
+   "speaker": "Elif",
+   "en": "Alıştırmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 1393.59,
+   "end": 1398.19
+  },
+  {
+   "n": 325,
+   "speaker": "Elif",
+   "en": "Son bir kez sloganımız: dinleyin, tekrarlayın, hatırlayın.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 1398.54,
+   "end": 1403.9
+  },
+  {
+   "n": 326,
+   "speaker": "Elif",
+   "en": "Dinleyin. Tekrarlayın. Hatırlayın.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 1404.25,
+   "end": 1408.33
+  },
+  {
+   "n": 327,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da bir sonraki bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة في «توركجه كولاي».",
+   "start": 1408.68,
+   "end": 1411.72
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep05/lines/",
+  "ext": "mp3",
+  "count": 327,
+  "ver": "f3b006ad",
+  "prefix": "tr-c2-ep05"
+ }
+}
