@@ -1,0 +1,41 @@
+{
+ "id": "tr-c2-ep04",
+ "order": 4,
+ "level": "C2",
+ "language": "tr",
+ "titleEn": "On Dört Kişi",
+ "titleAr": "أربعة عشر شخصاً",
+ "durationSeconds": 1385.39,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 34357067,
+   "sha256": "05c0a9a7c308b638c4850c64b68527012c14583890589a5845668268be6f842d"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 23523998,
+   "sha256": "aadbcf104d00d9ffc3a615aa049f897e935fafe3f006c5f658953b5a90f69e0b"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 18643605,
+   "sha256": "ead9f203747d8b4701354701468a0a8022a7f3f8d8d7d1c3710eddbe09560870"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 328,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep04/lines/",
+  "ext": "mp3",
+  "count": 328,
+  "ver": "e079b8d9",
+  "prefix": "tr-c2-ep04"
+ },
+ "arVtt": "ep04.ar.vtt",
+ "arVttBytes": 31576,
+ "arVttSha256": "c5cbf0c447d5b0039fa8525de73682af4a84e571a4ef0cfedb3d1791c8255764",
+ "arabicLatinLines": []
+}

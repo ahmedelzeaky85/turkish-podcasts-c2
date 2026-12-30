@@ -1,0 +1,1975 @@
+{
+ "episode": "tr-c2-ep04",
+ "ext": "mp3",
+ "count": 328,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "bytes": 58221,
+   "duration_sec": 7.2
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "bytes": 29805,
+   "duration_sec": 3.64
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "bytes": 67821,
+   "duration_sec": 8.4
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "bytes": 71085,
+   "duration_sec": 8.8
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "bytes": 19821,
+   "duration_sec": 2.4
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "bytes": 51501,
+   "duration_sec": 6.36
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "bytes": 56109,
+   "duration_sec": 6.92
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "bytes": 48621,
+   "duration_sec": 6.0
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "bytes": 21165,
+   "duration_sec": 2.56
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "bytes": 18285,
+   "duration_sec": 2.2
+  },
+  {
+   "n": 11,
+   "speaker": "Kerem",
+   "bytes": 24429,
+   "duration_sec": 2.96
+  },
+  {
+   "n": 12,
+   "speaker": "Elif",
+   "bytes": 12141,
+   "duration_sec": 1.44
+  },
+  {
+   "n": 13,
+   "speaker": "Kerem",
+   "bytes": 20781,
+   "duration_sec": 2.52
+  },
+  {
+   "n": 14,
+   "speaker": "Elif",
+   "bytes": 10989,
+   "duration_sec": 1.28
+  },
+  {
+   "n": 15,
+   "speaker": "Kerem",
+   "bytes": 22125,
+   "duration_sec": 2.68
+  },
+  {
+   "n": 16,
+   "speaker": "Elif",
+   "bytes": 13869,
+   "duration_sec": 1.64
+  },
+  {
+   "n": 17,
+   "speaker": "Kerem",
+   "bytes": 33261,
+   "duration_sec": 4.08
+  },
+  {
+   "n": 18,
+   "speaker": "Elif",
+   "bytes": 15981,
+   "duration_sec": 1.92
+  },
+  {
+   "n": 19,
+   "speaker": "Kerem",
+   "bytes": 39789,
+   "duration_sec": 4.88
+  },
+  {
+   "n": 20,
+   "speaker": "Elif",
+   "bytes": 13869,
+   "duration_sec": 1.64
+  },
+  {
+   "n": 21,
+   "speaker": "Kerem",
+   "bytes": 36141,
+   "duration_sec": 4.44
+  },
+  {
+   "n": 22,
+   "speaker": "Elif",
+   "bytes": 14061,
+   "duration_sec": 1.68
+  },
+  {
+   "n": 23,
+   "speaker": "Kerem",
+   "bytes": 27885,
+   "duration_sec": 3.4
+  },
+  {
+   "n": 24,
+   "speaker": "Elif",
+   "bytes": 13485,
+   "duration_sec": 1.6
+  },
+  {
+   "n": 25,
+   "speaker": "Kerem",
+   "bytes": 30765,
+   "duration_sec": 3.76
+  },
+  {
+   "n": 26,
+   "speaker": "Elif",
+   "bytes": 10605,
+   "duration_sec": 1.24
+  },
+  {
+   "n": 27,
+   "speaker": "Kerem",
+   "bytes": 27885,
+   "duration_sec": 3.4
+  },
+  {
+   "n": 28,
+   "speaker": "Elif",
+   "bytes": 10605,
+   "duration_sec": 1.24
+  },
+  {
+   "n": 29,
+   "speaker": "Kerem",
+   "bytes": 31149,
+   "duration_sec": 3.8
+  },
+  {
+   "n": 30,
+   "speaker": "Elif",
+   "bytes": 10605,
+   "duration_sec": 1.24
+  },
+  {
+   "n": 31,
+   "speaker": "Kerem",
+   "bytes": 29805,
+   "duration_sec": 3.64
+  },
+  {
+   "n": 32,
+   "speaker": "Elif",
+   "bytes": 14829,
+   "duration_sec": 1.76
+  },
+  {
+   "n": 33,
+   "speaker": "Kerem",
+   "bytes": 32109,
+   "duration_sec": 3.92
+  },
+  {
+   "n": 34,
+   "speaker": "Elif",
+   "bytes": 13869,
+   "duration_sec": 1.64
+  },
+  {
+   "n": 35,
+   "speaker": "Kerem",
+   "bytes": 36525,
+   "duration_sec": 4.48
+  },
+  {
+   "n": 36,
+   "speaker": "Elif",
+   "bytes": 17901,
+   "duration_sec": 2.16
+  },
+  {
+   "n": 37,
+   "speaker": "Kerem",
+   "bytes": 37869,
+   "duration_sec": 4.64
+  },
+  {
+   "n": 38,
+   "speaker": "Elif",
+   "bytes": 13485,
+   "duration_sec": 1.6
+  },
+  {
+   "n": 39,
+   "speaker": "Kerem",
+   "bytes": 48621,
+   "duration_sec": 6.0
+  },
+  {
+   "n": 40,
+   "speaker": "Elif",
+   "bytes": 10605,
+   "duration_sec": 1.24
+  },
+  {
+   "n": 41,
+   "speaker": "Kerem",
+   "bytes": 26925,
+   "duration_sec": 3.28
+  },
+  {
+   "n": 42,
+   "speaker": "Elif",
+   "bytes": 12909,
+   "duration_sec": 1.52
+  },
+  {
+   "n": 43,
+   "speaker": "Kerem",
+   "bytes": 32109,
+   "duration_sec": 3.92
+  },
+  {
+   "n": 44,
+   "speaker": "Elif",
+   "bytes": 17325,
+   "duration_sec": 2.08
+  },
+  {
+   "n": 45,
+   "speaker": "Kerem",
+   "bytes": 44589,
+   "duration_sec": 5.48
+  },
+  {
+   "n": 46,
+   "speaker": "Elif",
+   "bytes": 15789,
+   "duration_sec": 1.88
+  },
+  {
+   "n": 47,
+   "speaker": "Kerem",
+   "bytes": 34989,
+   "duration_sec": 4.28
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "bytes": 13869,
+   "duration_sec": 1.64
+  },
+  {
+   "n": 49,
+   "speaker": "Kerem",
+   "bytes": 29229,
+   "duration_sec": 3.56
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "bytes": 12909,
+   "duration_sec": 1.52
+  },
+  {
+   "n": 51,
+   "speaker": "Kerem",
+   "bytes": 45549,
+   "duration_sec": 5.6
+  },
+  {
+   "n": 52,
+   "speaker": "Elif",
+   "bytes": 11949,
+   "duration_sec": 1.4
+  },
+  {
+   "n": 53,
+   "speaker": "Kerem",
+   "bytes": 29421,
+   "duration_sec": 3.6
+  },
+  {
+   "n": 54,
+   "speaker": "Elif",
+   "bytes": 11949,
+   "duration_sec": 1.4
+  },
+  {
+   "n": 55,
+   "speaker": "Kerem",
+   "bytes": 32685,
+   "duration_sec": 4.0
+  },
+  {
+   "n": 56,
+   "speaker": "Elif",
+   "bytes": 13869,
+   "duration_sec": 1.64
+  },
+  {
+   "n": 57,
+   "speaker": "Kerem",
+   "bytes": 34221,
+   "duration_sec": 4.2
+  },
+  {
+   "n": 58,
+   "speaker": "Elif",
+   "bytes": 18669,
+   "duration_sec": 2.24
+  },
+  {
+   "n": 59,
+   "speaker": "Kerem",
+   "bytes": 36909,
+   "duration_sec": 4.52
+  },
+  {
+   "n": 60,
+   "speaker": "Elif",
+   "bytes": 15405,
+   "duration_sec": 1.84
+  },
+  {
+   "n": 61,
+   "speaker": "Kerem",
+   "bytes": 31341,
+   "duration_sec": 3.84
+  },
+  {
+   "n": 62,
+   "speaker": "Elif",
+   "bytes": 13485,
+   "duration_sec": 1.6
+  },
+  {
+   "n": 63,
+   "speaker": "Kerem",
+   "bytes": 27501,
+   "duration_sec": 3.36
+  },
+  {
+   "n": 64,
+   "speaker": "Elif",
+   "bytes": 9645,
+   "duration_sec": 1.12
+  },
+  {
+   "n": 65,
+   "speaker": "Kerem",
+   "bytes": 33645,
+   "duration_sec": 4.12
+  },
+  {
+   "n": 66,
+   "speaker": "Elif",
+   "bytes": 18861,
+   "duration_sec": 2.28
+  },
+  {
+   "n": 67,
+   "speaker": "Kerem",
+   "bytes": 36525,
+   "duration_sec": 4.48
+  },
+  {
+   "n": 68,
+   "speaker": "Elif",
+   "bytes": 13101,
+   "duration_sec": 1.56
+  },
+  {
+   "n": 69,
+   "speaker": "Kerem",
+   "bytes": 37869,
+   "duration_sec": 4.64
+  },
+  {
+   "n": 70,
+   "speaker": "Elif",
+   "bytes": 13869,
+   "duration_sec": 1.64
+  },
+  {
+   "n": 71,
+   "speaker": "Kerem",
+   "bytes": 39789,
+   "duration_sec": 4.88
+  },
+  {
+   "n": 72,
+   "speaker": "Elif",
+   "bytes": 11565,
+   "duration_sec": 1.36
+  },
+  {
+   "n": 73,
+   "speaker": "Kerem",
+   "bytes": 25389,
+   "duration_sec": 3.08
+  },
+  {
+   "n": 74,
+   "speaker": "Elif",
+   "bytes": 21741,
+   "duration_sec": 2.64
+  },
+  {
+   "n": 75,
+   "speaker": "Kerem",
+   "bytes": 25581,
+   "duration_sec": 3.12
+  },
+  {
+   "n": 76,
+   "speaker": "Elif",
+   "bytes": 13869,
+   "duration_sec": 1.64
+  },
+  {
+   "n": 77,
+   "speaker": "Kerem",
+   "bytes": 45549,
+   "duration_sec": 5.6
+  },
+  {
+   "n": 78,
+   "speaker": "Elif",
+   "bytes": 17325,
+   "duration_sec": 2.08
+  },
+  {
+   "n": 79,
+   "speaker": "Kerem",
+   "bytes": 37869,
+   "duration_sec": 4.64
+  },
+  {
+   "n": 80,
+   "speaker": "Elif",
+   "bytes": 10221,
+   "duration_sec": 1.2
+  },
+  {
+   "n": 81,
+   "speaker": "Kerem",
+   "bytes": 33261,
+   "duration_sec": 4.08
+  },
+  {
+   "n": 82,
+   "speaker": "Elif",
+   "bytes": 13101,
+   "duration_sec": 1.56
+  },
+  {
+   "n": 83,
+   "speaker": "Kerem",
+   "bytes": 31725,
+   "duration_sec": 3.88
+  },
+  {
+   "n": 84,
+   "speaker": "Elif",
+   "bytes": 14445,
+   "duration_sec": 1.72
+  },
+  {
+   "n": 85,
+   "speaker": "Kerem",
+   "bytes": 58605,
+   "duration_sec": 7.24
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "bytes": 17325,
+   "duration_sec": 2.08
+  },
+  {
+   "n": 87,
+   "speaker": "Kerem",
+   "bytes": 27501,
+   "duration_sec": 3.36
+  },
+  {
+   "n": 88,
+   "speaker": "Elif",
+   "bytes": 9261,
+   "duration_sec": 1.08
+  },
+  {
+   "n": 89,
+   "speaker": "Kerem",
+   "bytes": 30189,
+   "duration_sec": 3.68
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "bytes": 13101,
+   "duration_sec": 1.56
+  },
+  {
+   "n": 91,
+   "speaker": "Kerem",
+   "bytes": 40941,
+   "duration_sec": 5.04
+  },
+  {
+   "n": 92,
+   "speaker": "Elif",
+   "bytes": 12141,
+   "duration_sec": 1.44
+  },
+  {
+   "n": 93,
+   "speaker": "Kerem",
+   "bytes": 30189,
+   "duration_sec": 3.68
+  },
+  {
+   "n": 94,
+   "speaker": "Elif",
+   "bytes": 24045,
+   "duration_sec": 2.92
+  },
+  {
+   "n": 95,
+   "speaker": "Elif",
+   "bytes": 30189,
+   "duration_sec": 3.68
+  },
+  {
+   "n": 96,
+   "speaker": "Elif",
+   "bytes": 42285,
+   "duration_sec": 5.2
+  },
+  {
+   "n": 97,
+   "speaker": "Elif",
+   "bytes": 28269,
+   "duration_sec": 3.44
+  },
+  {
+   "n": 98,
+   "speaker": "Elif",
+   "bytes": 35181,
+   "duration_sec": 4.32
+  },
+  {
+   "n": 99,
+   "speaker": "Elif",
+   "bytes": 22125,
+   "duration_sec": 2.68
+  },
+  {
+   "n": 100,
+   "speaker": "Elif",
+   "bytes": 19629,
+   "duration_sec": 2.36
+  },
+  {
+   "n": 101,
+   "speaker": "Kerem",
+   "bytes": 27501,
+   "duration_sec": 3.36
+  },
+  {
+   "n": 102,
+   "speaker": "Elif",
+   "bytes": 17325,
+   "duration_sec": 2.08
+  },
+  {
+   "n": 103,
+   "speaker": "Kerem",
+   "bytes": 47085,
+   "duration_sec": 5.8
+  },
+  {
+   "n": 104,
+   "speaker": "Elif",
+   "bytes": 14829,
+   "duration_sec": 1.76
+  },
+  {
+   "n": 105,
+   "speaker": "Kerem",
+   "bytes": 30765,
+   "duration_sec": 3.76
+  },
+  {
+   "n": 106,
+   "speaker": "Elif",
+   "bytes": 12525,
+   "duration_sec": 1.48
+  },
+  {
+   "n": 107,
+   "speaker": "Kerem",
+   "bytes": 45165,
+   "duration_sec": 5.56
+  },
+  {
+   "n": 108,
+   "speaker": "Elif",
+   "bytes": 18285,
+   "duration_sec": 2.2
+  },
+  {
+   "n": 109,
+   "speaker": "Kerem",
+   "bytes": 44589,
+   "duration_sec": 5.48
+  },
+  {
+   "n": 110,
+   "speaker": "Elif",
+   "bytes": 21741,
+   "duration_sec": 2.64
+  },
+  {
+   "n": 111,
+   "speaker": "Kerem",
+   "bytes": 34605,
+   "duration_sec": 4.24
+  },
+  {
+   "n": 112,
+   "speaker": "Elif",
+   "bytes": 15021,
+   "duration_sec": 1.8
+  },
+  {
+   "n": 113,
+   "speaker": "Kerem",
+   "bytes": 49965,
+   "duration_sec": 6.16
+  },
+  {
+   "n": 114,
+   "speaker": "Elif",
+   "bytes": 15981,
+   "duration_sec": 1.92
+  },
+  {
+   "n": 115,
+   "speaker": "Kerem",
+   "bytes": 35949,
+   "duration_sec": 4.4
+  },
+  {
+   "n": 116,
+   "speaker": "Elif",
+   "bytes": 20781,
+   "duration_sec": 2.52
+  },
+  {
+   "n": 117,
+   "speaker": "Kerem",
+   "bytes": 32109,
+   "duration_sec": 3.92
+  },
+  {
+   "n": 118,
+   "speaker": "Elif",
+   "bytes": 16749,
+   "duration_sec": 2.0
+  },
+  {
+   "n": 119,
+   "speaker": "Kerem",
+   "bytes": 38445,
+   "duration_sec": 4.72
+  },
+  {
+   "n": 120,
+   "speaker": "Elif",
+   "bytes": 10989,
+   "duration_sec": 1.28
+  },
+  {
+   "n": 121,
+   "speaker": "Kerem",
+   "bytes": 34605,
+   "duration_sec": 4.24
+  },
+  {
+   "n": 122,
+   "speaker": "Elif",
+   "bytes": 17901,
+   "duration_sec": 2.16
+  },
+  {
+   "n": 123,
+   "speaker": "Kerem",
+   "bytes": 44781,
+   "duration_sec": 5.52
+  },
+  {
+   "n": 124,
+   "speaker": "Elif",
+   "bytes": 15021,
+   "duration_sec": 1.8
+  },
+  {
+   "n": 125,
+   "speaker": "Kerem",
+   "bytes": 11949,
+   "duration_sec": 1.4
+  },
+  {
+   "n": 126,
+   "speaker": "Elif",
+   "bytes": 12525,
+   "duration_sec": 1.48
+  },
+  {
+   "n": 127,
+   "speaker": "Kerem",
+   "bytes": 33069,
+   "duration_sec": 4.04
+  },
+  {
+   "n": 128,
+   "speaker": "Elif",
+   "bytes": 18861,
+   "duration_sec": 2.28
+  },
+  {
+   "n": 129,
+   "speaker": "Kerem",
+   "bytes": 42669,
+   "duration_sec": 5.24
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "bytes": 18669,
+   "duration_sec": 2.24
+  },
+  {
+   "n": 131,
+   "speaker": "Kerem",
+   "bytes": 39405,
+   "duration_sec": 4.84
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "bytes": 15981,
+   "duration_sec": 1.92
+  },
+  {
+   "n": 133,
+   "speaker": "Kerem",
+   "bytes": 30381,
+   "duration_sec": 3.72
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "bytes": 13869,
+   "duration_sec": 1.64
+  },
+  {
+   "n": 135,
+   "speaker": "Kerem",
+   "bytes": 36909,
+   "duration_sec": 4.52
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "bytes": 21741,
+   "duration_sec": 2.64
+  },
+  {
+   "n": 137,
+   "speaker": "Kerem",
+   "bytes": 15789,
+   "duration_sec": 1.88
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "bytes": 11181,
+   "duration_sec": 1.32
+  },
+  {
+   "n": 139,
+   "speaker": "Kerem",
+   "bytes": 34605,
+   "duration_sec": 4.24
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "bytes": 11565,
+   "duration_sec": 1.36
+  },
+  {
+   "n": 141,
+   "speaker": "Kerem",
+   "bytes": 38829,
+   "duration_sec": 4.76
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "bytes": 11949,
+   "duration_sec": 1.4
+  },
+  {
+   "n": 143,
+   "speaker": "Kerem",
+   "bytes": 42861,
+   "duration_sec": 5.28
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "bytes": 13101,
+   "duration_sec": 1.56
+  },
+  {
+   "n": 145,
+   "speaker": "Kerem",
+   "bytes": 36909,
+   "duration_sec": 4.52
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "bytes": 13485,
+   "duration_sec": 1.6
+  },
+  {
+   "n": 147,
+   "speaker": "Kerem",
+   "bytes": 47085,
+   "duration_sec": 5.8
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "bytes": 20589,
+   "duration_sec": 2.48
+  },
+  {
+   "n": 149,
+   "speaker": "Kerem",
+   "bytes": 39021,
+   "duration_sec": 4.8
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "bytes": 21165,
+   "duration_sec": 2.56
+  },
+  {
+   "n": 151,
+   "speaker": "Kerem",
+   "bytes": 34221,
+   "duration_sec": 4.2
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "bytes": 11181,
+   "duration_sec": 1.32
+  },
+  {
+   "n": 153,
+   "speaker": "Kerem",
+   "bytes": 49389,
+   "duration_sec": 6.08
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "bytes": 9261,
+   "duration_sec": 1.08
+  },
+  {
+   "n": 155,
+   "speaker": "Kerem",
+   "bytes": 29421,
+   "duration_sec": 3.6
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "bytes": 13101,
+   "duration_sec": 1.56
+  },
+  {
+   "n": 157,
+   "speaker": "Kerem",
+   "bytes": 31341,
+   "duration_sec": 3.84
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "bytes": 13869,
+   "duration_sec": 1.64
+  },
+  {
+   "n": 159,
+   "speaker": "Kerem",
+   "bytes": 35181,
+   "duration_sec": 4.32
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "bytes": 16941,
+   "duration_sec": 2.04
+  },
+  {
+   "n": 161,
+   "speaker": "Kerem",
+   "bytes": 41325,
+   "duration_sec": 5.08
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "bytes": 9645,
+   "duration_sec": 1.12
+  },
+  {
+   "n": 163,
+   "speaker": "Kerem",
+   "bytes": 28461,
+   "duration_sec": 3.48
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "bytes": 14445,
+   "duration_sec": 1.72
+  },
+  {
+   "n": 165,
+   "speaker": "Kerem",
+   "bytes": 33645,
+   "duration_sec": 4.12
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "bytes": 13869,
+   "duration_sec": 1.64
+  },
+  {
+   "n": 167,
+   "speaker": "Kerem",
+   "bytes": 33645,
+   "duration_sec": 4.12
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "bytes": 21549,
+   "duration_sec": 2.6
+  },
+  {
+   "n": 169,
+   "speaker": "Kerem",
+   "bytes": 26349,
+   "duration_sec": 3.2
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "bytes": 13101,
+   "duration_sec": 1.56
+  },
+  {
+   "n": 171,
+   "speaker": "Kerem",
+   "bytes": 59565,
+   "duration_sec": 7.36
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "bytes": 13869,
+   "duration_sec": 1.64
+  },
+  {
+   "n": 173,
+   "speaker": "Kerem",
+   "bytes": 34605,
+   "duration_sec": 4.24
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "bytes": 17325,
+   "duration_sec": 2.08
+  },
+  {
+   "n": 175,
+   "speaker": "Kerem",
+   "bytes": 34989,
+   "duration_sec": 4.28
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "bytes": 18669,
+   "duration_sec": 2.24
+  },
+  {
+   "n": 177,
+   "speaker": "Kerem",
+   "bytes": 72429,
+   "duration_sec": 8.96
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "bytes": 21741,
+   "duration_sec": 2.64
+  },
+  {
+   "n": 179,
+   "speaker": "Kerem",
+   "bytes": 38829,
+   "duration_sec": 4.76
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "bytes": 13869,
+   "duration_sec": 1.64
+  },
+  {
+   "n": 181,
+   "speaker": "Kerem",
+   "bytes": 36141,
+   "duration_sec": 4.44
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "bytes": 11949,
+   "duration_sec": 1.4
+  },
+  {
+   "n": 183,
+   "speaker": "Kerem",
+   "bytes": 28461,
+   "duration_sec": 3.48
+  },
+  {
+   "n": 184,
+   "speaker": "Elif",
+   "bytes": 19629,
+   "duration_sec": 2.36
+  },
+  {
+   "n": 185,
+   "speaker": "Elif",
+   "bytes": 21741,
+   "duration_sec": 2.64
+  },
+  {
+   "n": 186,
+   "speaker": "Elif",
+   "bytes": 30765,
+   "duration_sec": 3.76
+  },
+  {
+   "n": 187,
+   "speaker": "Elif",
+   "bytes": 44589,
+   "duration_sec": 5.48
+  },
+  {
+   "n": 188,
+   "speaker": "Elif",
+   "bytes": 33645,
+   "duration_sec": 4.12
+  },
+  {
+   "n": 189,
+   "speaker": "Elif",
+   "bytes": 43245,
+   "duration_sec": 5.32
+  },
+  {
+   "n": 190,
+   "speaker": "Elif",
+   "bytes": 20205,
+   "duration_sec": 2.44
+  },
+  {
+   "n": 191,
+   "speaker": "Elif",
+   "bytes": 20781,
+   "duration_sec": 2.52
+  },
+  {
+   "n": 192,
+   "speaker": "Kerem",
+   "bytes": 28461,
+   "duration_sec": 3.48
+  },
+  {
+   "n": 193,
+   "speaker": "Elif",
+   "bytes": 8301,
+   "duration_sec": 0.96
+  },
+  {
+   "n": 194,
+   "speaker": "Kerem",
+   "bytes": 36909,
+   "duration_sec": 4.52
+  },
+  {
+   "n": 195,
+   "speaker": "Elif",
+   "bytes": 12525,
+   "duration_sec": 1.48
+  },
+  {
+   "n": 196,
+   "speaker": "Kerem",
+   "bytes": 43629,
+   "duration_sec": 5.36
+  },
+  {
+   "n": 197,
+   "speaker": "Elif",
+   "bytes": 12909,
+   "duration_sec": 1.52
+  },
+  {
+   "n": 198,
+   "speaker": "Kerem",
+   "bytes": 40941,
+   "duration_sec": 5.04
+  },
+  {
+   "n": 199,
+   "speaker": "Elif",
+   "bytes": 29421,
+   "duration_sec": 3.6
+  },
+  {
+   "n": 200,
+   "speaker": "Kerem",
+   "bytes": 35949,
+   "duration_sec": 4.4
+  },
+  {
+   "n": 201,
+   "speaker": "Elif",
+   "bytes": 20205,
+   "duration_sec": 2.44
+  },
+  {
+   "n": 202,
+   "speaker": "Kerem",
+   "bytes": 31149,
+   "duration_sec": 3.8
+  },
+  {
+   "n": 203,
+   "speaker": "Elif",
+   "bytes": 15405,
+   "duration_sec": 1.84
+  },
+  {
+   "n": 204,
+   "speaker": "Kerem",
+   "bytes": 48429,
+   "duration_sec": 5.96
+  },
+  {
+   "n": 205,
+   "speaker": "Elif",
+   "bytes": 11949,
+   "duration_sec": 1.4
+  },
+  {
+   "n": 206,
+   "speaker": "Kerem",
+   "bytes": 43821,
+   "duration_sec": 5.4
+  },
+  {
+   "n": 207,
+   "speaker": "Elif",
+   "bytes": 16749,
+   "duration_sec": 2.0
+  },
+  {
+   "n": 208,
+   "speaker": "Kerem",
+   "bytes": 32301,
+   "duration_sec": 3.96
+  },
+  {
+   "n": 209,
+   "speaker": "Elif",
+   "bytes": 16749,
+   "duration_sec": 2.0
+  },
+  {
+   "n": 210,
+   "speaker": "Kerem",
+   "bytes": 30189,
+   "duration_sec": 3.68
+  },
+  {
+   "n": 211,
+   "speaker": "Elif",
+   "bytes": 11181,
+   "duration_sec": 1.32
+  },
+  {
+   "n": 212,
+   "speaker": "Kerem",
+   "bytes": 49581,
+   "duration_sec": 6.12
+  },
+  {
+   "n": 213,
+   "speaker": "Elif",
+   "bytes": 20205,
+   "duration_sec": 2.44
+  },
+  {
+   "n": 214,
+   "speaker": "Kerem",
+   "bytes": 35949,
+   "duration_sec": 4.4
+  },
+  {
+   "n": 215,
+   "speaker": "Elif",
+   "bytes": 12141,
+   "duration_sec": 1.44
+  },
+  {
+   "n": 216,
+   "speaker": "Kerem",
+   "bytes": 38445,
+   "duration_sec": 4.72
+  },
+  {
+   "n": 217,
+   "speaker": "Elif",
+   "bytes": 11181,
+   "duration_sec": 1.32
+  },
+  {
+   "n": 218,
+   "speaker": "Kerem",
+   "bytes": 21549,
+   "duration_sec": 2.6
+  },
+  {
+   "n": 219,
+   "speaker": "Elif",
+   "bytes": 20205,
+   "duration_sec": 2.44
+  },
+  {
+   "n": 220,
+   "speaker": "Kerem",
+   "bytes": 23085,
+   "duration_sec": 2.8
+  },
+  {
+   "n": 221,
+   "speaker": "Elif",
+   "bytes": 9261,
+   "duration_sec": 1.08
+  },
+  {
+   "n": 222,
+   "speaker": "Kerem",
+   "bytes": 29421,
+   "duration_sec": 3.6
+  },
+  {
+   "n": 223,
+   "speaker": "Elif",
+   "bytes": 12909,
+   "duration_sec": 1.52
+  },
+  {
+   "n": 224,
+   "speaker": "Kerem",
+   "bytes": 46509,
+   "duration_sec": 5.72
+  },
+  {
+   "n": 225,
+   "speaker": "Elif",
+   "bytes": 17709,
+   "duration_sec": 2.12
+  },
+  {
+   "n": 226,
+   "speaker": "Kerem",
+   "bytes": 39405,
+   "duration_sec": 4.84
+  },
+  {
+   "n": 227,
+   "speaker": "Elif",
+   "bytes": 22701,
+   "duration_sec": 2.76
+  },
+  {
+   "n": 228,
+   "speaker": "Kerem",
+   "bytes": 33069,
+   "duration_sec": 4.04
+  },
+  {
+   "n": 229,
+   "speaker": "Elif",
+   "bytes": 14061,
+   "duration_sec": 1.68
+  },
+  {
+   "n": 230,
+   "speaker": "Kerem",
+   "bytes": 33261,
+   "duration_sec": 4.08
+  },
+  {
+   "n": 231,
+   "speaker": "Elif",
+   "bytes": 16365,
+   "duration_sec": 1.96
+  },
+  {
+   "n": 232,
+   "speaker": "Kerem",
+   "bytes": 36909,
+   "duration_sec": 4.52
+  },
+  {
+   "n": 233,
+   "speaker": "Elif",
+   "bytes": 10221,
+   "duration_sec": 1.2
+  },
+  {
+   "n": 234,
+   "speaker": "Kerem",
+   "bytes": 45549,
+   "duration_sec": 5.6
+  },
+  {
+   "n": 235,
+   "speaker": "Elif",
+   "bytes": 12909,
+   "duration_sec": 1.52
+  },
+  {
+   "n": 236,
+   "speaker": "Kerem",
+   "bytes": 44205,
+   "duration_sec": 5.44
+  },
+  {
+   "n": 237,
+   "speaker": "Elif",
+   "bytes": 18285,
+   "duration_sec": 2.2
+  },
+  {
+   "n": 238,
+   "speaker": "Kerem",
+   "bytes": 33645,
+   "duration_sec": 4.12
+  },
+  {
+   "n": 239,
+   "speaker": "Elif",
+   "bytes": 17901,
+   "duration_sec": 2.16
+  },
+  {
+   "n": 240,
+   "speaker": "Kerem",
+   "bytes": 40749,
+   "duration_sec": 5.0
+  },
+  {
+   "n": 241,
+   "speaker": "Elif",
+   "bytes": 20781,
+   "duration_sec": 2.52
+  },
+  {
+   "n": 242,
+   "speaker": "Kerem",
+   "bytes": 43629,
+   "duration_sec": 5.36
+  },
+  {
+   "n": 243,
+   "speaker": "Elif",
+   "bytes": 11565,
+   "duration_sec": 1.36
+  },
+  {
+   "n": 244,
+   "speaker": "Kerem",
+   "bytes": 34029,
+   "duration_sec": 4.16
+  },
+  {
+   "n": 245,
+   "speaker": "Elif",
+   "bytes": 10029,
+   "duration_sec": 1.16
+  },
+  {
+   "n": 246,
+   "speaker": "Kerem",
+   "bytes": 28845,
+   "duration_sec": 3.52
+  },
+  {
+   "n": 247,
+   "speaker": "Elif",
+   "bytes": 10989,
+   "duration_sec": 1.28
+  },
+  {
+   "n": 248,
+   "speaker": "Kerem",
+   "bytes": 25965,
+   "duration_sec": 3.16
+  },
+  {
+   "n": 249,
+   "speaker": "Elif",
+   "bytes": 15405,
+   "duration_sec": 1.84
+  },
+  {
+   "n": 250,
+   "speaker": "Kerem",
+   "bytes": 55149,
+   "duration_sec": 6.8
+  },
+  {
+   "n": 251,
+   "speaker": "Elif",
+   "bytes": 15981,
+   "duration_sec": 1.92
+  },
+  {
+   "n": 252,
+   "speaker": "Kerem",
+   "bytes": 25581,
+   "duration_sec": 3.12
+  },
+  {
+   "n": 253,
+   "speaker": "Elif",
+   "bytes": 24429,
+   "duration_sec": 2.96
+  },
+  {
+   "n": 254,
+   "speaker": "Kerem",
+   "bytes": 40365,
+   "duration_sec": 4.96
+  },
+  {
+   "n": 255,
+   "speaker": "Elif",
+   "bytes": 9645,
+   "duration_sec": 1.12
+  },
+  {
+   "n": 256,
+   "speaker": "Kerem",
+   "bytes": 36909,
+   "duration_sec": 4.52
+  },
+  {
+   "n": 257,
+   "speaker": "Elif",
+   "bytes": 11565,
+   "duration_sec": 1.36
+  },
+  {
+   "n": 258,
+   "speaker": "Kerem",
+   "bytes": 29229,
+   "duration_sec": 3.56
+  },
+  {
+   "n": 259,
+   "speaker": "Elif",
+   "bytes": 12909,
+   "duration_sec": 1.52
+  },
+  {
+   "n": 260,
+   "speaker": "Kerem",
+   "bytes": 28269,
+   "duration_sec": 3.44
+  },
+  {
+   "n": 261,
+   "speaker": "Elif",
+   "bytes": 20205,
+   "duration_sec": 2.44
+  },
+  {
+   "n": 262,
+   "speaker": "Kerem",
+   "bytes": 58029,
+   "duration_sec": 7.16
+  },
+  {
+   "n": 263,
+   "speaker": "Elif",
+   "bytes": 17709,
+   "duration_sec": 2.12
+  },
+  {
+   "n": 264,
+   "speaker": "Kerem",
+   "bytes": 27501,
+   "duration_sec": 3.36
+  },
+  {
+   "n": 265,
+   "speaker": "Elif",
+   "bytes": 17901,
+   "duration_sec": 2.16
+  },
+  {
+   "n": 266,
+   "speaker": "Kerem",
+   "bytes": 28845,
+   "duration_sec": 3.52
+  },
+  {
+   "n": 267,
+   "speaker": "Elif",
+   "bytes": 12909,
+   "duration_sec": 1.52
+  },
+  {
+   "n": 268,
+   "speaker": "Kerem",
+   "bytes": 50925,
+   "duration_sec": 6.28
+  },
+  {
+   "n": 269,
+   "speaker": "Elif",
+   "bytes": 13485,
+   "duration_sec": 1.6
+  },
+  {
+   "n": 270,
+   "speaker": "Kerem",
+   "bytes": 41709,
+   "duration_sec": 5.12
+  },
+  {
+   "n": 271,
+   "speaker": "Elif",
+   "bytes": 23469,
+   "duration_sec": 2.84
+  },
+  {
+   "n": 272,
+   "speaker": "Elif",
+   "bytes": 28461,
+   "duration_sec": 3.48
+  },
+  {
+   "n": 273,
+   "speaker": "Elif",
+   "bytes": 38829,
+   "duration_sec": 4.76
+  },
+  {
+   "n": 274,
+   "speaker": "Elif",
+   "bytes": 37485,
+   "duration_sec": 4.6
+  },
+  {
+   "n": 275,
+   "speaker": "Elif",
+   "bytes": 49581,
+   "duration_sec": 6.12
+  },
+  {
+   "n": 276,
+   "speaker": "Elif",
+   "bytes": 15021,
+   "duration_sec": 1.8
+  },
+  {
+   "n": 277,
+   "speaker": "Elif",
+   "bytes": 24621,
+   "duration_sec": 3.0
+  },
+  {
+   "n": 278,
+   "speaker": "Elif",
+   "bytes": 31341,
+   "duration_sec": 3.84
+  },
+  {
+   "n": 279,
+   "speaker": "Elif",
+   "bytes": 27501,
+   "duration_sec": 3.36
+  },
+  {
+   "n": 280,
+   "speaker": "Elif",
+   "bytes": 28269,
+   "duration_sec": 3.44
+  },
+  {
+   "n": 281,
+   "speaker": "Elif",
+   "bytes": 34029,
+   "duration_sec": 4.16
+  },
+  {
+   "n": 282,
+   "speaker": "Elif",
+   "bytes": 29229,
+   "duration_sec": 3.56
+  },
+  {
+   "n": 283,
+   "speaker": "Elif",
+   "bytes": 29229,
+   "duration_sec": 3.56
+  },
+  {
+   "n": 284,
+   "speaker": "Elif",
+   "bytes": 30381,
+   "duration_sec": 3.72
+  },
+  {
+   "n": 285,
+   "speaker": "Elif",
+   "bytes": 30765,
+   "duration_sec": 3.76
+  },
+  {
+   "n": 286,
+   "speaker": "Elif",
+   "bytes": 32301,
+   "duration_sec": 3.96
+  },
+  {
+   "n": 287,
+   "speaker": "Elif",
+   "bytes": 35949,
+   "duration_sec": 4.4
+  },
+  {
+   "n": 288,
+   "speaker": "Elif",
+   "bytes": 52845,
+   "duration_sec": 6.52
+  },
+  {
+   "n": 289,
+   "speaker": "Elif",
+   "bytes": 54381,
+   "duration_sec": 6.72
+  },
+  {
+   "n": 290,
+   "speaker": "Elif",
+   "bytes": 48045,
+   "duration_sec": 5.92
+  },
+  {
+   "n": 291,
+   "speaker": "Elif",
+   "bytes": 40365,
+   "duration_sec": 4.96
+  },
+  {
+   "n": 292,
+   "speaker": "Elif",
+   "bytes": 47469,
+   "duration_sec": 5.84
+  },
+  {
+   "n": 293,
+   "speaker": "Elif",
+   "bytes": 53421,
+   "duration_sec": 6.6
+  },
+  {
+   "n": 294,
+   "speaker": "Elif",
+   "bytes": 40941,
+   "duration_sec": 5.04
+  },
+  {
+   "n": 295,
+   "speaker": "Elif",
+   "bytes": 36525,
+   "duration_sec": 4.48
+  },
+  {
+   "n": 296,
+   "speaker": "Elif",
+   "bytes": 35949,
+   "duration_sec": 4.4
+  },
+  {
+   "n": 297,
+   "speaker": "Elif",
+   "bytes": 58221,
+   "duration_sec": 7.2
+  },
+  {
+   "n": 298,
+   "speaker": "Elif",
+   "bytes": 28461,
+   "duration_sec": 3.48
+  },
+  {
+   "n": 299,
+   "speaker": "Elif",
+   "bytes": 20205,
+   "duration_sec": 2.44
+  },
+  {
+   "n": 300,
+   "speaker": "Elif",
+   "bytes": 91245,
+   "duration_sec": 11.32
+  },
+  {
+   "n": 301,
+   "speaker": "Elif",
+   "bytes": 36525,
+   "duration_sec": 4.48
+  },
+  {
+   "n": 302,
+   "speaker": "Elif",
+   "bytes": 65901,
+   "duration_sec": 8.16
+  },
+  {
+   "n": 303,
+   "speaker": "Elif",
+   "bytes": 24621,
+   "duration_sec": 3.0
+  },
+  {
+   "n": 304,
+   "speaker": "Elif",
+   "bytes": 66669,
+   "duration_sec": 8.24
+  },
+  {
+   "n": 305,
+   "speaker": "Elif",
+   "bytes": 26541,
+   "duration_sec": 3.24
+  },
+  {
+   "n": 306,
+   "speaker": "Elif",
+   "bytes": 71085,
+   "duration_sec": 8.8
+  },
+  {
+   "n": 307,
+   "speaker": "Elif",
+   "bytes": 25389,
+   "duration_sec": 3.08
+  },
+  {
+   "n": 308,
+   "speaker": "Elif",
+   "bytes": 72621,
+   "duration_sec": 9.0
+  },
+  {
+   "n": 309,
+   "speaker": "Elif",
+   "bytes": 14829,
+   "duration_sec": 1.76
+  },
+  {
+   "n": 310,
+   "speaker": "Elif",
+   "bytes": 71469,
+   "duration_sec": 8.84
+  },
+  {
+   "n": 311,
+   "speaker": "Elif",
+   "bytes": 16749,
+   "duration_sec": 2.0
+  },
+  {
+   "n": 312,
+   "speaker": "Elif",
+   "bytes": 106605,
+   "duration_sec": 13.24
+  },
+  {
+   "n": 313,
+   "speaker": "Elif",
+   "bytes": 92781,
+   "duration_sec": 11.52
+  },
+  {
+   "n": 314,
+   "speaker": "Elif",
+   "bytes": 78381,
+   "duration_sec": 9.72
+  },
+  {
+   "n": 315,
+   "speaker": "Elif",
+   "bytes": 68589,
+   "duration_sec": 8.48
+  },
+  {
+   "n": 316,
+   "speaker": "Elif",
+   "bytes": 112749,
+   "duration_sec": 14.0
+  },
+  {
+   "n": 317,
+   "speaker": "Elif",
+   "bytes": 62829,
+   "duration_sec": 7.76
+  },
+  {
+   "n": 318,
+   "speaker": "Elif",
+   "bytes": 117549,
+   "duration_sec": 14.6
+  },
+  {
+   "n": 319,
+   "speaker": "Elif",
+   "bytes": 56301,
+   "duration_sec": 6.96
+  },
+  {
+   "n": 320,
+   "speaker": "Elif",
+   "bytes": 55725,
+   "duration_sec": 6.88
+  },
+  {
+   "n": 321,
+   "speaker": "Elif",
+   "bytes": 39789,
+   "duration_sec": 4.88
+  },
+  {
+   "n": 322,
+   "speaker": "Elif",
+   "bytes": 33261,
+   "duration_sec": 4.08
+  },
+  {
+   "n": 323,
+   "speaker": "Elif",
+   "bytes": 52461,
+   "duration_sec": 6.48
+  },
+  {
+   "n": 324,
+   "speaker": "Elif",
+   "bytes": 32109,
+   "duration_sec": 3.92
+  },
+  {
+   "n": 325,
+   "speaker": "Elif",
+   "bytes": 39405,
+   "duration_sec": 4.84
+  },
+  {
+   "n": 326,
+   "speaker": "Elif",
+   "bytes": 42669,
+   "duration_sec": 5.24
+  },
+  {
+   "n": 327,
+   "speaker": "Elif",
+   "bytes": 34989,
+   "duration_sec": 4.28
+  },
+  {
+   "n": 328,
+   "speaker": "Elif",
+   "bytes": 28269,
+   "duration_sec": 3.44
+  }
+ ]
+}
