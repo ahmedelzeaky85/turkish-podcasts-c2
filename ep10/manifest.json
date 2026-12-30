@@ -1,0 +1,41 @@
+{
+ "id": "tr-c2-ep10",
+ "order": 10,
+ "level": "C2",
+ "language": "tr",
+ "titleEn": "Tabela",
+ "titleAr": "اللافتة",
+ "durationSeconds": 1263.06,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 31079416,
+   "sha256": "4594b3fe77e12fa5e8e49d33c12e9f4ad83591d5367edfbd5aad422a17137343"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 21221086,
+   "sha256": "3c40afd94856c68322f7aec224158e0ce7e21908b269483e68eee2ad26c733df"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 16824850,
+   "sha256": "4848316deca867bc7fce0a1f69cb233f5ef975403097b6c6c10b0513c342d92c"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 309,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 309,
+  "ver": "8e90cdc0",
+  "prefix": "tr-c2-ep10"
+ },
+ "arVtt": "ep10.ar.vtt",
+ "arVttBytes": 28462,
+ "arVttSha256": "0b8afa1f6f02d10a0337da205d80443d2f9aff71261be6f8fc38dfbf1e13bcdc",
+ "arabicLatinLines": []
+}
