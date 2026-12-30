@@ -1,0 +1,41 @@
+{
+ "id": "tr-c2-ep12",
+ "order": 12,
+ "level": "C2",
+ "language": "tr",
+ "titleEn": "Sessizlik",
+ "titleAr": "الصمت",
+ "durationSeconds": 1261.96,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 31005551,
+   "sha256": "aca42004ffc5eed18a83929e96203ca4ea4f9f9a98701423c198e79e379f62d4"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 21167095,
+   "sha256": "18ccf1f1557798dfff75feadac19b2c53357e6af78c7bfde061bae827e92650c"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 16735389,
+   "sha256": "9e71cc4f9ac0135fd16e1843006009c27e9742e20a3cbc1802b736e4534057eb"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 311,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep12/lines/",
+  "ext": "mp3",
+  "count": 311,
+  "ver": "3d912f95",
+  "prefix": "tr-c2-ep12"
+ },
+ "arVtt": "ep12.ar.vtt",
+ "arVttBytes": 28392,
+ "arVttSha256": "e2871fdfd2fa2029e16bea0bb748200ec4dae78a85b8c13183e6757b28e5f3fe",
+ "arabicLatinLines": []
+}
