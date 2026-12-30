@@ -1,0 +1,41 @@
+{
+ "id": "tr-c2-ep17",
+ "order": 17,
+ "level": "C2",
+ "language": "tr",
+ "titleEn": "Kırk Öğretmen",
+ "titleAr": "أربعون مدرساً",
+ "durationSeconds": 1162.07,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 28669568,
+   "sha256": "d55a3caf0648684260957af58f458034a3f957cf89cacd2c8efb4545e72a7a88"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 19613745,
+   "sha256": "32ea3f850c7d73b9b39a8c5fef499bee84efea87c348595f2641753dc4e399ba"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 15438616,
+   "sha256": "6e3106c8b5c3bace4b38b34c46391e2fa8af144c697f9ef7939b926fd5ee0b7d"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 280,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep17/lines/",
+  "ext": "mp3",
+  "count": 280,
+  "ver": "85519dc0",
+  "prefix": "tr-c2-ep17"
+ },
+ "arVtt": "ep17.ar.vtt",
+ "arVttBytes": 25661,
+ "arVttSha256": "50479e788ea340d039bfd27170079390022cbc9f476e32f6e9e46a1dec49ac66",
+ "arabicLatinLines": []
+}
