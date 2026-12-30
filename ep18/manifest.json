@@ -1,0 +1,41 @@
+{
+ "id": "tr-c2-ep18",
+ "order": 18,
+ "level": "C2",
+ "language": "tr",
+ "titleEn": "İlk Ölçüm",
+ "titleAr": "القياس الأول",
+ "durationSeconds": 1162.25,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 28808779,
+   "sha256": "00aaba99d4a0fd08e7610b51e9c3805374fd43ff700ea6c703ec3aafe75e8d9e"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 19541216,
+   "sha256": "6346cf850a3e042b038a13d6ab72d3f1aa5432090dca22a74638148280955b9d"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 15351926,
+   "sha256": "0f715aa9a707e827aba5b869949bf82eb72fa5e55397a7240a9f28f6339363ed"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 294,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep18/lines/",
+  "ext": "mp3",
+  "count": 294,
+  "ver": "d881d9e2",
+  "prefix": "tr-c2-ep18"
+ },
+ "arVtt": "ep18.ar.vtt",
+ "arVttBytes": 25891,
+ "arVttSha256": "49c28683fe4e9f99f2efa30770ae5f6f8df47ea77e9e8d7baf5b541a763c5285",
+ "arabicLatinLines": []
+}
