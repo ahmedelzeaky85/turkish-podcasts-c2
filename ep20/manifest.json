@@ -1,0 +1,41 @@
+{
+ "id": "tr-c2-ep20",
+ "order": 20,
+ "level": "C2",
+ "language": "tr",
+ "titleEn": "Son Ölçüm",
+ "titleAr": "القياس الأخير",
+ "durationSeconds": 1166.33,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 28710227,
+   "sha256": "59933def73515ac803ef1239e2d43dd76b77bf5f0b2d9da1477d5b354c7dcb55"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 19593048,
+   "sha256": "4e0a3b506cb4677c8fd3ff52f80d3e50ee1f64629875d76557bf7e0cec3e9272"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 15455945,
+   "sha256": "4050170f9515f950595cebc47aba34588bb780bc5c7eaf5dbe7be58d8b8913ba"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 286,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep20/lines/",
+  "ext": "mp3",
+  "count": 286,
+  "ver": "37247b6d",
+  "prefix": "tr-c2-ep20"
+ },
+ "arVtt": "ep20.ar.vtt",
+ "arVttBytes": 26366,
+ "arVttSha256": "0fe479eaa08ae4a140d9d52ff171ba5a965cea00017552dcd7ade9783fb9ad51",
+ "arabicLatinLines": []
+}
