@@ -1,0 +1,41 @@
+{
+ "id": "tr-c2-ep06",
+ "order": 6,
+ "level": "C2",
+ "language": "tr",
+ "titleEn": "Ön Denetim",
+ "titleAr": "التدقيق الأولي",
+ "durationSeconds": 1365.62,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 33909354,
+   "sha256": "73b17833e17aa0d311d11d08bb0042e95488b9526fb3a37d50d16cffa1e0e895"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 23179884,
+   "sha256": "29a341b2afb8989b0678a27a293b6aafdb21e43fb3fcf415eb7a1007c189917a"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 18363254,
+   "sha256": "0ed1988445a6189b79835ec638fd7b36b965650772d6d715c3ee8412c9ea0a1c"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 321,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep06/lines/",
+  "ext": "mp3",
+  "count": 321,
+  "ver": "43cbaf3a",
+  "prefix": "tr-c2-ep06"
+ },
+ "arVtt": "ep06.ar.vtt",
+ "arVttBytes": 30940,
+ "arVttSha256": "6bcaaf9c7e1b06680c4f5de95ede3b684e45a726de11f517c988530414694f18",
+ "arabicLatinLines": []
+}
