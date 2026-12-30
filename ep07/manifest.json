@@ -1,0 +1,41 @@
+{
+ "id": "tr-c2-ep07",
+ "order": 7,
+ "level": "C2",
+ "language": "tr",
+ "titleEn": "Veda",
+ "titleAr": "الوداع",
+ "durationSeconds": 1313.6,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 32151418,
+   "sha256": "c9a9e7144e8a604b716ea208828614e43eec2f418b385c3f45294024c3b6a60a"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 22093546,
+   "sha256": "89f20864d0706b77acf5cffd928b0e6cb2d1567920aedf880429fe241a194553"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 17618893,
+   "sha256": "98bf4e173a2e5c1b30bc120860e3097ce3682766d4b14bfcc9040e955ecc5eb4"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 311,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep07/lines/",
+  "ext": "mp3",
+  "count": 311,
+  "ver": "c70c1cc1",
+  "prefix": "tr-c2-ep07"
+ },
+ "arVtt": "ep07.ar.vtt",
+ "arVttBytes": 28783,
+ "arVttSha256": "6dc2a24f579eb7b7892c70bf3073fc24ed5bcd4def67107edff489e180c3c5f9",
+ "arabicLatinLines": []
+}
