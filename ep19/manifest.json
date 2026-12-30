@@ -1,0 +1,41 @@
+{
+ "id": "tr-c2-ep19",
+ "order": 19,
+ "level": "C2",
+ "language": "tr",
+ "titleEn": "İkinci Şehir",
+ "titleAr": "المدينة الثانية",
+ "durationSeconds": 1133.63,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 27887124,
+   "sha256": "d3a7725cd38c5fa277a9d73a846d358c347c1248d3cde10dccbe69e2cc821c08"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 19054199,
+   "sha256": "cfb5251da1b05220e4d8dc53a6f704e064b8ed2be38a8cd918641a5aa73c25e3"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 15009862,
+   "sha256": "63bf294e7cff27f941f55f0b5f6a479f68182e30d4dba45f4730c42a539953e0"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 284,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep19/lines/",
+  "ext": "mp3",
+  "count": 284,
+  "ver": "0ba6032c",
+  "prefix": "tr-c2-ep19"
+ },
+ "arVtt": "ep19.ar.vtt",
+ "arVttBytes": 25098,
+ "arVttSha256": "bf9eedbcf19ee553546b06836929033aec11ff599d1543abbe474cc5428595d9",
+ "arabicLatinLines": []
+}

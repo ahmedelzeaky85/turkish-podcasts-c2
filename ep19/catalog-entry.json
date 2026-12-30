@@ -1,0 +1,2328 @@
+{
+ "id": "tr-c2-ep19",
+ "kind": "podcast",
+ "level": "C2",
+ "order": 19,
+ "titleEn": "İkinci Şehir",
+ "titleAr": "المدينة الثانية",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1133.63,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep19/720.mp4",
+   "bytes": 27887124,
+   "producerVerified": false,
+   "sha256": "d3a7725cd38c5fa277a9d73a846d358c347c1248d3cde10dccbe69e2cc821c08"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep19/480.mp4",
+   "bytes": 19054199,
+   "producerVerified": false,
+   "sha256": "cfb5251da1b05220e4d8dc53a6f704e064b8ed2be38a8cd918641a5aa73c25e3"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep19/240.mp4",
+   "bytes": 15009862,
+   "producerVerified": false,
+   "sha256": "63bf294e7cff27f941f55f0b5f6a479f68182e30d4dba45f4730c42a539953e0"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep19/ep19.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Herkese merhaba ve «Türkçe Kolay»a tekrar hoş geldiniz. Türkçeyi adım adım öğreten podcast.",
+   "ar": "مرحباً بعودتكم إلى «توركجه كولاي»، البودكاست الذي يعلّمكم التركية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.64
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bu, altıncı seviye, on dokuzuncu bölüm.",
+   "ar": "هذا هو المستوى المتقدم الثاني، الحلقة التاسعة عشرة.",
+   "start": 7.99,
+   "end": 11.63
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Bu bölümde ikinci şehirden bir teklif geliyor; ve teklif bir seçim istiyor.",
+   "ar": "في هذه الحلقة يصل عرض من المدينة الثانية؛ والعرض يطلب اختياراً.",
+   "start": 11.98,
+   "end": 17.82
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "C2'de bugünün işi karşı teklif: koşul koymak, gerekçe yazmak, ve seçmek.",
+   "ar": "عمل اليوم في هذا المستوى هو العرض المضاد: وضع الشروط، وكتابة التعليل، والاختيار.",
+   "start": 18.17,
+   "end": 25.29
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlıyoruz.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 25.64,
+   "end": 27.84
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Önce konuşmayı dinleyin, sonra bir daha dinleyin ve yüksek sesle tekrar edin.",
+   "ar": "استمعوا إلى المحادثة أولاً، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 28.19,
+   "end": 34.47
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Hikâye üç bölümden oluşuyor. Her bölümden sonra önemli cümleleri tekrar ediyorum.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 34.82,
+   "end": 41.82
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Sonunda on cümle tekrar ediyoruz ve siz yüksek sesle cevap veriyorsunuz.",
+   "ar": "وفي النهاية نراجع عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 42.17,
+   "end": 47.93
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 48.93,
+   "end": 51.13
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Birinci bölüm: teklif.",
+   "ar": "الجزء الأولى: العرض.",
+   "start": 52.13,
+   "end": 54.37
+  },
+  {
+   "n": 11,
+   "speaker": "Elif",
+   "en": "İkinci şehirden kim aradı?",
+   "ar": "ومن اتصل من المدينة الثانية؟",
+   "start": 54.72,
+   "end": 57.08
+  },
+  {
+   "n": 12,
+   "speaker": "Kerem",
+   "en": "Koordinatör; ve bu kez müdür de vardı.",
+   "ar": "المنسق؛ وهذه المرة كان المدير معه.",
+   "start": 57.43,
+   "end": 60.47
+  },
+  {
+   "n": 13,
+   "speaker": "Elif",
+   "en": "İkisi birlikte mi?",
+   "ar": "معاً؟",
+   "start": 60.82,
+   "end": 62.5
+  },
+  {
+   "n": 14,
+   "speaker": "Kerem",
+   "en": "Birlikte; ve bu bir işaret.",
+   "ar": "معاً؛ وهذه إشارة.",
+   "start": 62.85,
+   "end": 65.45
+  },
+  {
+   "n": 15,
+   "speaker": "Elif",
+   "en": "Nasıl bir işaret?",
+   "ar": "أي إشارة؟",
+   "start": 65.8,
+   "end": 67.64
+  },
+  {
+   "n": 16,
+   "speaker": "Kerem",
+   "en": "Ciddi bir teklif, iki kişiyle gelir.",
+   "ar": "العرض الجدي يأتي مع شخصين.",
+   "start": 67.99,
+   "end": 71.11
+  },
+  {
+   "n": 17,
+   "speaker": "Elif",
+   "en": "Ne teklif ettiler?",
+   "ar": "وماذا عرضوا؟",
+   "start": 71.46,
+   "end": 73.22
+  },
+  {
+   "n": 18,
+   "speaker": "Kerem",
+   "en": "Programın tamamını; ve tam zamanlı bir görev.",
+   "ar": "البرنامج كله؛ ووظيفة بدوام كامل.",
+   "start": 73.57,
+   "end": 78.01
+  },
+  {
+   "n": 19,
+   "speaker": "Elif",
+   "en": "Maaş söylediler mi?",
+   "ar": "وهل ذكروا راتباً؟",
+   "start": 78.36,
+   "end": 80.2
+  },
+  {
+   "n": 20,
+   "speaker": "Kerem",
+   "en": "Söylediler; ve iyi bir maaş.",
+   "ar": "ذكروا؛ وراتباً جيداً.",
+   "start": 80.55,
+   "end": 83.35
+  },
+  {
+   "n": 21,
+   "speaker": "Elif",
+   "en": "Ne kadar?",
+   "ar": "وكم؟",
+   "start": 83.7,
+   "end": 84.82
+  },
+  {
+   "n": 22,
+   "speaker": "Kerem",
+   "en": "Şimdiki gelirimin iki katı; ve iki yıllık sözleşme.",
+   "ar": "ضعف دخلي الحالي؛ وعقد لسنتين.",
+   "start": 85.17,
+   "end": 89.65
+  },
+  {
+   "n": 23,
+   "speaker": "Elif",
+   "en": "Bu büyük bir teklif.",
+   "ar": "هذا عرض كبير.",
+   "start": 90.0,
+   "end": 92.0
+  },
+  {
+   "n": 24,
+   "speaker": "Kerem",
+   "en": "Büyük; ve bir şartı var.",
+   "ar": "كبير؛ وفيه شرط.",
+   "start": 92.35,
+   "end": 94.75
+  },
+  {
+   "n": 25,
+   "speaker": "Elif",
+   "en": "Hangi şart?",
+   "ar": "أي شرط؟",
+   "start": 95.1,
+   "end": 96.46
+  },
+  {
+   "n": 26,
+   "speaker": "Kerem",
+   "en": "Orada tam zamanlı olacağım; ve başka şehirde çalışmayacağım.",
+   "ar": "سأكون هناك بدوام كامل؛ ولن أعمل في مدينة أخرى.",
+   "start": 96.81,
+   "end": 101.33
+  },
+  {
+   "n": 27,
+   "speaker": "Elif",
+   "en": "Yani üç şehri bırakacaksın.",
+   "ar": "أي ستترك ثلاث مدن.",
+   "start": 101.68,
+   "end": 104.28
+  },
+  {
+   "n": 28,
+   "speaker": "Kerem",
+   "en": "Üçünü de; ve dördüncüsü de yarım kalacak.",
+   "ar": "الثلاث؛ والرابعة ستبقى ناقصة أيضاً.",
+   "start": 104.63,
+   "end": 108.19
+  },
+  {
+   "n": 29,
+   "speaker": "Elif",
+   "en": "Ne hissettin telefonda?",
+   "ar": "وماذا شعرت في الهاتف؟",
+   "start": 108.54,
+   "end": 110.58
+  },
+  {
+   "n": 30,
+   "speaker": "Kerem",
+   "en": "Önce sevinç; ve sonra bir ağırlık.",
+   "ar": "أولاً فرحاً؛ ثم ثقلاً.",
+   "start": 110.93,
+   "end": 114.65
+  },
+  {
+   "n": 31,
+   "speaker": "Elif",
+   "en": "Sevinç neden?",
+   "ar": "ولماذا الفرح؟",
+   "start": 115.0,
+   "end": 116.56
+  },
+  {
+   "n": 32,
+   "speaker": "Kerem",
+   "en": "Çünkü iki yıl boyunca para düşünmeyeceğim.",
+   "ar": "لأنني لن أفكر في المال سنتين.",
+   "start": 116.91,
+   "end": 120.51
+  },
+  {
+   "n": 33,
+   "speaker": "Elif",
+   "en": "Ağırlık neden?",
+   "ar": "ولماذا الثقل؟",
+   "start": 120.86,
+   "end": 122.38
+  },
+  {
+   "n": 34,
+   "speaker": "Kerem",
+   "en": "Çünkü teklif bir iş değil, bir veda istiyor.",
+   "ar": "لأن العرض لا يطلب عملاً بل وداعاً.",
+   "start": 122.73,
+   "end": 126.29
+  },
+  {
+   "n": 35,
+   "speaker": "Elif",
+   "en": "Hemen cevap verdin mi?",
+   "ar": "وهل أجبت فوراً؟",
+   "start": 126.64,
+   "end": 128.52
+  },
+  {
+   "n": 36,
+   "speaker": "Kerem",
+   "en": "Vermedim; ve bir hafta istedim.",
+   "ar": "لم أجب؛ وطلبت أسبوعاً.",
+   "start": 128.87,
+   "end": 131.75
+  },
+  {
+   "n": 37,
+   "speaker": "Elif",
+   "en": "İyi yaptın.",
+   "ar": "أحسنت.",
+   "start": 132.1,
+   "end": 133.38
+  },
+  {
+   "n": 38,
+   "speaker": "Kerem",
+   "en": "İyi; ve bir hafta bana uzun geldi.",
+   "ar": "أحسنت؛ والأسبوع بدا لي طويلاً.",
+   "start": 133.73,
+   "end": 136.81
+  },
+  {
+   "n": 39,
+   "speaker": "Elif",
+   "en": "Neden?",
+   "ar": "ولماذا؟",
+   "start": 137.16,
+   "end": 138.24
+  },
+  {
+   "n": 40,
+   "speaker": "Kerem",
+   "en": "Çünkü karar zaten verilmişti; ve ben kabul etmek istemedim.",
+   "ar": "لأن القرار كان قد اتُّخذ؛ ولم أرد قبوله.",
+   "start": 138.59,
+   "end": 143.35
+  },
+  {
+   "n": 41,
+   "speaker": "Elif",
+   "en": "Hangi karar?",
+   "ar": "أي قرار؟",
+   "start": 143.7,
+   "end": 145.14
+  },
+  {
+   "n": 42,
+   "speaker": "Kerem",
+   "en": "Kalmak.",
+   "ar": "البقاء.",
+   "start": 145.49,
+   "end": 146.85
+  },
+  {
+   "n": 43,
+   "speaker": "Elif",
+   "en": "O zaman neden bir hafta istedin?",
+   "ar": "فلماذا طلبت أسبوعاً؟",
+   "start": 147.2,
+   "end": 149.84
+  },
+  {
+   "n": 44,
+   "speaker": "Kerem",
+   "en": "Çünkü ani cevap, karar değil, refleks.",
+   "ar": "لأن الجواب الفوري ليس قراراً بل رد فعل.",
+   "start": 150.19,
+   "end": 154.23
+  },
+  {
+   "n": 45,
+   "speaker": "Elif",
+   "en": "Bunu kim öğretti sana?",
+   "ar": "ومن علّمك هذا؟",
+   "start": 154.58,
+   "end": 156.7
+  },
+  {
+   "n": 46,
+   "speaker": "Kerem",
+   "en": "Nalan; ve geçen hafta.",
+   "ar": "نالان؛ الأسبوع الماضي.",
+   "start": 157.05,
+   "end": 159.57
+  },
+  {
+   "n": 47,
+   "speaker": "Elif",
+   "en": "Ne dedi?",
+   "ar": "وماذا قالت؟",
+   "start": 159.92,
+   "end": 161.24
+  },
+  {
+   "n": 48,
+   "speaker": "Kerem",
+   "en": "«Bir teklife evet demeden önce, hayır dediğinde ne kaybettiğini yaz.»",
+   "ar": "«قبل أن تقول نعم لعرض، اكتب ما تخسره إن قلت لا».",
+   "start": 161.59,
+   "end": 167.15
+  },
+  {
+   "n": 49,
+   "speaker": "Elif",
+   "en": "Ve sen yazdın mı?",
+   "ar": "وهل كتبت؟",
+   "start": 167.5,
+   "end": 169.3
+  },
+  {
+   "n": 50,
+   "speaker": "Kerem",
+   "en": "Yazdım; ve iki liste oldu.",
+   "ar": "كتبت؛ فصارت قائمتين.",
+   "start": 169.65,
+   "end": 172.77
+  },
+  {
+   "n": 51,
+   "speaker": "Elif",
+   "en": "İki liste mi?",
+   "ar": "قائمتان؟",
+   "start": 173.12,
+   "end": 174.64
+  },
+  {
+   "n": 52,
+   "speaker": "Kerem",
+   "en": "Bir liste kazançlar; ve bir liste kayıplar.",
+   "ar": "قائمة بالمكاسب؛ وقائمة بالخسائر.",
+   "start": 174.99,
+   "end": 179.23
+  },
+  {
+   "n": 53,
+   "speaker": "Elif",
+   "en": "Kazançlar hangileri?",
+   "ar": "وما المكاسب؟",
+   "start": 179.58,
+   "end": 181.7
+  },
+  {
+   "n": 54,
+   "speaker": "Kerem",
+   "en": "Para, iki yıl güvenlik, ve tek bir şehirde derinleşmek.",
+   "ar": "المال، وأمان سنتين، والتعمق في مدينة واحدة.",
+   "start": 182.05,
+   "end": 187.09
+  },
+  {
+   "n": 55,
+   "speaker": "Elif",
+   "en": "Kayıplar?",
+   "ar": "والخسائر؟",
+   "start": 187.44,
+   "end": 188.72
+  },
+  {
+   "n": 56,
+   "speaker": "Kerem",
+   "en": "Üç şehir; ve yazdığımız yöntem.",
+   "ar": "ثلاث مدن؛ والطريقة التي كتبناها.",
+   "start": 189.07,
+   "end": 192.19
+  },
+  {
+   "n": 57,
+   "speaker": "Elif",
+   "en": "Yöntem seninle mi gider?",
+   "ar": "أترحل الطريقة معك؟",
+   "start": 192.54,
+   "end": 194.78
+  },
+  {
+   "n": 58,
+   "speaker": "Kerem",
+   "en": "Hayır; ve bu önemli.",
+   "ar": "لا؛ وهذا مهم.",
+   "start": 195.13,
+   "end": 197.37
+  },
+  {
+   "n": 59,
+   "speaker": "Elif",
+   "en": "Neden önemli?",
+   "ar": "ولماذا مهم؟",
+   "start": 197.72,
+   "end": 199.2
+  },
+  {
+   "n": 60,
+   "speaker": "Kerem",
+   "en": "Çünkü yöntem artık bende değil; ve iki sayfalık bir metinde.",
+   "ar": "لأن الطريقة لم تعد عندي؛ بل في نص من صفحتين.",
+   "start": 199.55,
+   "end": 204.51
+  },
+  {
+   "n": 61,
+   "speaker": "Elif",
+   "en": "O zaman kayıp daha küçük.",
+   "ar": "إذن الخسارة أصغر.",
+   "start": 204.86,
+   "end": 207.22
+  },
+  {
+   "n": 62,
+   "speaker": "Kerem",
+   "en": "Daha küçük; ama bir kayıp var.",
+   "ar": "أصغر؛ لكن هناك خسارة.",
+   "start": 207.57,
+   "end": 210.41
+  },
+  {
+   "n": 63,
+   "speaker": "Elif",
+   "en": "Ne?",
+   "ar": "وما هي؟",
+   "start": 210.76,
+   "end": 211.8
+  },
+  {
+   "n": 64,
+   "speaker": "Kerem",
+   "en": "Nisan ölçümü; ve onu ben yapmalıyım.",
+   "ar": "قياس نيسان؛ وعليّ أن أجريه أنا.",
+   "start": 212.15,
+   "end": 215.47
+  },
+  {
+   "n": 65,
+   "speaker": "Elif",
+   "en": "Neden sen?",
+   "ar": "ولماذا أنت؟",
+   "start": 215.82,
+   "end": 217.18
+  },
+  {
+   "n": 66,
+   "speaker": "Kerem",
+   "en": "Çünkü düşük sayıyı yayınlayan kişi, ikinci ölçümü de yayınlamalı.",
+   "ar": "لأن من نشر رقماً منخفضاً عليه أن ينشر القياس الثاني أيضاً.",
+   "start": 217.53,
+   "end": 222.73
+  },
+  {
+   "n": 67,
+   "speaker": "Elif",
+   "en": "Bu bir gerekçe.",
+   "ar": "هذا تعليل.",
+   "start": 223.08,
+   "end": 224.68
+  },
+  {
+   "n": 68,
+   "speaker": "Kerem",
+   "en": "Gerekçe; ve tek gerekçe değil.",
+   "ar": "تعليل؛ وليس التعليل الوحيد.",
+   "start": 225.03,
+   "end": 228.23
+  },
+  {
+   "n": 69,
+   "speaker": "Elif",
+   "en": "Başka ne var?",
+   "ar": "وماذا أيضاً؟",
+   "start": 228.58,
+   "end": 230.02
+  },
+  {
+   "n": 70,
+   "speaker": "Kerem",
+   "en": "İkinci şehir beni istiyor; ama yöntemi istemiyor.",
+   "ar": "المدينة الثانية تريدني؛ لكنها لا تريد الطريقة.",
+   "start": 230.37,
+   "end": 234.53
+  },
+  {
+   "n": 71,
+   "speaker": "Elif",
+   "en": "Nereden biliyorsun?",
+   "ar": "ومن أين تعرف؟",
+   "start": 234.88,
+   "end": 236.56
+  },
+  {
+   "n": 72,
+   "speaker": "Kerem",
+   "en": "Teklifte «sizin yönteminiz» diyor; ve «bizim şehrimize uyarlanmış» demiyor.",
+   "ar": "العرض يقول «طريقتكم»؛ ولا يقول «مكيفة لمدينتنا».",
+   "start": 236.91,
+   "end": 242.51
+  },
+  {
+   "n": 73,
+   "speaker": "Elif",
+   "en": "Bu bir kelime oyunu mu?",
+   "ar": "أهذه لعبة كلمات؟",
+   "start": 242.86,
+   "end": 244.86
+  },
+  {
+   "n": 74,
+   "speaker": "Kerem",
+   "en": "Kelime oyunu; ve önemli bir kelime.",
+   "ar": "لعبة كلمات؛ وكلمة مهمة.",
+   "start": 245.21,
+   "end": 248.21
+  },
+  {
+   "n": 75,
+   "speaker": "Elif",
+   "en": "Yarın ne var?",
+   "ar": "وماذا غداً؟",
+   "start": 248.56,
+   "end": 250.24
+  },
+  {
+   "n": 76,
+   "speaker": "Kerem",
+   "en": "Yarın ikinci bir telefon; ve bir karşı teklif.",
+   "ar": "غداً هاتف ثانٍ؛ وعرض مضاد.",
+   "start": 250.59,
+   "end": 255.43
+  },
+  {
+   "n": 77,
+   "speaker": "Elif",
+   "en": "Birinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الأولى.",
+   "start": 256.43,
+   "end": 258.95
+  },
+  {
+   "n": 78,
+   "speaker": "Elif",
+   "en": "Ani cevap karar değil, reflekstir.",
+   "ar": "الجواب الفوري ليس قراراً بل رد فعل.",
+   "start": 259.3,
+   "end": 262.7
+  },
+  {
+   "n": 79,
+   "speaker": "Elif",
+   "en": "Bir daha: Ani cevap karar değil, reflekstir.",
+   "ar": "مرة أخرى: الجواب الفوري ليس قراراً بل رد فعل.",
+   "start": 263.05,
+   "end": 267.77
+  },
+  {
+   "n": 80,
+   "speaker": "Elif",
+   "en": "Bir teklife evet demeden önce, hayır dediğinde ne kaybettiğini yaz.",
+   "ar": "قبل أن تقول نعم لعرض، اكتب ما تخسره إن قلت لا.",
+   "start": 268.12,
+   "end": 273.24
+  },
+  {
+   "n": 81,
+   "speaker": "Elif",
+   "en": "Bir daha: Bir teklife evet demeden önce, hayır dediğinde ne kaybettiğini yaz.",
+   "ar": "مرة أخرى: قبل أن تقول نعم لعرض، اكتب ما تخسره إن قلت لا.",
+   "start": 273.59,
+   "end": 281.43
+  },
+  {
+   "n": 82,
+   "speaker": "Elif",
+   "en": "Ikinci bölüm: hesap.",
+   "ar": "الجزء الثانية: الحساب.",
+   "start": 282.43,
+   "end": 284.63
+  },
+  {
+   "n": 83,
+   "speaker": "Elif",
+   "en": "Karşı teklifi yazdın mı?",
+   "ar": "أكتبت العرض المضاد؟",
+   "start": 284.98,
+   "end": 287.1
+  },
+  {
+   "n": 84,
+   "speaker": "Kerem",
+   "en": "Yazdım; ve bir sayfayı geçmedi.",
+   "ar": "كتبته؛ ولم يتجاوز صفحة.",
+   "start": 287.45,
+   "end": 290.21
+  },
+  {
+   "n": 85,
+   "speaker": "Elif",
+   "en": "İçinde ne var?",
+   "ar": "وماذا فيه؟",
+   "start": 290.56,
+   "end": 292.12
+  },
+  {
+   "n": 86,
+   "speaker": "Kerem",
+   "en": "Üç madde: hayır, evet, ve bir şart.",
+   "ar": "ثلاث مواد: لا، ونعم، وشرط.",
+   "start": 292.47,
+   "end": 297.11
+  },
+  {
+   "n": 87,
+   "speaker": "Elif",
+   "en": "Sırayla.",
+   "ar": "بالترتيب.",
+   "start": 297.46,
+   "end": 298.78
+  },
+  {
+   "n": 88,
+   "speaker": "Kerem",
+   "en": "Bir: tam zamanlı görevi kabul etmiyorum.",
+   "ar": "أولاً: لا أقبل الوظيفة بدوام كامل.",
+   "start": 299.13,
+   "end": 302.97
+  },
+  {
+   "n": 89,
+   "speaker": "Elif",
+   "en": "İki?",
+   "ar": "ثانياً؟",
+   "start": 303.32,
+   "end": 304.44
+  },
+  {
+   "n": 90,
+   "speaker": "Kerem",
+   "en": "İki: iki şehir için ortak bir protokol yapalım.",
+   "ar": "ثانياً: لنضع بروتوكولاً مشتركاً لمدينتين.",
+   "start": 304.79,
+   "end": 309.11
+  },
+  {
+   "n": 91,
+   "speaker": "Elif",
+   "en": "Üç?",
+   "ar": "ثالثاً؟",
+   "start": 309.46,
+   "end": 310.54
+  },
+  {
+   "n": 92,
+   "speaker": "Kerem",
+   "en": "Üç: ikinci şehirde yerel bir lider olsun; ve onu Nalan eğitsin.",
+   "ar": "ثالثاً: أن يكون في المدينة الثانية قائد محلي؛ وتدرّبه نالان.",
+   "start": 310.89,
+   "end": 316.57
+  },
+  {
+   "n": 93,
+   "speaker": "Elif",
+   "en": "Bu teklif onların teklifinden küçük.",
+   "ar": "هذا العرض أصغر من عرضهم.",
+   "start": 316.92,
+   "end": 320.16
+  },
+  {
+   "n": 94,
+   "speaker": "Kerem",
+   "en": "Küçük; ve sürdürülebilir.",
+   "ar": "أصغر؛ ومستدام.",
+   "start": 320.51,
+   "end": 323.07
+  },
+  {
+   "n": 95,
+   "speaker": "Elif",
+   "en": "Neden sürdürülebilir?",
+   "ar": "ولماذا مستدام؟",
+   "start": 323.42,
+   "end": 325.58
+  },
+  {
+   "n": 96,
+   "speaker": "Kerem",
+   "en": "Çünkü bir şehir bir kişiye bağlanırsa, o kişiyle biter.",
+   "ar": "لأن المدينة إن رُبطت بشخص انتهت بانتهائه.",
+   "start": 325.93,
+   "end": 330.53
+  },
+  {
+   "n": 97,
+   "speaker": "Elif",
+   "en": "Bunu onlara nasıl anlatacaksın?",
+   "ar": "وكيف ستشرح هذا لهم؟",
+   "start": 330.88,
+   "end": 333.64
+  },
+  {
+   "n": 98,
+   "speaker": "Kerem",
+   "en": "Bir örnekle; ve kendi şehirlerinden.",
+   "ar": "بمثال؛ ومن مدينتهم نفسها.",
+   "start": 333.99,
+   "end": 337.35
+  },
+  {
+   "n": 99,
+   "speaker": "Elif",
+   "en": "Hangi örnek?",
+   "ar": "أي مثال؟",
+   "start": 337.7,
+   "end": 339.26
+  },
+  {
+   "n": 100,
+   "speaker": "Kerem",
+   "en": "İkinci şehirde üç yıl önce bir program bitmiş; ve kimse nedenini bilmiyor.",
+   "ar": "في المدينة الثانية انتهى برنامج قبل ثلاث سنوات؛ ولا أحد يعرف السبب.",
+   "start": 339.61,
+   "end": 345.21
+  },
+  {
+   "n": 101,
+   "speaker": "Elif",
+   "en": "Neden bitmiş?",
+   "ar": "ولماذا انتهى؟",
+   "start": 345.56,
+   "end": 347.08
+  },
+  {
+   "n": 102,
+   "speaker": "Kerem",
+   "en": "Çünkü tek bir kişiye bağlıymış; ve o kişi gitmiş.",
+   "ar": "لأنه كان مربوطاً بشخص واحد؛ وذهب ذلك الشخص.",
+   "start": 347.43,
+   "end": 351.91
+  },
+  {
+   "n": 103,
+   "speaker": "Elif",
+   "en": "Bunu biliyorlar mı?",
+   "ar": "أيعرفون هذا؟",
+   "start": 352.26,
+   "end": 354.34
+  },
+  {
+   "n": 104,
+   "speaker": "Kerem",
+   "en": "Biliyorlar; ve bu yüzden beni istiyorlar.",
+   "ar": "يعرفون؛ ولهذا يريدونني.",
+   "start": 354.69,
+   "end": 357.93
+  },
+  {
+   "n": 105,
+   "speaker": "Elif",
+   "en": "Yani aynı hatayı tekrar ediyorlar.",
+   "ar": "إذن يكررون الخطأ نفسه.",
+   "start": 358.28,
+   "end": 361.52
+  },
+  {
+   "n": 106,
+   "speaker": "Kerem",
+   "en": "Tekrar ediyorlar; ve ben onlara bunu söyleyeceğim.",
+   "ar": "يكررونه؛ وسأقول لهم ذلك.",
+   "start": 361.87,
+   "end": 365.59
+  },
+  {
+   "n": 107,
+   "speaker": "Elif",
+   "en": "Bu cesur bir konuşma.",
+   "ar": "هذا حديث شجاع.",
+   "start": 365.94,
+   "end": 367.9
+  },
+  {
+   "n": 108,
+   "speaker": "Kerem",
+   "en": "Cesur; ve teklifi reddetmenin en iyi yolu.",
+   "ar": "شجاع؛ وأفضل طريق لرفض العرض.",
+   "start": 368.25,
+   "end": 372.37
+  },
+  {
+   "n": 109,
+   "speaker": "Elif",
+   "en": "Neden en iyi yol?",
+   "ar": "ولماذا أفضل طريق؟",
+   "start": 372.72,
+   "end": 374.88
+  },
+  {
+   "n": 110,
+   "speaker": "Kerem",
+   "en": "Çünkü «hayır» demek kolay; ve «neden hayır» demek ikna eder.",
+   "ar": "لأن «لا» سهلة؛ و«لماذا لا» تقنع.",
+   "start": 375.23,
+   "end": 379.79
+  },
+  {
+   "n": 111,
+   "speaker": "Elif",
+   "en": "Telefon ne zaman?",
+   "ar": "ومتى الهاتف؟",
+   "start": 380.14,
+   "end": 381.9
+  },
+  {
+   "n": 112,
+   "speaker": "Kerem",
+   "en": "Perşembe; ve kırk dakika sürdü.",
+   "ar": "الخميس؛ واستمر أربعين دقيقة.",
+   "start": 382.25,
+   "end": 386.41
+  },
+  {
+   "n": 113,
+   "speaker": "Elif",
+   "en": "Nasıl geçti?",
+   "ar": "وكيف مرّ؟",
+   "start": 386.76,
+   "end": 388.16
+  },
+  {
+   "n": 114,
+   "speaker": "Kerem",
+   "en": "Zor; ve saygılı.",
+   "ar": "صعباً؛ ومحترماً.",
+   "start": 388.51,
+   "end": 390.27
+  },
+  {
+   "n": 115,
+   "speaker": "Elif",
+   "en": "Müdür ne dedi?",
+   "ar": "وماذا قال المدير؟",
+   "start": 390.62,
+   "end": 392.14
+  },
+  {
+   "n": 116,
+   "speaker": "Kerem",
+   "en": "«Tam zamanlı olmadan bu iş yürümez» dedi.",
+   "ar": "قال «هذا العمل لا يسير بلا دوام كامل».",
+   "start": 392.49,
+   "end": 396.25
+  },
+  {
+   "n": 117,
+   "speaker": "Elif",
+   "en": "Ve sen?",
+   "ar": "وأنت؟",
+   "start": 396.6,
+   "end": 397.76
+  },
+  {
+   "n": 118,
+   "speaker": "Kerem",
+   "en": "«Yürümez; eğer yöntem yazılı değilse» dedim.",
+   "ar": "قلت: «لا يسير؛ إن لم تكن الطريقة مكتوبة».",
+   "start": 398.11,
+   "end": 401.71
+  },
+  {
+   "n": 119,
+   "speaker": "Elif",
+   "en": "Sonra?",
+   "ar": "ثم؟",
+   "start": 402.06,
+   "end": 403.18
+  },
+  {
+   "n": 120,
+   "speaker": "Kerem",
+   "en": "Sonra iki sayfa metni okudum; ve sustum.",
+   "ar": "ثم قرأت نص الصفحتين؛ وصمتّ.",
+   "start": 403.53,
+   "end": 407.53
+  },
+  {
+   "n": 121,
+   "speaker": "Elif",
+   "en": "Neden sustun?",
+   "ar": "ولماذا صمتّ؟",
+   "start": 407.88,
+   "end": 409.32
+  },
+  {
+   "n": 122,
+   "speaker": "Kerem",
+   "en": "Çünkü okumak, tartışmadan iyi.",
+   "ar": "لأن القراءة أفضل من الجدل.",
+   "start": 409.67,
+   "end": 412.83
+  },
+  {
+   "n": 123,
+   "speaker": "Elif",
+   "en": "Ve onlar?",
+   "ar": "وهم؟",
+   "start": 413.18,
+   "end": 414.62
+  },
+  {
+   "n": 124,
+   "speaker": "Kerem",
+   "en": "Koordinatör bir soru sordu; ve müdür cevap vermedi.",
+   "ar": "طرح المنسق سؤالاً؛ ولم يجب المدير.",
+   "start": 414.97,
+   "end": 419.09
+  },
+  {
+   "n": 125,
+   "speaker": "Elif",
+   "en": "Hangi soru?",
+   "ar": "أي سؤال؟",
+   "start": 419.44,
+   "end": 420.76
+  },
+  {
+   "n": 126,
+   "speaker": "Kerem",
+   "en": "«Üç yıl önceki programı kim yürütüyordu?»",
+   "ar": "«من كان يدير برنامج الثلاث سنوات الماضي؟»",
+   "start": 421.11,
+   "end": 424.47
+  },
+  {
+   "n": 127,
+   "speaker": "Elif",
+   "en": "Ve cevap?",
+   "ar": "والجواب؟",
+   "start": 424.82,
+   "end": 426.22
+  },
+  {
+   "n": 128,
+   "speaker": "Kerem",
+   "en": "Cevap yoktu; ve salon sessizleşti.",
+   "ar": "لم يكن هناك جواب؛ وساد الصمت.",
+   "start": 426.57,
+   "end": 429.93
+  },
+  {
+   "n": 129,
+   "speaker": "Elif",
+   "en": "Sonra ne oldu?",
+   "ar": "ثم ماذا حدث؟",
+   "start": 430.28,
+   "end": 431.88
+  },
+  {
+   "n": 130,
+   "speaker": "Kerem",
+   "en": "Müdür bir şey söyledi; ve ben not aldım.",
+   "ar": "قال المدير شيئاً؛ فدوّنته.",
+   "start": 432.23,
+   "end": 435.63
+  },
+  {
+   "n": 131,
+   "speaker": "Elif",
+   "en": "Ne dedi?",
+   "ar": "وماذا قال؟",
+   "start": 435.98,
+   "end": 437.26
+  },
+  {
+   "n": 132,
+   "speaker": "Kerem",
+   "en": "«Yerel lider fikri ilk kez duyduğum bir şey değil; ama ilk kez birisi bunu yazmış.»",
+   "ar": "«فكرة القائد المحلي ليست جديدة عليّ؛ لكنها المرة الأولى التي يكتبها أحد».",
+   "start": 437.61,
+   "end": 443.57
+  },
+  {
+   "n": 133,
+   "speaker": "Elif",
+   "en": "Bu iyi bir işaret.",
+   "ar": "هذه إشارة جيدة.",
+   "start": 443.92,
+   "end": 445.72
+  },
+  {
+   "n": 134,
+   "speaker": "Kerem",
+   "en": "İyi; ve bir kapı açtı.",
+   "ar": "جيدة؛ وفتحت باباً.",
+   "start": 446.07,
+   "end": 448.79
+  },
+  {
+   "n": 135,
+   "speaker": "Elif",
+   "en": "Hangi kapıyı?",
+   "ar": "أي باب؟",
+   "start": 449.14,
+   "end": 450.54
+  },
+  {
+   "n": 136,
+   "speaker": "Kerem",
+   "en": "«Peki bu yerel lideri kim seçecek?»",
+   "ar": "«ومن سيختار هذا القائد المحلي؟»",
+   "start": 450.89,
+   "end": 453.93
+  },
+  {
+   "n": 137,
+   "speaker": "Elif",
+   "en": "Ve sen?",
+   "ar": "وأنت؟",
+   "start": 454.28,
+   "end": 456.16
+  },
+  {
+   "n": 138,
+   "speaker": "Kerem",
+   "en": "«Siz seçeceksiniz; ve eğitimi biz vereceğiz.»",
+   "ar": "«أنتم ستختارون؛ والتدريب نحن نقدمه».",
+   "start": 456.51,
+   "end": 460.67
+  },
+  {
+   "n": 139,
+   "speaker": "Elif",
+   "en": "Bu adil bir paylaşım.",
+   "ar": "هذا تقسيم عادل.",
+   "start": 461.02,
+   "end": 463.02
+  },
+  {
+   "n": 140,
+   "speaker": "Kerem",
+   "en": "Adil; ve sorumluluğu da paylaştırıyor.",
+   "ar": "عادل؛ ويوزع المسؤولية أيضاً.",
+   "start": 463.37,
+   "end": 466.69
+  },
+  {
+   "n": 141,
+   "speaker": "Elif",
+   "en": "Onlar ne dedi?",
+   "ar": "وماذا قالوا؟",
+   "start": 467.04,
+   "end": 468.56
+  },
+  {
+   "n": 142,
+   "speaker": "Kerem",
+   "en": "«Düşüneceğiz» dediler; ve iki hafta istediler.",
+   "ar": "قالوا «سنفكر»؛ وطلبوا أسبوعين.",
+   "start": 468.91,
+   "end": 472.59
+  },
+  {
+   "n": 143,
+   "speaker": "Elif",
+   "en": "Ve sen ne yapacaksın?",
+   "ar": "وماذا ستفعل أنت؟",
+   "start": 472.94,
+   "end": 474.86
+  },
+  {
+   "n": 144,
+   "speaker": "Kerem",
+   "en": "Bekleyeceğim; ve bu arada Nisan ölçümünü hazırlayacağım.",
+   "ar": "سأنتظر؛ وفي الأثناء سأحضّر قياس نيسان.",
+   "start": 475.21,
+   "end": 480.05
+  },
+  {
+   "n": 145,
+   "speaker": "Elif",
+   "en": "Yani hayat devam ediyor.",
+   "ar": "إذن الحياة مستمرة.",
+   "start": 480.4,
+   "end": 482.64
+  },
+  {
+   "n": 146,
+   "speaker": "Kerem",
+   "en": "Devam ediyor; ve bu iyi bir şey.",
+   "ar": "مستمرة؛ وهذا شيء جيد.",
+   "start": 482.99,
+   "end": 485.71
+  },
+  {
+   "n": 147,
+   "speaker": "Elif",
+   "en": "Neden iyi?",
+   "ar": "ولماذا جيد؟",
+   "start": 486.06,
+   "end": 487.5
+  },
+  {
+   "n": 148,
+   "speaker": "Kerem",
+   "en": "Çünkü büyük bir teklif, küçük bir işi durdurmamalı.",
+   "ar": "لأن عرضاً كبيراً لا يجب أن يوقف عملاً صغيراً.",
+   "start": 487.85,
+   "end": 491.89
+  },
+  {
+   "n": 149,
+   "speaker": "Elif",
+   "en": "Yarın ne var?",
+   "ar": "وماذا غداً؟",
+   "start": 492.24,
+   "end": 493.96
+  },
+  {
+   "n": 150,
+   "speaker": "Kerem",
+   "en": "Yarın on iki sınıf; ve iki gözlemci.",
+   "ar": "غداً اثنا عشر صفاً؛ ومراقبان.",
+   "start": 494.31,
+   "end": 497.99
+  },
+  {
+   "n": 151,
+   "speaker": "Elif",
+   "en": "Ikinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثانية.",
+   "start": 498.99,
+   "end": 501.43
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "Bir şehir bir kişiye bağlanırsa, o kişiyle biter.",
+   "ar": "المدينة إن رُبطت بشخص انتهت بانتهائه.",
+   "start": 501.78,
+   "end": 507.22
+  },
+  {
+   "n": 153,
+   "speaker": "Elif",
+   "en": "Bir daha: Bir şehir bir kişiye bağlanırsa, o kişiyle biter.",
+   "ar": "مرة أخرى: المدينة إن رُبطت بشخص انتهت بانتهائه.",
+   "start": 507.57,
+   "end": 513.25
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "«Hayır» demek kolay; «neden hayır» demek ikna eder.",
+   "ar": "«لا» سهلة؛ و«لماذا لا» تقنع.",
+   "start": 513.6,
+   "end": 518.28
+  },
+  {
+   "n": 155,
+   "speaker": "Elif",
+   "en": "Bir daha: «Hayır» demek kolay; «neden hayır» demek ikna eder.",
+   "ar": "مرة أخرى: «لا» سهلة؛ و«لماذا لا» تقنع.",
+   "start": 518.63,
+   "end": 524.47
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "Üçüncü bölüm: seçim.",
+   "ar": "الجزء الثالثة: الاختيار.",
+   "start": 525.47,
+   "end": 527.71
+  },
+  {
+   "n": 157,
+   "speaker": "Elif",
+   "en": "İki hafta sonra ne oldu?",
+   "ar": "وماذا حدث بعد أسبوعين؟",
+   "start": 528.06,
+   "end": 530.46
+  },
+  {
+   "n": 158,
+   "speaker": "Kerem",
+   "en": "Bir cevap geldi; ve beklediğim cevap değildi.",
+   "ar": "وصل جواب؛ ولم يكن الجواب الذي توقعته.",
+   "start": 530.81,
+   "end": 534.77
+  },
+  {
+   "n": 159,
+   "speaker": "Elif",
+   "en": "Ne dediler?",
+   "ar": "وماذا قالوا؟",
+   "start": 535.12,
+   "end": 536.4
+  },
+  {
+   "n": 160,
+   "speaker": "Kerem",
+   "en": "Protokolü kabul ettiler; ve yerel lideri de seçtiler.",
+   "ar": "قبلوا البروتوكول؛ واختاروا القائد المحلي أيضاً.",
+   "start": 536.75,
+   "end": 541.07
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "Kim seçildi?",
+   "ar": "ومن اختير؟",
+   "start": 541.42,
+   "end": 542.9
+  },
+  {
+   "n": 162,
+   "speaker": "Kerem",
+   "en": "İkinci şehirden bir öğretmen; ve Nalan'ın eski öğrencisi.",
+   "ar": "مدرس من المدينة الثانية؛ وتلميذ سابق لنالان.",
+   "start": 543.25,
+   "end": 548.45
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "Bu bir tesadüf mü?",
+   "ar": "أهذه مصادفة؟",
+   "start": 548.8,
+   "end": 550.68
+  },
+  {
+   "n": 164,
+   "speaker": "Kerem",
+   "en": "Tesadüf değil; çünkü Nalan onu yıllar önce eğitmiş.",
+   "ar": "ليست مصادفة؛ لأن نالان دربته قبل سنوات.",
+   "start": 551.03,
+   "end": 555.55
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "Yani ağ zaten vardı.",
+   "ar": "إذن كانت الشبكة موجودة.",
+   "start": 555.9,
+   "end": 558.34
+  },
+  {
+   "n": 166,
+   "speaker": "Kerem",
+   "en": "Ağ vardı; ve kimse onu görmemişti.",
+   "ar": "كانت الشبكة؛ ولم يرها أحد.",
+   "start": 558.69,
+   "end": 561.77
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "Bunu kim fark etti?",
+   "ar": "ومن لاحظها؟",
+   "start": 562.12,
+   "end": 563.92
+  },
+  {
+   "n": 168,
+   "speaker": "Kerem",
+   "en": "Koordinatör; ve bir gece geç saatte aradı.",
+   "ar": "المنسق؛ واتصل في ساعة متأخرة ليلاً.",
+   "start": 564.27,
+   "end": 567.67
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "Ne dedi?",
+   "ar": "وماذا قال؟",
+   "start": 568.02,
+   "end": 569.14
+  },
+  {
+   "n": 170,
+   "speaker": "Kerem",
+   "en": "«Sizin listenizde bir isim var; ve o bizim okulumuzda çalışıyor.»",
+   "ar": "«في قائمتكم اسم؛ وهو يعمل في مدرستنا».",
+   "start": 569.49,
+   "end": 574.53
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "Ve sonra?",
+   "ar": "ثم؟",
+   "start": 574.88,
+   "end": 576.4
+  },
+  {
+   "n": 172,
+   "speaker": "Kerem",
+   "en": "Sonra üç hafta içinde eğitim başladı.",
+   "ar": "ثم بدأ التدريب في ثلاثة أسابيع.",
+   "start": 576.75,
+   "end": 579.99
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "Bu hızlı.",
+   "ar": "هذا سريع.",
+   "start": 580.34,
+   "end": 581.9
+  },
+  {
+   "n": 174,
+   "speaker": "Kerem",
+   "en": "Hızlı; çünkü iki tarafta da hazır insan vardı.",
+   "ar": "سريع؛ لأن في الطرفين أشخاصاً مستعدين.",
+   "start": 582.25,
+   "end": 586.49
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "Peki sen ne yaptın?",
+   "ar": "وماذا فعلت أنت؟",
+   "start": 586.84,
+   "end": 588.68
+  },
+  {
+   "n": 176,
+   "speaker": "Kerem",
+   "en": "Ben eğitimin ilk üç gününde oradaydım; ve sonra çıktım.",
+   "ar": "كنت هناك في أول ثلاثة أيام من التدريب؛ ثم خرجت.",
+   "start": 589.03,
+   "end": 593.75
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "Neden çıktın?",
+   "ar": "ولماذا خرجت؟",
+   "start": 594.1,
+   "end": 595.58
+  },
+  {
+   "n": 178,
+   "speaker": "Kerem",
+   "en": "Çünkü orada kalmam, yöntemi bana bağlardı.",
+   "ar": "لأن بقائي كان سيربط الطريقة بي.",
+   "start": 595.93,
+   "end": 599.65
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "Zor bir karar mıydı?",
+   "ar": "أكان قراراً صعباً؟",
+   "start": 600.0,
+   "end": 602.04
+  },
+  {
+   "n": 180,
+   "speaker": "Kerem",
+   "en": "Çok zor; ve en zor kısmı üçüncü gündü.",
+   "ar": "صعباً جداً؛ وأصعب جزء كان اليوم الثالث.",
+   "start": 602.39,
+   "end": 606.15
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "Üçüncü günde ne oldu?",
+   "ar": "وماذا حدث في اليوم الثالث؟",
+   "start": 606.5,
+   "end": 608.82
+  },
+  {
+   "n": 182,
+   "speaker": "Kerem",
+   "en": "Bir öğretmen bana bir soru sordu; ve ben «bilmiyorum» dedim.",
+   "ar": "سألني مدرس سؤالاً؛ فقلت «لا أعرف».",
+   "start": 609.17,
+   "end": 614.05
+  },
+  {
+   "n": 183,
+   "speaker": "Elif",
+   "en": "Ve?",
+   "ar": "ثم؟",
+   "start": 614.4,
+   "end": 615.28
+  },
+  {
+   "n": 184,
+   "speaker": "Kerem",
+   "en": "Yerel lider cevapladı; ve cevap doğruydu.",
+   "ar": "أجاب القائد المحلي؛ وكان الجواب صحيحاً.",
+   "start": 615.63,
+   "end": 619.75
+  },
+  {
+   "n": 185,
+   "speaker": "Elif",
+   "en": "O an ne hissettin?",
+   "ar": "وماذا شعرت في تلك اللحظة؟",
+   "start": 620.1,
+   "end": 622.1
+  },
+  {
+   "n": 186,
+   "speaker": "Kerem",
+   "en": "Önce boşluk; sonra rahatlama.",
+   "ar": "أولاً فراغاً؛ ثم ارتياحاً.",
+   "start": 622.45,
+   "end": 625.45
+  },
+  {
+   "n": 187,
+   "speaker": "Elif",
+   "en": "Bu tanıdık bir sıra.",
+   "ar": "هذا ترتيب مألوف.",
+   "start": 625.8,
+   "end": 627.56
+  },
+  {
+   "n": 188,
+   "speaker": "Kerem",
+   "en": "Tanıdık; ve üçüncü kez oluyor.",
+   "ar": "مألوف؛ ويحدث للمرة الثالثة.",
+   "start": 627.91,
+   "end": 630.83
+  },
+  {
+   "n": 189,
+   "speaker": "Elif",
+   "en": "Üçüncü kez mi?",
+   "ar": "للمرة الثالثة؟",
+   "start": 631.18,
+   "end": 632.78
+  },
+  {
+   "n": 190,
+   "speaker": "Kerem",
+   "en": "Birincisi üçüncü şehirdeydi; ikincisi dördüncüde; ve üçüncüsü burada.",
+   "ar": "الأولى كانت في المدينة الثالثة؛ والثانية في الرابعة؛ والثالثة هنا.",
+   "start": 633.13,
+   "end": 639.33
+  },
+  {
+   "n": 191,
+   "speaker": "Elif",
+   "en": "Yani artık bir model var.",
+   "ar": "إذن هناك نمط الآن.",
+   "start": 639.68,
+   "end": 642.0
+  },
+  {
+   "n": 192,
+   "speaker": "Kerem",
+   "en": "Model var; ve adı şu: insan gider, yapı kalır.",
+   "ar": "هناك نمط؛ واسمه: يذهب الإنسان وتبقى البنية.",
+   "start": 642.35,
+   "end": 646.35
+  },
+  {
+   "n": 193,
+   "speaker": "Elif",
+   "en": "Bunu yönteme yazdın mı?",
+   "ar": "أكتبت هذا في الطريقة؟",
+   "start": 646.7,
+   "end": 648.78
+  },
+  {
+   "n": 194,
+   "speaker": "Kerem",
+   "en": "Yazdım; ve ilk sayfaya.",
+   "ar": "كتبته؛ وفي الصفحة الأولى.",
+   "start": 649.13,
+   "end": 651.93
+  },
+  {
+   "n": 195,
+   "speaker": "Elif",
+   "en": "Peki Nisan ölçümü?",
+   "ar": "وماذا عن قياس نيسان؟",
+   "start": 652.28,
+   "end": 654.36
+  },
+  {
+   "n": 196,
+   "speaker": "Kerem",
+   "en": "Nisan ölçümü bitti; ve iki gözlemci on iki sınıfa girdi.",
+   "ar": "انتهى قياس نيسان؛ ودخل مراقبان اثني عشر صفاً.",
+   "start": 654.71,
+   "end": 659.67
+  },
+  {
+   "n": 197,
+   "speaker": "Elif",
+   "en": "Sonuç?",
+   "ar": "والنتيجة؟",
+   "start": 660.02,
+   "end": 661.18
+  },
+  {
+   "n": 198,
+   "speaker": "Kerem",
+   "en": "Sonuç gelecek hafta; ve ben bu kez iyimser değilim.",
+   "ar": "النتيجة الأسبوع القادم؛ وهذه المرة لست متفائلاً.",
+   "start": 661.53,
+   "end": 665.69
+  },
+  {
+   "n": 199,
+   "speaker": "Elif",
+   "en": "Neden değil?",
+   "ar": "ولماذا؟",
+   "start": 666.04,
+   "end": 667.44
+  },
+  {
+   "n": 200,
+   "speaker": "Kerem",
+   "en": "Çünkü tahmin yazmak, umut yazmaktan farklı.",
+   "ar": "لأن كتابة التقدير تختلف عن كتابة الأمل.",
+   "start": 667.79,
+   "end": 671.91
+  },
+  {
+   "n": 201,
+   "speaker": "Elif",
+   "en": "Peki ikinci şehir ne oldu?",
+   "ar": "وماذا صار في المدينة الثانية؟",
+   "start": 672.26,
+   "end": 675.18
+  },
+  {
+   "n": 202,
+   "speaker": "Kerem",
+   "en": "İkinci şehir artık protokolde; ve bir adı var.",
+   "ar": "المدينة الثانية صارت في البروتوكول؛ ولها اسم.",
+   "start": 675.53,
+   "end": 679.45
+  },
+  {
+   "n": 203,
+   "speaker": "Elif",
+   "en": "Ne adı?",
+   "ar": "أي اسم؟",
+   "start": 679.8,
+   "end": 680.92
+  },
+  {
+   "n": 204,
+   "speaker": "Kerem",
+   "en": "«İki şehir, bir yöntem.»",
+   "ar": "«مدينتان، وطريقة واحدة».",
+   "start": 681.27,
+   "end": 683.79
+  },
+  {
+   "n": 205,
+   "speaker": "Elif",
+   "en": "Bu iyi bir ad.",
+   "ar": "هذا اسم جيد.",
+   "start": 684.14,
+   "end": 686.1
+  },
+  {
+   "n": 206,
+   "speaker": "Kerem",
+   "en": "İyi; ve bir de tehlikesi var.",
+   "ar": "جيد؛ وله خطر أيضاً.",
+   "start": 686.45,
+   "end": 688.89
+  },
+  {
+   "n": 207,
+   "speaker": "Elif",
+   "en": "Ne tehlikesi?",
+   "ar": "أي خطر؟",
+   "start": 689.24,
+   "end": 690.76
+  },
+  {
+   "n": 208,
+   "speaker": "Kerem",
+   "en": "Ad büyürse, yöntem küçülür.",
+   "ar": "إن كبر الاسم صغرت الطريقة.",
+   "start": 691.11,
+   "end": 694.27
+  },
+  {
+   "n": 209,
+   "speaker": "Elif",
+   "en": "Bunu nasıl engellersin?",
+   "ar": "وكيف تمنع ذلك؟",
+   "start": 694.62,
+   "end": 696.82
+  },
+  {
+   "n": 210,
+   "speaker": "Kerem",
+   "en": "Her yeni şehirde bir yerel lider; ve her liderin adı metinde.",
+   "ar": "قائد محلي في كل مدينة جديدة؛ واسم كل قائد في النص.",
+   "start": 697.17,
+   "end": 702.29
+  },
+  {
+   "n": 211,
+   "speaker": "Elif",
+   "en": "Yani metin uzayacak.",
+   "ar": "إذن سيطول النص.",
+   "start": 702.64,
+   "end": 704.88
+  },
+  {
+   "n": 212,
+   "speaker": "Kerem",
+   "en": "Uzayacak; ve iki sayfadan dört sayfaya çıkacak.",
+   "ar": "سيطول؛ وسيصير أربع صفحات بدل صفحتين.",
+   "start": 705.23,
+   "end": 709.71
+  },
+  {
+   "n": 213,
+   "speaker": "Elif",
+   "en": "Nalan ne diyecek?",
+   "ar": "وماذا ستقول نالان؟",
+   "start": 710.06,
+   "end": 711.82
+  },
+  {
+   "n": 214,
+   "speaker": "Kerem",
+   "en": "«İki sayfa» demişti; ve şimdi dört sayfa.",
+   "ar": "قالت «صفحتان»؛ والآن أربع.",
+   "start": 712.17,
+   "end": 715.73
+  },
+  {
+   "n": 215,
+   "speaker": "Elif",
+   "en": "Ve sen?",
+   "ar": "وأنت؟",
+   "start": 716.08,
+   "end": 717.12
+  },
+  {
+   "n": 216,
+   "speaker": "Kerem",
+   "en": "Ona soracağım; ve kararı birlikte vereceğiz.",
+   "ar": "سأسألها؛ ونتخذ القرار معاً.",
+   "start": 717.47,
+   "end": 720.91
+  },
+  {
+   "n": 217,
+   "speaker": "Elif",
+   "en": "Bugün ne öğrendik?",
+   "ar": "وماذا تعلمنا اليوم؟",
+   "start": 721.26,
+   "end": 723.18
+  },
+  {
+   "n": 218,
+   "speaker": "Kerem",
+   "en": "Bir teklifi reddetmek, bir teklifi küçültmek değil; ve bazen büyütmek.",
+   "ar": "رفض عرض ليس تصغير عرض؛ وأحياناً تكبيره.",
+   "start": 723.53,
+   "end": 729.37
+  },
+  {
+   "n": 219,
+   "speaker": "Elif",
+   "en": "Nasıl büyütmek?",
+   "ar": "وكيف تكبيره؟",
+   "start": 729.72,
+   "end": 731.6
+  },
+  {
+   "n": 220,
+   "speaker": "Kerem",
+   "en": "Çünkü iki şehir, bir şehirden büyük.",
+   "ar": "لأن مدينتين أكبر من مدينة.",
+   "start": 731.95,
+   "end": 735.47
+  },
+  {
+   "n": 221,
+   "speaker": "Elif",
+   "en": "Ve para?",
+   "ar": "والمال؟",
+   "start": 735.82,
+   "end": 737.14
+  },
+  {
+   "n": 222,
+   "speaker": "Kerem",
+   "en": "Para azaldı; ve iş büyüdü.",
+   "ar": "قلّ المال؛ وكبر العمل.",
+   "start": 737.49,
+   "end": 740.85
+  },
+  {
+   "n": 223,
+   "speaker": "Elif",
+   "en": "Bu iyi bir takas mı?",
+   "ar": "أهذه مقايضة جيدة؟",
+   "start": 741.2,
+   "end": 743.08
+  },
+  {
+   "n": 224,
+   "speaker": "Kerem",
+   "en": "Bilmiyorum; ve bir yıl sonra bileceğim.",
+   "ar": "لا أعرف؛ وسأعرف بعد سنة.",
+   "start": 743.43,
+   "end": 746.95
+  },
+  {
+   "n": 225,
+   "speaker": "Elif",
+   "en": "Yarın ne var?",
+   "ar": "وماذا غداً؟",
+   "start": 747.3,
+   "end": 748.66
+  },
+  {
+   "n": 226,
+   "speaker": "Kerem",
+   "en": "Yarın son bölüm; ve bir sayı.",
+   "ar": "غداً الحلقة الأخيرة؛ ورقم.",
+   "start": 749.01,
+   "end": 752.25
+  },
+  {
+   "n": 227,
+   "speaker": "Elif",
+   "en": "Üçüncü bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثالثة.",
+   "start": 753.25,
+   "end": 756.01
+  },
+  {
+   "n": 228,
+   "speaker": "Elif",
+   "en": "İnsan gider, yapı kalır.",
+   "ar": "يذهب الإنسان وتبقى البنية.",
+   "start": 756.36,
+   "end": 759.08
+  },
+  {
+   "n": 229,
+   "speaker": "Elif",
+   "en": "Bir daha: İnsan gider, yapı kalır.",
+   "ar": "مرة أخرى: يذهب الإنسان وتبقى البنية.",
+   "start": 759.43,
+   "end": 763.47
+  },
+  {
+   "n": 230,
+   "speaker": "Elif",
+   "en": "Ad büyürse, yöntem küçülür.",
+   "ar": "إن كبر الاسم صغرت الطريقة.",
+   "start": 763.82,
+   "end": 766.9
+  },
+  {
+   "n": 231,
+   "speaker": "Elif",
+   "en": "Bir daha: Ad büyürse, yöntem küçülür.",
+   "ar": "مرة أخرى: إن كبر الاسم صغرت الطريقة.",
+   "start": 767.25,
+   "end": 772.17
+  },
+  {
+   "n": 232,
+   "speaker": "Elif",
+   "en": "Yeni kelimeler.",
+   "ar": "كلمات جديدة.",
+   "start": 773.17,
+   "end": 774.81
+  },
+  {
+   "n": 233,
+   "speaker": "Elif",
+   "en": "teklif: bir iş için yapılan öneri.",
+   "ar": "العرض: اقتراح لعمل.",
+   "start": 775.16,
+   "end": 778.64
+  },
+  {
+   "n": 234,
+   "speaker": "Elif",
+   "en": "karşı teklif: teklife verilen alternatif öneri.",
+   "ar": "العرض المضاد: اقتراح بديل رداً على عرض.",
+   "start": 778.99,
+   "end": 783.55
+  },
+  {
+   "n": 235,
+   "speaker": "Elif",
+   "en": "sözleşme: iki tarafın imzaladığı anlaşma.",
+   "ar": "العقد: اتفاق يوقعه طرفان.",
+   "start": 783.9,
+   "end": 788.14
+  },
+  {
+   "n": 236,
+   "speaker": "Elif",
+   "en": "tam zamanlı: bütün gün çalışan.",
+   "ar": "بدوام كامل: من يعمل اليوم كله.",
+   "start": 788.49,
+   "end": 791.69
+  },
+  {
+   "n": 237,
+   "speaker": "Elif",
+   "en": "yerel lider: o şehirden sorumlu kişi.",
+   "ar": "القائد المحلي: المسؤول في تلك المدينة.",
+   "start": 792.04,
+   "end": 795.68
+  },
+  {
+   "n": 238,
+   "speaker": "Elif",
+   "en": "gerekçe: bir kararın nedeni.",
+   "ar": "التعليل: سبب قرار.",
+   "start": 796.03,
+   "end": 799.03
+  },
+  {
+   "n": 239,
+   "speaker": "Elif",
+   "en": "takas: bir şeyi başka bir şeyle değişme.",
+   "ar": "المقايضة: تبديل شيء بشيء.",
+   "start": 799.38,
+   "end": 803.5
+  },
+  {
+   "n": 240,
+   "speaker": "Elif",
+   "en": "sürdürülebilir: kendi kendine devam eden.",
+   "ar": "المستدام: ما يستمر بنفسه.",
+   "start": 803.85,
+   "end": 807.61
+  },
+  {
+   "n": 241,
+   "speaker": "Elif",
+   "en": "devir: bir işi başkasına bırakma.",
+   "ar": "التسليم: ترك عمل لآخر.",
+   "start": 807.96,
+   "end": 811.36
+  },
+  {
+   "n": 242,
+   "speaker": "Elif",
+   "en": "derinleşmek: bir konuda daha çok bilgi edinmek.",
+   "ar": "التعمق: زيادة المعرفة في موضوع.",
+   "start": 811.71,
+   "end": 815.87
+  },
+  {
+   "n": 243,
+   "speaker": "Elif",
+   "en": "Şimdi on cümle. Ben söylüyorum, siz tekrar edin.",
+   "ar": "الآن عشر جمل. أنا أقول، وأنتم تكرّرون.",
+   "start": 816.87,
+   "end": 821.79
+  },
+  {
+   "n": 244,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Tam zamanlı görevi kabul etmiyorum; ve iki şehir için ortak protokol öneriyorum.",
+   "ar": "كرّروا: لا أقبل الوظيفة بدوام كامل؛ وأقترح بروتوكولاً مشتركاً لمدينتين.",
+   "start": 825.79,
+   "end": 833.47
+  },
+  {
+   "n": 245,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Bir teklife evet demeden önce, hayır dediğinde ne kaybettiğini yaz.",
+   "ar": "كرّروا: قبل أن تقول نعم لعرض، اكتب ما تخسره إن قلت لا.",
+   "start": 837.47,
+   "end": 844.79
+  },
+  {
+   "n": 246,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Bir şehir bir kişiye bağlanırsa, o kişiyle biter.",
+   "ar": "كرّروا: المدينة إن رُبطت بشخص انتهت بانتهائه.",
+   "start": 848.79,
+   "end": 854.55
+  },
+  {
+   "n": 247,
+   "speaker": "Elif",
+   "en": "Tekrar edin: «Hayır» demek kolay; ve «neden hayır» demek ikna eder.",
+   "ar": "كرّروا: «لا» سهلة؛ و«لماذا لا» تقنع.",
+   "start": 858.55,
+   "end": 864.59
+  },
+  {
+   "n": 248,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Yerel lideri siz seçeceksiniz; ve eğitimi biz vereceğiz.",
+   "ar": "كرّروا: أنتم ستختارون القائد المحلي؛ والتدريب نحن نقدمه.",
+   "start": 868.59,
+   "end": 874.75
+  },
+  {
+   "n": 249,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Üç yıl önceki programı kim yürütüyordu?",
+   "ar": "كرّروا: من كان يدير برنامج الثلاث سنوات الماضي؟",
+   "start": 878.75,
+   "end": 883.23
+  },
+  {
+   "n": 250,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Orada kalmam, yöntemi bana bağlardı.",
+   "ar": "كرّروا: بقائي هناك كان سيربط الطريقة بي.",
+   "start": 887.23,
+   "end": 892.07
+  },
+  {
+   "n": 251,
+   "speaker": "Elif",
+   "en": "Tekrar edin: İnsan gider, yapı kalır.",
+   "ar": "كرّروا: يذهب الإنسان وتبقى البنية.",
+   "start": 896.07,
+   "end": 900.07
+  },
+  {
+   "n": 252,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Para azaldı; ve iş büyüdü.",
+   "ar": "كرّروا: قلّ المال؛ وكبر العمل.",
+   "start": 904.07,
+   "end": 909.35
+  },
+  {
+   "n": 253,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Tahmin yazmak, umut yazmaktan farklı.",
+   "ar": "كرّروا: كتابة التقدير تختلف عن كتابة الأمل.",
+   "start": 913.35,
+   "end": 918.79
+  },
+  {
+   "n": 254,
+   "speaker": "Elif",
+   "en": "Şimdi kısa sorular. Cevabı duyacaksınız.",
+   "ar": "الآن أسئلة قصيرة. وستسمعون الجواب.",
+   "start": 919.79,
+   "end": 923.79
+  },
+  {
+   "n": 255,
+   "speaker": "Elif",
+   "en": "İkinci şehir ne teklif etti?",
+   "ar": "وماذا عرضت المدينة الثانية؟",
+   "start": 924.14,
+   "end": 926.62
+  },
+  {
+   "n": 256,
+   "speaker": "Elif",
+   "en": "Cevap: programın tamamını ve tam zamanlı bir görev; iki kat maaş ve iki yıllık sözleşme.",
+   "ar": "الجواب: البرنامج كله ووظيفة بدوام كامل؛ وراتب مضاعف وعقد لسنتين.",
+   "start": 926.97,
+   "end": 935.29
+  },
+  {
+   "n": 257,
+   "speaker": "Elif",
+   "en": "Kerem neden hemen cevap vermedi?",
+   "ar": "ولماذا لم يجب كريم فوراً؟",
+   "start": 935.64,
+   "end": 938.84
+  },
+  {
+   "n": 258,
+   "speaker": "Elif",
+   "en": "Cevap: çünkü ani cevap karar değil, reflekstir; bir hafta istedi ve iki liste yazdı.",
+   "ar": "الجواب: لأن الجواب الفوري ليس قراراً بل رد فعل؛ فطلب أسبوعاً وكتب قائمتين.",
+   "start": 939.19,
+   "end": 946.55
+  },
+  {
+   "n": 259,
+   "speaker": "Elif",
+   "en": "Karşı teklifi üç maddede neydi?",
+   "ar": "وما كان عرضه المضاد في ثلاث مواد؟",
+   "start": 946.9,
+   "end": 949.9
+  },
+  {
+   "n": 260,
+   "speaker": "Elif",
+   "en": "Cevap: tam zamanlı görevi kabul etmiyorum, iki şehir için ortak protokol, ve yerel bir lider.",
+   "ar": "الجواب: لا أقبل الدوام الكامل، وبروتوكول مشترك لمدينتين، وقائد محلي.",
+   "start": 950.25,
+   "end": 959.25
+  },
+  {
+   "n": 261,
+   "speaker": "Elif",
+   "en": "Müdür neye itiraz etti?",
+   "ar": "وبماذا اعترض المدير؟",
+   "start": 959.6,
+   "end": 962.04
+  },
+  {
+   "n": 262,
+   "speaker": "Elif",
+   "en": "Cevap: tam zamanlı olmadan işin yürümeyeceğini söyledi; Kerem yöntem yazılı değilse yürümez dedi.",
+   "ar": "الجواب: قال إن العمل لا يسير بلا دوام كامل؛ فقال كريم إنه لا يسير إن لم تكن الطريقة مكتوبة.",
+   "start": 962.39,
+   "end": 970.83
+  },
+  {
+   "n": 263,
+   "speaker": "Elif",
+   "en": "İkinci şehir neyi kabul etti?",
+   "ar": "وماذا قبلت المدينة الثانية؟",
+   "start": 971.18,
+   "end": 973.9
+  },
+  {
+   "n": 264,
+   "speaker": "Elif",
+   "en": "Cevap: protokolü ve yerel lideri; lider Nalan'ın eski öğrencisi çıktı.",
+   "ar": "الجواب: البروتوكول والقائد المحلي؛ وتبين أن القائد تلميذ سابق لنالان.",
+   "start": 974.25,
+   "end": 981.05
+  },
+  {
+   "n": 265,
+   "speaker": "Elif",
+   "en": "Kerem eğitimin üçüncü gününde neden çıktı?",
+   "ar": "ولماذا خرج كريم في اليوم الثالث من التدريب؟",
+   "start": 981.4,
+   "end": 984.92
+  },
+  {
+   "n": 266,
+   "speaker": "Elif",
+   "en": "Cevap: çünkü orada kalması yöntemi kendine bağlardı; ve yerel lider doğru cevabı verdi.",
+   "ar": "الجواب: لأن بقاءه كان سيربط الطريقة به؛ وقد أجاب القائد المحلي الجواب الصحيح.",
+   "start": 985.27,
+   "end": 993.11
+  },
+  {
+   "n": 267,
+   "speaker": "Elif",
+   "en": "Şimdi alıştırma zamanı.",
+   "ar": "الآن وقت التمرين.",
+   "start": 994.11,
+   "end": 996.59
+  },
+  {
+   "n": 268,
+   "speaker": "Elif",
+   "en": "Birinci alıştırma: bir teklifi reddedin; ve yerine bir karşı teklif yazın. Şimdi sıra sizde.",
+   "ar": "التمرين الأول: ارفضوا عرضاً؛ واكتبوا عرضاً مضاداً بدلاً منه. الآن دوركم.",
+   "start": 1002.59,
+   "end": 1010.91
+  },
+  {
+   "n": 269,
+   "speaker": "Elif",
+   "en": "İkinci alıştırma: «-mAk yerine» ile iki alternatif cümlesi yazın. Şimdi sıra sizde.",
+   "ar": "التمرين الثاني: اكتبوا جملتي بديل بصيغة «بدل أن». الآن دوركم.",
+   "start": 1016.91,
+   "end": 1024.43
+  },
+  {
+   "n": 270,
+   "speaker": "Elif",
+   "en": "Üçüncü alıştırma: bir karar için iki gerekçe yazın; biri mali, biri ilkesel. Şimdi sıra sizde.",
+   "ar": "التمرين الثالث: اكتبوا تعليلين لقرار؛ أحدهما مالي والآخر مبدئي. الآن دوركم.",
+   "start": 1030.43,
+   "end": 1039.23
+  },
+  {
+   "n": 271,
+   "speaker": "Elif",
+   "en": "Dördüncü alıştırma: «ya … ya …» ile bir seçim cümlesi yazın; ve sonucunu ekleyin. Şimdi sıra sizde.",
+   "ar": "التمرين الرابع: اكتبوا جملة اختيار بصيغة «إما… أو…»؛ وأضيفوا نتيجتها. الآن دوركم.",
+   "start": 1045.23,
+   "end": 1053.39
+  },
+  {
+   "n": 272,
+   "speaker": "Elif",
+   "en": "Beşinci alıştırma: bir teklifin gizli şartını bulun; ve onu tek cümleyle yazın. Şimdi sıra sizde.",
+   "ar": "التمرين الخامس: اكتشفوا شرطاً خفياً في عرض؛ واكتبوه في جملة واحدة. الآن دوركم.",
+   "start": 1059.39,
+   "end": 1066.95
+  },
+  {
+   "n": 273,
+   "speaker": "Elif",
+   "en": "Bugün «İkinci Şehir» hikâyesini dinlediniz: bir teklif, bir karşı teklif, ve bir seçim.",
+   "ar": "استمعتم اليوم إلى قصة «المدينة الثانية»: عرض، وعرض مضاد، واختيار.",
+   "start": 1067.3,
+   "end": 1074.62
+  },
+  {
+   "n": 274,
+   "speaker": "Elif",
+   "en": "Karşı teklif dilini öğrendik: koşul, gerekçe, ve bir teklifi küçültmeden reddetmek.",
+   "ar": "تعلمنا لغة العرض المضاد: الشرط، والتعليل، ورفض عرض دون تصغيره.",
+   "start": 1074.97,
+   "end": 1082.33
+  },
+  {
+   "n": 275,
+   "speaker": "Elif",
+   "en": "Bir sonraki bölümde son ölçüm geliyor; ve bir yılın hesabı.",
+   "ar": "في الحلقة القادمة القياس الأخير؛ وحساب سنة.",
+   "start": 1082.68,
+   "end": 1087.48
+  },
+  {
+   "n": 276,
+   "speaker": "Elif",
+   "en": "Bir sonraki bölümde bir yıl kapanıyor: bir sayı, bir masa, ve bir veda.",
+   "ar": "في الحلقة القادمة تُغلق سنة: رقم، وطاولة، ووداع.",
+   "start": 1087.83,
+   "end": 1094.23
+  },
+  {
+   "n": 277,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkür ederim, altıncı seviye.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المتقدم الثاني.",
+   "start": 1094.58,
+   "end": 1099.3
+  },
+  {
+   "n": 278,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla birlikte ilerliyor.",
+   "ar": "هذا البودكاست يسير مع فيديوهاتكم اليومية.",
+   "start": 1099.65,
+   "end": 1103.69
+  },
+  {
+   "n": 279,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve yüksek sesle konuşun.",
+   "ar": "شاهدوا فيديوكل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 1104.04,
+   "end": 1109.68
+  },
+  {
+   "n": 280,
+   "speaker": "Elif",
+   "en": "Adım adım, gün gün Türkçe konuşacaksınız.",
+   "ar": "خطوة بخطوة، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 1110.03,
+   "end": 1114.03
+  },
+  {
+   "n": 281,
+   "speaker": "Elif",
+   "en": "Alıştırmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 1114.38,
+   "end": 1119.22
+  },
+  {
+   "n": 282,
+   "speaker": "Elif",
+   "en": "Son bir kez sloganımız: dinleyin, tekrarlayın, hatırlayın.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 1119.57,
+   "end": 1125.77
+  },
+  {
+   "n": 283,
+   "speaker": "Elif",
+   "en": "Dinleyin. Tekrarlayın. Hatırlayın.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 1126.12,
+   "end": 1130.0
+  },
+  {
+   "n": 284,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da bir sonraki bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة في «توركجه كولاي».",
+   "start": 1130.35,
+   "end": 1133.63
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep19/lines/",
+  "ext": "mp3",
+  "count": 284,
+  "ver": "0ba6032c",
+  "prefix": "tr-c2-ep19"
+ }
+}
