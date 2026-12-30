@@ -1,0 +1,41 @@
+{
+ "id": "tr-c2-ep14",
+ "order": 14,
+ "level": "C2",
+ "language": "tr",
+ "titleEn": "Davet",
+ "titleAr": "الدعوة",
+ "durationSeconds": 1274.45,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 31749886,
+   "sha256": "cb100cf252b31c14631826f1e6a2e15aa9bc0d55309254f05cf6132894f0905d"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 21554047,
+   "sha256": "a271362d6bef2b8244392ef5e79b87f626245e47914fd5734c9d2e2562fa8e6d"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 16934925,
+   "sha256": "59654067ee05ce85a7491bbebb10550cbc0e5848a638cc4e6d9cdfaa77537f7e"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 330,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep14/lines/",
+  "ext": "mp3",
+  "count": 330,
+  "ver": "94474b73",
+  "prefix": "tr-c2-ep14"
+ },
+ "arVtt": "ep14.ar.vtt",
+ "arVttBytes": 29230,
+ "arVttSha256": "efad1470579cf8512045bc3ac4112ab25e51183f515a6afa227525d70a49817b",
+ "arabicLatinLines": []
+}
