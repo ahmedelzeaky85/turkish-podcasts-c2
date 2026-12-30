@@ -1,0 +1,41 @@
+{
+ "id": "tr-c2-ep15",
+ "order": 15,
+ "level": "C2",
+ "language": "tr",
+ "titleEn": "Bütçe",
+ "titleAr": "الميزانية",
+ "durationSeconds": 1263.65,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 31157897,
+   "sha256": "343ecad16804d81a00c0456206e31d7968dc30fe87c64b4d15af9095cf93846b"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 21297376,
+   "sha256": "e7df61d7c2d3ca09a251214859e590d40152c1e02ac2bf0b56f15a32c93b1340"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 16781507,
+   "sha256": "0c54a794fadb8d04b62dc45f4892d0414befa7cf5e58832e1c386ec03c57b8f3"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 318,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep15/lines/",
+  "ext": "mp3",
+  "count": 318,
+  "ver": "2e97bb20",
+  "prefix": "tr-c2-ep15"
+ },
+ "arVtt": "ep15.ar.vtt",
+ "arVttBytes": 28391,
+ "arVttSha256": "4ae41ce85daacdeb415163460968d301bc8d5d30a153426afa57d1b27e53ffac",
+ "arabicLatinLines": []
+}
