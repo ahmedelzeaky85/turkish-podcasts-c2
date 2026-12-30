@@ -1,0 +1,41 @@
+{
+ "id": "tr-c2-ep09",
+ "order": 9,
+ "level": "C2",
+ "language": "tr",
+ "titleEn": "Tek Sayfa",
+ "titleAr": "صفحة واحدة",
+ "durationSeconds": 1270.96,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 31255924,
+   "sha256": "59f61f43540612f59f1c78c29ab4072234b6ee30172367e2abd7bedd25fdad7b"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 21364563,
+   "sha256": "3281bdac65289bc8fdd6b6c32573b90c27fe83b48bf4096cc4cfc6b68c6befa1"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 16918901,
+   "sha256": "e91c26bb3aac5b099f5d76db2eb57385b386c71d55fef792235feac716641cf9"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 303,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep09/lines/",
+  "ext": "mp3",
+  "count": 303,
+  "ver": "a8339501",
+  "prefix": "tr-c2-ep09"
+ },
+ "arVtt": "ep09.ar.vtt",
+ "arVttBytes": 28784,
+ "arVttSha256": "366d5de44b6bfb83f2eec9cd199d7e4166b468be99e1495ce4816ae5c8a026c2",
+ "arabicLatinLines": []
+}
