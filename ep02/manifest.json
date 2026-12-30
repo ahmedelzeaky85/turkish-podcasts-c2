@@ -1,0 +1,41 @@
+{
+ "id": "tr-c2-ep02",
+ "order": 2,
+ "level": "C2",
+ "language": "tr",
+ "titleEn": "İlk Denetim",
+ "titleAr": "التدقيق الأول",
+ "durationSeconds": 1435.7,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 35773780,
+   "sha256": "2a59d8f134177d4f3ff0eea144f57cdd3a017d19e43e0f1b48ad474429d5e54a"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 24519959,
+   "sha256": "606b806d368a083e61ab888281591dbe2e26183f591b1c63d5980538b92fd1ae"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 19373065,
+   "sha256": "c333115c9068147138c8f5f52fc2badb24abe05ad5a7741f1fdaa973edc8b0d0"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 337,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep02/lines/",
+  "ext": "mp3",
+  "count": 337,
+  "ver": "e96dab46",
+  "prefix": "tr-c2-ep02"
+ },
+ "arVtt": "ep02.ar.vtt",
+ "arVttBytes": 32877,
+ "arVttSha256": "4d7914ad97d050c3c5e2cdaab2536a7473d7cd69b4a5bd13a6a72c7b1b435bbe",
+ "arabicLatinLines": []
+}
