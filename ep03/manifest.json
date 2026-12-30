@@ -1,0 +1,41 @@
+{
+ "id": "tr-c2-ep03",
+ "order": 3,
+ "level": "C2",
+ "language": "tr",
+ "titleEn": "Bir Şehir Eksiliyor",
+ "titleAr": "مدينة تخرج",
+ "durationSeconds": 1445.38,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 36274247,
+   "sha256": "17c789ccdf651931508986632ed6e1b6b40693bd814ffbb831a433336feffc78"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 24765271,
+   "sha256": "893104e280c6c8ea32770ec74d9494acb59b892ac09bce90843adef8cde19c88"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 19607204,
+   "sha256": "920f34426c6c4e37b4dc15f1f423cb204e66eb91c79892d5755121efc24e1015"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 333,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep03/lines/",
+  "ext": "mp3",
+  "count": 333,
+  "ver": "d45ac3db",
+  "prefix": "tr-c2-ep03"
+ },
+ "arVtt": "ep03.ar.vtt",
+ "arVttBytes": 33031,
+ "arVttSha256": "c8f8d43f7d26c5e18578fcdb9ad8a41b55a2bd2f7b4364af4f377b292bad0451",
+ "arabicLatinLines": []
+}
