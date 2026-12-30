@@ -1,0 +1,41 @@
+{
+ "id": "tr-c2-ep16",
+ "order": 16,
+ "level": "C2",
+ "language": "tr",
+ "titleEn": "İlk Gün",
+ "titleAr": "اليوم الأول",
+ "durationSeconds": 1193.91,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 29619707,
+   "sha256": "57628694b502a37df93da26061fb2283873e93e2021d9ed3de8a9d61163aef98"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 20092039,
+   "sha256": "9b602e994fc6ca14c7de01bd59c862bbf1773bf8b3cf4e636c85914e09ec2991"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 15833788,
+   "sha256": "6f02abff2e515cab526842147471f682787f7187584777bd02b5aac05ab83ee4"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 308,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c2/main/ep16/lines/",
+  "ext": "mp3",
+  "count": 308,
+  "ver": "23e003d0",
+  "prefix": "tr-c2-ep16"
+ },
+ "arVtt": "ep16.ar.vtt",
+ "arVttBytes": 27083,
+ "arVttSha256": "5cffa03a2d6c4206aeafc194d23eb54a4df0d5f64ec994265f6a47d63b9a8ebe",
+ "arabicLatinLines": []
+}
